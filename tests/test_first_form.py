@@ -77,6 +77,17 @@ class FirstFormTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             Registry(items)
 
+    def test_bad_relation_receipt_and_unknown_term_id_are_refused(self):
+        items = seeds()
+        vibe = next(b for b in items if b["canonical_label"] == "Vibe")
+        vibe["relations"][0]["receipt"]["evidence"] = "tampered"
+        with self.assertRaises(ValueError):
+            Registry(items)
+        self.assertEqual(mint(self.registry, "term:unknown", "ecosystem")["disposition"],
+                         "UNKNOWN_TERM_ID")
+        with self.assertRaisesRegex(ValueError, "UNKNOWN_TERM_ID"):
+            self.registry.transition("term:unknown", "old", "new", {})
+
     def test_fold_recomputes_pins_and_preserves_unresolved(self):
         sources = copy.deepcopy(self.sources)
         sources[0]["occurrences"].append({"form": "unknown", "scope": "ecosystem",

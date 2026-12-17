@@ -17,6 +17,12 @@ def receipt(kind, at, evidence, **fields):
     return {"id": digest(body), **body}
 
 
+def valid_receipt(act):
+    return (isinstance(act, dict) and bool(act.get("id")) and bool(act.get("kind"))
+            and bool(act.get("at")) and bool(act.get("governance")) and bool(act.get("evidence"))
+            and act["id"] == digest({k: v for k, v in act.items() if k != "id"}))
+
+
 def admission(label, scope, definition, at, evidence, aliases=(), version="1",
               reserved=False, history=()):
     """Create an admission-derived identity; later label changes cannot alter it."""
@@ -64,8 +70,7 @@ class Registry:
                     or "until" not in b["effective_interval"]):
                 raise ValueError("incomplete binding definition or interval")
             act = b["admitting_receipt"]
-            if (not act.get("id") or not act.get("governance") or not act.get("evidence")
-                    or act["id"] != digest({k: v for k, v in act.items() if k != "id"})):
+            if not valid_receipt(act):
                 raise ValueError("invalid admitting receipt")
             classes = {"synonym", "historical_label", "provider_name", "abbreviation",
                        "translation", "code_identifier", "schema_constant", "surface_variant"}
@@ -77,7 +82,7 @@ class Registry:
                 if (edge.get("type") not in {"same_as", "narrower_than", "broader_than",
                                              "part_of", "supersedes", "superseded_by",
                                              "scoped_to"}
-                        or not edge.get("target") or not edge.get("receipt")):
+                        or not edge.get("target") or not valid_receipt(edge.get("receipt"))):
                     raise ValueError("invalid relation")
         ids = [b["term_id"] for b in self.bindings]
         if len(ids) != len(set(ids)):
@@ -86,7 +91,10 @@ class Registry:
             raise ValueError("relation target not in registry")
 
     def by_id(self, term_id):
-        return next(b for b in self.bindings if b["term_id"] == term_id)
+        for binding in self.bindings:
+            if binding["term_id"] == term_id:
+                return binding
+        raise ValueError("UNKNOWN_TERM_ID: " + str(term_id))
 
     def head(self):
         return digest(self.bindings)
@@ -146,7 +154,7 @@ class Registry:
         b["effective_interval"] = {"from": act["at"], "until": None}
 
 
-def fold(registry, sources, at="2026-12-18T00:00:00Z"):
+def fold(registry, sources, at="2026-12-17T23:01:00Z"):
     """Recompute entries from source occurrences; retain all unresolved inputs."""
     entries = []
     for source in sources:
@@ -193,7 +201,10 @@ def search(registry, index, form, scope):
 
 
 def mint(registry, term_id, scope, presented=None):
-    b = registry.by_id(term_id)
+    try:
+        b = registry.by_id(term_id)
+    except ValueError:
+        return {"disposition": "UNKNOWN_TERM_ID", "term_id": term_id}
     form = b["canonical_label"] if presented is None else presented
     result = registry.resolve(form, scope, "mint")
     if result["disposition"] != "RESOLVED":

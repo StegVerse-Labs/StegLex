@@ -12,7 +12,7 @@ def main():
     before = digest(sources)
     index = fold(registry, sources)
     acts = []
-    resolution_at = "2026-12-18T00:00:00Z"
+    resolution_at = "2026-12-17T23:01:00Z"
 
     def record_resolution(result, purpose):
         acts.append(receipt("resolution", resolution_at,
@@ -46,14 +46,14 @@ def main():
 
     target = registry.resolve("Task", "lane:Gemini")
     record_resolution(target, "select transition binding")
-    change = receipt("vocabulary_change", "2026-12-19T00:00:00Z",
+    change = receipt("vocabulary_change", "2026-12-17T23:02:00Z",
                      "demonstration-only rename of the seed mode",
                      governance="first-form demonstration", proposer="demonstration",
                      term_id=target["term_id"], outgoing="Task", incoming="Task mode")
     registry.transition(target["term_id"], "Task", "Task mode", change)
     after = digest(corpus())
     assert before == after
-    resolution_at = "2026-12-19T00:01:00Z"
+    resolution_at = "2026-12-17T23:03:00Z"
     new_index = fold(registry, sources, resolution_at)
     for entry in new_index["entries"]:
         record_resolution(entry["resolution"], "post-transition index fold: " + entry["locator"])
