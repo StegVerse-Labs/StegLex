@@ -160,25 +160,45 @@ first-form determination (§8), each carrying its provenance from the cited act.
    standing (its verified access and its outstanding determinations) under
    both labels.
 
-3. **`stegverse.dual-scope-seal/v1`** — canonical schema constant.
+3. **stegverse.goal-scope-seal/v1** — canonical schema constant.
+
    The seal schema string for the canonical registry's sealed scope, held as
    a `schema_constant` binding. It is the `const` carried by the repository
    schema itself (`schemas/canonical-task-registration-request.schema.json`,
-   `sealed_scope.schema`), verified against that file. The miswritten surface
-   form `stegverse.dualscope-seal/v1` is bound as a `surface_variant`: it
-   resolves for search and reading, it never mints, and a minting act
-   presented with it is refused under §6. (Specimen: the 2026-12-17
-   registration defect — a request whose hand-typed schema string differed
-   from the const failed the repository verifier closed until cured to the
-   const string the same day; the digest over the sealed scope was
-   unaffected, because the scope content never changed — only its
-   hand-typed name was wrong.)
-   Correction note, 2026-12-17: this item as first filed named the pair
-   inverted (the variant as canonical, the const as the variant). The
-   inversion was the spec author's error, found by the ClaudeChat lane's
-   independent determination on the first-form build (cycle CC-CHAT-R5,
-   HOLD on this item) and corrected here and in issue #1 the same day. The
-   build followed the filed text faithfully; the defect was in this text.
+   `sealed_scope.schema`; schema blob 412200d298e53c35a114265e9612da993864bfb9
+   at StegVerse-Labs/.github main 82a50ab1) and the `SEAL_SCHEMA` constant of
+   its checker (`scripts/goal_scope_seal.py`); the two are byte-equal.
+
+   This string is identified by its bytes, never by eye: 28 characters, in
+   which the segment after `stegverse.` is the four characters U+0067
+   U+006F U+0061 U+006C ("goal"), followed by `-scope-seal/v1`. Two
+   miswritten surface forms are bound as `surface_variant`: they resolve
+   for search and reading, they never mint, and a minting act presented
+   with either is refused under §6:
+
+   - `stegverse.dual-scope-seal/v1` (the same segment spelled with the characters U+0064
+     U+0075 U+0061 U+006C in place of the canonical four), and
+   - `stegverse.dualscope-seal/v1` (the hyphen between that segment and `scope` dropped).
+
+   (Specimen: the 2026-12-17 registration defect — a request whose
+   hand-typed schema string differed from the const failed the repository
+   verifier closed until cured to the const string the same day; the
+   digest over the sealed scope was unaffected, because the scope content
+   never changed — only its hand-typed name was wrong.)
+
+   Correction notes, 2026-12-17/18: this item as first filed named the
+   pair inverted (a variant as canonical, the const as the variant). The
+   spec author's first correction (commit f72d5927, issue #1 comment
+   7827243134) then named the U+0064 U+0075 U+0061 U+006C spelling as
+   canonical — also wrong: it had been read through a rendering in which
+   the canonical string's third segment is not reliably distinguishable
+   by eye. The ClaudeChat lane's cycle CC-CHAT-R7 correction (PR #2
+   comment 7828628059, issue #1 comment 7828628294) named the defect; the
+   byte-level comparison that settles it — schema const, checker
+   constant, and this text compared by codepoints — is recorded with
+   this correction. The rule this item now carries: a schema constant is
+   compared by codepoints or not at all. The build followed the filed
+   text faithfully at each stage; the defects were in this text.
 
 4. **Lane mode and model names** — versioned bindings.
    Each is a binding scoped to its lane, with its effective interval open and
