@@ -160,14 +160,25 @@ first-form determination (§8), each carrying its provenance from the cited act.
    standing (its verified access and its outstanding determinations) under
    both labels.
 
-3. **`stegverse.dualscope-seal/v1`** — canonical schema constant.
+3. **`stegverse.dual-scope-seal/v1`** — canonical schema constant.
    The seal schema string for the canonical registry's sealed scope, held as
-   a `schema_constant` binding. The miswritten surface form
-   `stegverse.dual-scope-seal/v1` is bound as a `surface_variant`: it resolves
-   for search and reading, it never mints, and a minting act presented with it
-   is refused under §6. (Specimen: the 2026-12-17 registration defect cured
-   the same day; the digest over the sealed scope was unaffected, because the
-   scope content never changed — only its hand-typed name was wrong.)
+   a `schema_constant` binding. It is the `const` carried by the repository
+   schema itself (`schemas/canonical-task-registration-request.schema.json`,
+   `sealed_scope.schema`), verified against that file. The miswritten surface
+   form `stegverse.dualscope-seal/v1` is bound as a `surface_variant`: it
+   resolves for search and reading, it never mints, and a minting act
+   presented with it is refused under §6. (Specimen: the 2026-12-17
+   registration defect — a request whose hand-typed schema string differed
+   from the const failed the repository verifier closed until cured to the
+   const string the same day; the digest over the sealed scope was
+   unaffected, because the scope content never changed — only its
+   hand-typed name was wrong.)
+   Correction note, 2026-12-17: this item as first filed named the pair
+   inverted (the variant as canonical, the const as the variant). The
+   inversion was the spec author's error, found by the ClaudeChat lane's
+   independent determination on the first-form build (cycle CC-CHAT-R5,
+   HOLD on this item) and corrected here and in issue #1 the same day. The
+   build followed the filed text faithfully; the defect was in this text.
 
 4. **Lane mode and model names** — versioned bindings.
    Each is a binding scoped to its lane, with its effective interval open and
