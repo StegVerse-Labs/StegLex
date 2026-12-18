@@ -1,0 +1,69 @@
+{
+  "bindings": [
+    {
+      "term_id": "TERM-SI",
+      "canonical_label": "SI",
+      "aliases": ["Super Intelligence", "AI", "Artificial Intelligence"],
+      "language_forms": [
+        {
+          "language": "es",
+          "surface_form": "Superinteligencia",
+          "source_surface_form": "Super Intelligence",
+          "class": "expansion",
+          "admitting_receipt": "DEMO-ADMISSION-SI-ES-001"
+        }
+      ]
+    },
+    {
+      "term_id": "TERM-ALLOW",
+      "canonical_label": "ALLOW",
+      "aliases": []
+    },
+    {
+      "term_id": "TERM-NON-ALLOW",
+      "canonical_label": "NON_ALLOW",
+      "aliases": []
+    },
+    {
+      "term_id": "TERM-NOT-ALLOW",
+      "canonical_label": "NOT_ALLOW",
+      "aliases": []
+    },
+    {
+      "term_id": "TERM-NOT-DENY",
+      "canonical_label": "NOT_DENY",
+      "aliases": []
+    },
+    {
+      "term_id": "TERM-DENY",
+      "canonical_label": "DENY",
+      "aliases": []
+    },
+    {
+      "term_id": "TERM-NONCE",
+      "canonical_label": "NONCE",
+      "aliases": []
+    },
+    {
+      "term_id": "TERM-FAIL-CLOSED",
+      "canonical_label": "FAIL_CLOSED",
+      "aliases": []
+    },
+    {
+      "term_id": "TERM-SEAL-SCHEMA",
+      "canonical_label": "stegverse.dual-scope-seal/v1",
+      "aliases": []
+    }
+  ],
+  "unbound_surfaces": ["fork", "rejoin"],
+  "admission_receipts": [
+    {
+      "receipt_id": "DEMO-ADMISSION-SI-ES-001",
+      "term_id": "TERM-SI",
+      "language": "es",
+      "surface_form": "Superinteligencia",
+      "class": "expansion",
+      "scope": "translation first-form demonstration only"
+    }
+  ]
+}
