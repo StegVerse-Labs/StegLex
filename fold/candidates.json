@@ -1,0 +1,8099 @@
+{
+ "build": "LEXICON-BUILD-01",
+ "candidates": [
+  {
+   "term_id": "TERM-RECORD",
+   "canonical_label": "record",
+   "status": "ADMITTED",
+   "occurrences": 457,
+   "sources": {
+    "anchor-canonical-form": 3,
+    "anchor-departure": 14,
+    "anchor-desk": 37,
+    "anchor-service": 9,
+    "api-key-bridge": 3,
+    "artkv": 4,
+    "assistant-at-work": 7,
+    "chamber": 7,
+    "content": 3,
+    "crossing-anatomy": 7,
+    "crossing-bench": 1,
+    "determination-desk": 51,
+    "development-structure": 8,
+    "device": 6,
+    "divergence-finder": 8,
+    "eos-app-connect": 1,
+    "eos-app-demo": 3,
+    "eos-app": 4,
+    "evidence-conjunct": 3,
+    "external-pinning": 5,
+    "first-installation": 4,
+    "index": 20,
+    "inherited-offset": 1,
+    "integration": 6,
+    "kv-assistant-capability": 3,
+    "kv-interface": 4,
+    "labels": 5,
+    "lane-engine": 1,
+    "local-lane": 1,
+    "membership": 8,
+    "placement-refusal": 7,
+    "projection": 6,
+    "proof-surfaces": 5,
+    "rail-changelog": 5,
+    "rail-registration": 3,
+    "ratings": 2,
+    "replay-bench": 26,
+    "reviewer": 5,
+    "settlement": 5,
+    "social": 8,
+    "stale-head-fork": 4,
+    "stegarchitecture": 16,
+    "stegneuro-attribution": 8,
+    "stegneuro-bench": 6,
+    "stegneuro-classification": 8,
+    "stegneuro-derivation": 9,
+    "stegneuro-localization": 6,
+    "stegneuro-noise-floor": 2,
+    "stegneuro-observation": 10,
+    "stegneuro-overlay": 11,
+    "stegneuro-path": 3,
+    "stegneuro": 12,
+    "structural-proofs": 19,
+    "the-language": 16,
+    "torn-tail": 3,
+    "two-orders": 5,
+    "walking-key": 7,
+    "workspace-capability": 1,
+    "x402": 2
+   },
+   "variants": {
+    "record": 395,
+    "Record": 22,
+    "records": 39,
+    "Records": 1
+   },
+   "aliases_proposed": [
+    "Record",
+    "records"
+   ],
+   "definition_evidence": "What it proves: the anchor chain's hashed form is now stated on the record, and any reader can recompute both chains from the statement alone, as the exhibit does for one entry.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "record",
+      "support": 0.991,
+      "base_rate": 0.004,
+      "count": 337,
+      "pairs": 340,
+      "variants": {
+       "record": 436,
+       "records": 17,
+       "recorded": 1,
+       "recording": 3,
+       "recordings": 1
+      }
+     },
+     {
+      "form": "swatachya",
+      "support": 0.321,
+      "base_rate": 0.105,
+      "count": 109,
+      "pairs": 340,
+      "variants": {
+       "swatachya": 68,
+       "swatahashi": 1,
+       "swatacha": 20,
+       "swatah": 3,
+       "swataha": 14,
+       "swata": 12,
+       "swatashi": 1,
+       "swatala": 5,
+       "swatachi": 8,
+       "swatache": 3,
+       "swatahsathich": 1,
+       "swatahala": 3,
+       "swatantra": 5,
+       "swatach": 1,
+       "swatahla": 1,
+       "swatahun": 1,
+       "swatachyach": 1
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "registro",
+      "support": 0.959,
+      "base_rate": 0.027,
+      "count": 326,
+      "pairs": 340,
+      "variants": {
+       "registro": 393,
+       "registros": 34,
+       "registra": 9,
+       "registrada": 4,
+       "registrados": 1,
+       "registrarse": 1,
+       "registrado": 1
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "registre",
+      "support": 0.529,
+      "base_rate": 0.006,
+      "count": 180,
+      "pairs": 340,
+      "variants": {
+       "registre": 203,
+       "registres": 14
+      }
+     },
+     {
+      "form": "enregistrement",
+      "support": 0.453,
+      "base_rate": 0.011,
+      "count": 154,
+      "pairs": 340,
+      "variants": {
+       "enregistrement": 181,
+       "enregistrements": 23,
+       "enregistre": 8,
+       "enregistrée": 4,
+       "enregistrer": 1
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "registro",
+      "support": 0.559,
+      "base_rate": 0.035,
+      "count": 190,
+      "pairs": 340,
+      "variants": {
+       "registro": 200,
+       "registrato": 6,
+       "registra": 8,
+       "registri": 15,
+       "registrata": 6,
+       "registrazione": 6,
+       "registrazioni": 2
+      }
+     },
+     {
+      "form": "record",
+      "support": 0.479,
+      "base_rate": 0.002,
+      "count": 163,
+      "pairs": 340,
+      "variants": {
+       "record": 232,
+       "records": 1
+      }
+     },
+     {
+      "form": "dal",
+      "support": 0.324,
+      "base_rate": 0.025,
+      "count": 110,
+      "pairs": 340,
+      "variants": {
+       "dal": 115
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "record",
+      "support": 0.953,
+      "base_rate": 0.001,
+      "count": 324,
+      "pairs": 340,
+      "variants": {
+       "record": 390,
+       "recordformaat": 2,
+       "records": 32,
+       "recordveld": 2,
+       "recordvorm": 1,
+       "recordstructuur": 1
+      }
+     },
+     {
+      "form": "uit",
+      "support": 0.353,
+      "base_rate": 0.057,
+      "count": 120,
+      "pairs": 340,
+      "variants": {
+       "uit": 135
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "記録",
+      "support": 0.771,
+      "base_rate": 0.017,
+      "count": 262,
+      "pairs": 340
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:record",
+    "es:registro",
+    "fr:registre",
+    "it:registro",
+    "nl:record",
+    "ja:記録"
+   ]
+  },
+  {
+   "term_id": "TERM-PAIR",
+   "canonical_label": "pair",
+   "status": "ADMITTED",
+   "occurrences": 228,
+   "sources": {
+    "anchor-departure": 1,
+    "anchor-service": 7,
+    "api-key-bridge": 1,
+    "artkv": 1,
+    "assistant-at-work": 2,
+    "chamber": 1,
+    "content": 2,
+    "crossing-anatomy": 16,
+    "crossing-bench": 8,
+    "determination-desk": 1,
+    "development-structure": 2,
+    "device": 1,
+    "divergence-finder": 5,
+    "eos-app-connect": 1,
+    "eos-app-demo": 2,
+    "eos-app": 1,
+    "evidence-conjunct": 3,
+    "external-pinning": 3,
+    "first-installation": 1,
+    "index": 6,
+    "inherited-offset": 18,
+    "integration": 2,
+    "kv-assistant-capability": 2,
+    "kv-interface": 1,
+    "labels": 1,
+    "lane-engine": 2,
+    "local-lane": 1,
+    "membership": 2,
+    "placement-refusal": 8,
+    "projection": 2,
+    "proof-surfaces": 1,
+    "rail-changelog": 18,
+    "rail-registration": 5,
+    "ratings": 1,
+    "reviewer": 1,
+    "settlement": 6,
+    "social": 1,
+    "stale-head-fork": 16,
+    "stegarchitecture": 1,
+    "stegneuro-attribution": 1,
+    "stegneuro-classification": 2,
+    "stegneuro-derivation": 1,
+    "stegneuro-localization": 1,
+    "stegneuro-noise-floor": 2,
+    "stegneuro-observation": 2,
+    "stegneuro-overlay": 20,
+    "stegneuro-path": 3,
+    "stegneuro": 5,
+    "structural-proofs": 9,
+    "the-language": 7,
+    "torn-tail": 9,
+    "two-orders": 2,
+    "walking-key": 1,
+    "workspace-capability": 8,
+    "x402": 1
+   },
+   "variants": {
+    "pair": 168,
+    "PAIR": 35,
+    "Pair": 6,
+    "pairs": 19
+   },
+   "aliases_proposed": [
+    "PAIR",
+    "Pair",
+    "pairs"
+   ],
+   "definition_evidence": "At this integration the pair is the placed anchor and the reader's recompute.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "jodi",
+      "support": 0.706,
+      "base_rate": 0.042,
+      "count": 96,
+      "pairs": 136,
+      "variants": {
+       "jodi": 126
+      }
+     },
+     {
+      "form": "integration",
+      "support": 0.368,
+      "base_rate": 0.003,
+      "count": 50,
+      "pairs": 136,
+      "variants": {
+       "integration": 50
+      }
+     },
+     {
+      "form": "pair",
+      "support": 0.324,
+      "base_rate": 0.001,
+      "count": 44,
+      "pairs": 136,
+      "variants": {
+       "pair": 81
+      }
+     },
+     {
+      "form": "kelela",
+      "support": 0.301,
+      "base_rate": 0.086,
+      "count": 41,
+      "pairs": 136,
+      "variants": {
+       "keleli": 8,
+       "kelele": 15,
+       "kelela": 28,
+       "kelelya": 11
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "par",
+      "support": 0.831,
+      "base_rate": 0.003,
+      "count": 113,
+      "pairs": 136,
+      "variants": {
+       "par": 158
+      }
+     },
+     {
+      "form": "integración",
+      "support": 0.368,
+      "base_rate": 0.012,
+      "count": 50,
+      "pairs": 136,
+      "variants": {
+       "integración": 50,
+       "integridad": 2
+      }
+     },
+     {
+      "form": "cada",
+      "support": 0.301,
+      "base_rate": 0.084,
+      "count": 41,
+      "pairs": 136,
+      "variants": {
+       "cada": 55
+      }
+     },
+     {
+      "form": "dos",
+      "support": 0.301,
+      "base_rate": 0.092,
+      "count": 41,
+      "pairs": 136,
+      "variants": {
+       "dos": 59
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "paire",
+      "support": 0.897,
+      "base_rate": 0.002,
+      "count": 122,
+      "pairs": 136,
+      "variants": {
+       "paire": 158,
+       "paires": 21
+      }
+     },
+     {
+      "form": "intégration",
+      "support": 0.368,
+      "base_rate": 0.011,
+      "count": 50,
+      "pairs": 136,
+      "variants": {
+       "intégration": 50,
+       "intégrité": 2
+      }
+     },
+     {
+      "form": "deux",
+      "support": 0.36,
+      "base_rate": 0.106,
+      "count": 49,
+      "pairs": 136,
+      "variants": {
+       "deux": 79
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "coppia",
+      "support": 0.897,
+      "base_rate": 0.0,
+      "count": 122,
+      "pairs": 136,
+      "variants": {
+       "coppia": 159,
+       "coppie": 19
+      }
+     },
+     {
+      "form": "integrazione",
+      "support": 0.368,
+      "base_rate": 0.012,
+      "count": 50,
+      "pairs": 136,
+      "variants": {
+       "integrazione": 50,
+       "integrità": 2
+      }
+     },
+     {
+      "form": "due",
+      "support": 0.324,
+      "base_rate": 0.088,
+      "count": 44,
+      "pairs": 136,
+      "variants": {
+       "due": 62
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "paar",
+      "support": 0.772,
+      "base_rate": 0.0,
+      "count": 105,
+      "pairs": 136,
+      "variants": {
+       "paar": 137
+      }
+     },
+     {
+      "form": "haar",
+      "support": 0.397,
+      "base_rate": 0.085,
+      "count": 54,
+      "pairs": 136,
+      "variants": {
+       "haar": 81
+      }
+     },
+     {
+      "form": "integratie",
+      "support": 0.368,
+      "base_rate": 0.011,
+      "count": 50,
+      "pairs": 136,
+      "variants": {
+       "integratie": 50,
+       "integriteitsprobleem": 1,
+       "integriteit": 1
+      }
+     },
+     {
+      "form": "twee",
+      "support": 0.309,
+      "base_rate": 0.084,
+      "count": 42,
+      "pairs": 136,
+      "variants": {
+       "twee": 58
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "ペア",
+      "support": 0.897,
+      "base_rate": 0.002,
+      "count": 122,
+      "pairs": 136
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:jodi",
+    "es:par",
+    "fr:paire",
+    "it:coppia",
+    "nl:paar",
+    "ja:ペア"
+   ]
+  },
+  {
+   "term_id": "TERM-CHAIN",
+   "canonical_label": "chain",
+   "status": "ADMITTED",
+   "occurrences": 211,
+   "sources": {
+    "anchor-canonical-form": 14,
+    "anchor-departure": 5,
+    "anchor-desk": 9,
+    "anchor-service": 7,
+    "artkv": 1,
+    "assistant-at-work": 2,
+    "chain-builder": 10,
+    "chamber": 2,
+    "crossing-anatomy": 1,
+    "crossing-bench": 2,
+    "determination-desk": 4,
+    "development-structure": 6,
+    "device": 5,
+    "eos-app-connect": 3,
+    "external-pinning": 12,
+    "first-installation": 1,
+    "index": 11,
+    "inherited-offset": 3,
+    "integration": 11,
+    "kv-assistant-capability": 1,
+    "kv-interface": 4,
+    "local-lane": 1,
+    "membership": 4,
+    "placement-refusal": 10,
+    "projection": 4,
+    "proof-surfaces": 2,
+    "rail-changelog": 8,
+    "replay-bench": 2,
+    "settlement": 7,
+    "social": 1,
+    "stale-head-fork": 5,
+    "stegarchitecture": 1,
+    "stegneuro-localization": 1,
+    "stegneuro-observation": 2,
+    "stegneuro-overlay": 4,
+    "stegneuro": 4,
+    "structural-proofs": 10,
+    "the-language": 1,
+    "torn-tail": 11,
+    "walking-key": 18,
+    "workspace-capability": 1
+   },
+   "variants": {
+    "Chain": 6,
+    "chain": 190,
+    "chains": 15
+   },
+   "aliases_proposed": [
+    "Chain",
+    "chains"
+   ],
+   "definition_evidence": "Fourth, the line stored in the chain file is ordinary JSON, with spaces after its colons and commas.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "chain",
+      "support": 0.817,
+      "base_rate": 0.0,
+      "count": 107,
+      "pairs": 131,
+      "variants": {
+       "chain": 175,
+       "chains": 7
+      }
+     },
+     {
+      "form": "anchor",
+      "support": 0.336,
+      "base_rate": 0.051,
+      "count": 44,
+      "pairs": 131,
+      "variants": {
+       "anchor": 60,
+       "anchored": 3,
+       "anchoring": 1,
+       "anchors": 1
+      }
+     },
+     {
+      "form": "tyacha",
+      "support": 0.328,
+      "base_rate": 0.082,
+      "count": 43,
+      "pairs": 131,
+      "variants": {
+       "tyacha": 21,
+       "tyachi": 15,
+       "tyache": 12,
+       "tyachyadware": 1,
+       "tyachyabaddal": 1,
+       "tyachyaparyant": 1,
+       "tyachyashi": 1,
+       "tyach": 5
+      }
+     },
+     {
+      "form": "tapasani",
+      "support": 0.313,
+      "base_rate": 0.062,
+      "count": 41,
+      "pairs": 131,
+      "variants": {
+       "tapasayla": 2,
+       "tapasato": 2,
+       "tapas": 6,
+       "tapasla": 1,
+       "tapasata": 7,
+       "tapasani": 11,
+       "tapasto": 6,
+       "tapasa": 3,
+       "tapasun": 3,
+       "tapasli": 2,
+       "tapasu": 3,
+       "tapasanyasaathi": 1,
+       "tapasle": 1
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "cadena",
+      "support": 0.985,
+      "base_rate": 0.002,
+      "count": 129,
+      "pairs": 131,
+      "variants": {
+       "cadena": 193,
+       "cadenas": 13,
+       "cadencia": 1
+      }
+     },
+     {
+      "form": "entrada",
+      "support": 0.305,
+      "base_rate": 0.053,
+      "count": 40,
+      "pairs": 131,
+      "variants": {
+       "entradas": 19,
+       "entrada": 57,
+       "entrar": 1,
+       "entra": 1
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "chaîne",
+      "support": 0.985,
+      "base_rate": 0.002,
+      "count": 129,
+      "pairs": 131,
+      "variants": {
+       "chaîne": 194,
+       "chaînes": 13
+      }
+     },
+     {
+      "form": "vérification",
+      "support": 0.382,
+      "base_rate": 0.072,
+      "count": 50,
+      "pairs": 131,
+      "variants": {
+       "vérifier": 11,
+       "vérifiée": 4,
+       "vérification": 21,
+       "vérificateur": 3,
+       "vérifie": 16,
+       "vérifiable": 2,
+       "vérifiant": 1,
+       "vérifié": 4,
+       "vérifiez": 1
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "catena",
+      "support": 0.985,
+      "base_rate": 0.0,
+      "count": 129,
+      "pairs": 131,
+      "variants": {
+       "catena": 193,
+       "catene": 13
+      }
+     },
+     {
+      "form": "verifica",
+      "support": 0.336,
+      "base_rate": 0.063,
+      "count": 44,
+      "pairs": 131,
+      "variants": {
+       "verificata": 6,
+       "verifica": 34,
+       "verificabile": 2,
+       "verificala": 1,
+       "verificando": 1,
+       "verificare": 5,
+       "verificato": 3,
+       "verificarla": 1,
+       "verificatore": 1,
+       "verification": 1
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "keten",
+      "support": 0.855,
+      "base_rate": 0.0,
+      "count": 112,
+      "pairs": 131,
+      "variants": {
+       "keten": 150,
+       "ketenbestand": 2,
+       "ketens": 12,
+       "ketenregel": 1,
+       "ketenrecept": 1,
+       "ketenrecord": 1,
+       "ketenvervoer": 1,
+       "ketenoppervlak": 1,
+       "ketenanker": 2
+      }
+     },
+     {
+      "form": "haar",
+      "support": 0.351,
+      "base_rate": 0.091,
+      "count": 46,
+      "pairs": 131,
+      "variants": {
+       "haar": 90
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "チェーン",
+      "support": 0.977,
+      "base_rate": 0.0,
+      "count": 128,
+      "pairs": 131
+     },
+     {
+      "form": "チェー",
+      "support": 0.977,
+      "base_rate": 0.0,
+      "count": 128,
+      "pairs": 131
+     },
+     {
+      "form": "ェーン",
+      "support": 0.977,
+      "base_rate": 0.0,
+      "count": 128,
+      "pairs": 131
+     },
+     {
+      "form": "ェー",
+      "support": 0.977,
+      "base_rate": 0.007,
+      "count": 128,
+      "pairs": 131
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:tapasani",
+    "es:cadena",
+    "fr:chaîne",
+    "it:catena",
+    "nl:keten",
+    "ja:チェーン"
+   ]
+  },
+  {
+   "term_id": "TERM-ACT",
+   "canonical_label": "act",
+   "status": "ADMITTED",
+   "occurrences": 230,
+   "sources": {
+    "anchor-canonical-form": 1,
+    "anchor-departure": 1,
+    "anchor-service": 5,
+    "api-key-bridge": 7,
+    "artkv": 1,
+    "assistant-at-work": 6,
+    "chamber": 3,
+    "content": 3,
+    "crossing-anatomy": 4,
+    "determination-desk": 8,
+    "development-structure": 5,
+    "device": 3,
+    "divergence-finder": 1,
+    "eos-app-connect": 1,
+    "eos-app-demo": 2,
+    "eos-app": 1,
+    "evidence-conjunct": 4,
+    "external-pinning": 1,
+    "first-installation": 1,
+    "index": 38,
+    "inherited-offset": 1,
+    "integration": 1,
+    "kv-assistant-capability": 7,
+    "kv-interface": 2,
+    "labels": 5,
+    "lane-engine": 1,
+    "local-lane": 1,
+    "membership": 1,
+    "placement-refusal": 3,
+    "projection": 2,
+    "proof-surfaces": 2,
+    "rail-changelog": 6,
+    "rail-registration": 1,
+    "ratings": 2,
+    "replay-bench": 2,
+    "reviewer": 2,
+    "settlement": 4,
+    "social": 10,
+    "stale-head-fork": 2,
+    "stegarchitecture": 27,
+    "stegneuro-attribution": 2,
+    "stegneuro-classification": 2,
+    "stegneuro-derivation": 1,
+    "stegneuro-localization": 1,
+    "stegneuro-noise-floor": 1,
+    "stegneuro-observation": 2,
+    "stegneuro-overlay": 1,
+    "stegneuro-path": 1,
+    "stegneuro": 1,
+    "structural-proofs": 11,
+    "the-language": 2,
+    "torn-tail": 1,
+    "two-orders": 7,
+    "walking-key": 1,
+    "workspace-capability": 9,
+    "x402": 9
+   },
+   "variants": {
+    "act": 165,
+    "acts": 64,
+    "Acts": 1
+   },
+   "aliases_proposed": [
+    "acts"
+   ],
+   "definition_evidence": "The lesson is that anchoring and attribution are one act: the work is fixed in place, and its makers are named on the same record that fixes it.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "kruti",
+      "support": 0.781,
+      "base_rate": 0.005,
+      "count": 139,
+      "pairs": 178,
+      "variants": {
+       "kruti": 124,
+       "krutisaathi": 2,
+       "krutibarobar": 1,
+       "krutivar": 1,
+       "krutila": 9,
+       "krutinchya": 5,
+       "krutichya": 8,
+       "krutinvarun": 3,
+       "krutimadhe": 1,
+       "krutichi": 4,
+       "krutinche": 1,
+       "krutincha": 2,
+       "krutit": 2,
+       "krutinviruddha": 1,
+       "kruticha": 6,
+       "krutine": 4,
+       "krutimadhye": 1,
+       "krutipramanech": 1,
+       "krutinich": 2,
+       "krutitil": 1,
+       "krutisathi": 2,
+       "krutiche": 2,
+       "krutinna": 1,
+       "krutipurvi": 1,
+       "krutisathich": 1
+      }
+     },
+     {
+      "form": "swatachya",
+      "support": 0.393,
+      "base_rate": 0.124,
+      "count": 70,
+      "pairs": 178,
+      "variants": {
+       "swatacha": 8,
+       "swatachya": 59,
+       "swataha": 6,
+       "swatachi": 4,
+       "swatala": 4,
+       "swata": 4,
+       "swatah": 4
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "acto",
+      "support": 0.663,
+      "base_rate": 0.0,
+      "count": 118,
+      "pairs": 178,
+      "variants": {
+       "acto": 154
+      }
+     },
+     {
+      "form": "propio",
+      "support": 0.36,
+      "base_rate": 0.101,
+      "count": 64,
+      "pairs": 178,
+      "variants": {
+       "propio": 56,
+       "propiedad": 2,
+       "propietario": 5,
+       "propias": 4,
+       "propia": 12,
+       "propiedades": 1,
+       "propios": 7
+      }
+     },
+     {
+      "form": "actos",
+      "support": 0.32,
+      "base_rate": 0.0,
+      "count": 57,
+      "pairs": 178,
+      "variants": {
+       "actos": 60
+      }
+     },
+     {
+      "form": "dos",
+      "support": 0.303,
+      "base_rate": 0.084,
+      "count": 54,
+      "pairs": 178,
+      "variants": {
+       "dos": 65
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "acte",
+      "support": 0.663,
+      "base_rate": 0.0,
+      "count": 118,
+      "pairs": 178,
+      "variants": {
+       "acte": 153
+      }
+     },
+     {
+      "form": "propre",
+      "support": 0.348,
+      "base_rate": 0.101,
+      "count": 62,
+      "pairs": 178,
+      "variants": {
+       "propre": 63,
+       "propriétaire": 13,
+       "propres": 10,
+       "propriété": 1,
+       "propriétés": 1
+      }
+     },
+     {
+      "form": "deux",
+      "support": 0.348,
+      "base_rate": 0.099,
+      "count": 62,
+      "pairs": 178,
+      "variants": {
+       "deux": 80
+      }
+     },
+     {
+      "form": "actes",
+      "support": 0.331,
+      "base_rate": 0.0,
+      "count": 59,
+      "pairs": 178,
+      "variants": {
+       "actes": 62
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "atto",
+      "support": 0.663,
+      "base_rate": 0.0,
+      "count": 118,
+      "pairs": 178,
+      "variants": {
+       "atto": 155
+      }
+     },
+     {
+      "form": "atti",
+      "support": 0.32,
+      "base_rate": 0.0,
+      "count": 57,
+      "pairs": 178,
+      "variants": {
+       "atti": 60
+      }
+     },
+     {
+      "form": "due",
+      "support": 0.315,
+      "base_rate": 0.081,
+      "count": 56,
+      "pairs": 178,
+      "variants": {
+       "due": 68
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "handeling",
+      "support": 0.815,
+      "base_rate": 0.008,
+      "count": 145,
+      "pairs": 178,
+      "variants": {
+       "handeling": 151,
+       "handelingen": 29,
+       "handen": 1,
+       "handelt": 4,
+       "handelen": 1
+      }
+     },
+     {
+      "form": "eigen",
+      "support": 0.348,
+      "base_rate": 0.097,
+      "count": 62,
+      "pairs": 178,
+      "variants": {
+       "eigen": 75,
+       "eigendom": 2,
+       "eigenaar": 13,
+       "eigenschappen": 1
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "行為",
+      "support": 0.983,
+      "base_rate": 0.004,
+      "count": 175,
+      "pairs": 178
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:kruti",
+    "es:acto",
+    "fr:acte",
+    "it:atto",
+    "nl:handeling",
+    "ja:行為"
+   ]
+  },
+  {
+   "term_id": "TERM-RECEIPT",
+   "canonical_label": "receipt",
+   "status": "ADMITTED",
+   "occurrences": 182,
+   "sources": {
+    "anchor-departure": 1,
+    "anchor-service": 2,
+    "api-key-bridge": 1,
+    "artkv": 1,
+    "assistant-at-work": 1,
+    "chamber": 1,
+    "content": 1,
+    "crossing-anatomy": 4,
+    "crossing-bench": 36,
+    "determination-desk": 8,
+    "development-structure": 1,
+    "device": 1,
+    "eos-app-connect": 4,
+    "eos-app-demo": 1,
+    "eos-app": 2,
+    "evidence-conjunct": 3,
+    "external-pinning": 3,
+    "first-installation": 1,
+    "index": 5,
+    "inherited-offset": 2,
+    "integration": 1,
+    "kv-assistant-capability": 3,
+    "kv-interface": 6,
+    "labels": 1,
+    "lane-engine": 1,
+    "local-lane": 1,
+    "membership": 1,
+    "projection": 2,
+    "proof-surfaces": 3,
+    "rail-changelog": 3,
+    "rail-registration": 6,
+    "ratings": 2,
+    "reviewer": 1,
+    "settlement": 3,
+    "social": 2,
+    "stale-head-fork": 2,
+    "stegarchitecture": 7,
+    "stegneuro-attribution": 3,
+    "stegneuro-classification": 3,
+    "stegneuro-derivation": 1,
+    "stegneuro-localization": 1,
+    "stegneuro-noise-floor": 1,
+    "stegneuro-observation": 2,
+    "stegneuro-overlay": 11,
+    "stegneuro-path": 1,
+    "stegneuro": 3,
+    "structural-proofs": 13,
+    "the-language": 9,
+    "torn-tail": 2,
+    "two-orders": 1,
+    "walking-key": 3,
+    "workspace-capability": 3,
+    "x402": 1
+   },
+   "variants": {
+    "receipt": 132,
+    "receipts": 41,
+    "Receipt": 8,
+    "Receipts": 1
+   },
+   "aliases_proposed": [
+    "Receipt",
+    "receipts"
+   ],
+   "definition_evidence": "A crossing is the rail's unit of work, and it issues exactly one pair of receipts for it.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "jodi",
+      "support": 0.53,
+      "base_rate": 0.056,
+      "count": 79,
+      "pairs": 149,
+      "variants": {
+       "jodi": 98
+      }
+     },
+     {
+      "form": "pavtyanchi",
+      "support": 0.45,
+      "base_rate": 0.0,
+      "count": 67,
+      "pairs": 149,
+      "variants": {
+       "pavtyanchi": 54,
+       "pavtya": 7,
+       "pavtyancha": 4,
+       "pavtyanvarun": 1,
+       "pavtyanmadhye": 1
+      }
+     },
+     {
+      "form": "pavati",
+      "support": 0.356,
+      "base_rate": 0.017,
+      "count": 53,
+      "pairs": 149,
+      "variants": {
+       "pavati": 61,
+       "pavatya": 3,
+       "pavativarun": 1,
+       "pavatache": 1,
+       "pavatyanchya": 1,
+       "pavatyansah": 1
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "recibo",
+      "support": 0.966,
+      "base_rate": 0.039,
+      "count": 144,
+      "pairs": 149,
+      "variants": {
+       "recibo": 122,
+       "recibe": 19,
+       "recibos": 36,
+       "recibió": 2,
+       "recibida": 1,
+       "recibido": 6,
+       "recibiendo": 1,
+       "recibir": 2,
+       "recibidas": 1,
+       "reciba": 1
+      }
+     },
+     {
+      "form": "dual",
+      "support": 0.362,
+      "base_rate": 0.002,
+      "count": 54,
+      "pairs": 149,
+      "variants": {
+       "dual": 54
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "reçu",
+      "support": 0.745,
+      "base_rate": 0.016,
+      "count": 111,
+      "pairs": 149,
+      "variants": {
+       "reçu": 129
+      }
+     },
+     {
+      "form": "double",
+      "support": 0.403,
+      "base_rate": 0.003,
+      "count": 60,
+      "pairs": 149,
+      "variants": {
+       "double": 60
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "ricevuta",
+      "support": 0.966,
+      "base_rate": 0.04,
+      "count": 144,
+      "pairs": 149,
+      "variants": {
+       "ricevuta": 128,
+       "riceve": 15,
+       "ricevute": 34,
+       "ricevimenti": 2,
+       "ricevuto": 7,
+       "ricevimento": 1,
+       "ricevono": 1,
+       "ricevere": 2,
+       "ricevi": 1
+      }
+     },
+     {
+      "form": "doppia",
+      "support": 0.403,
+      "base_rate": 0.002,
+      "count": 60,
+      "pairs": 149,
+      "variants": {
+       "doppia": 60
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "ontvangstbewijs",
+      "support": 0.919,
+      "base_rate": 0.034,
+      "count": 137,
+      "pairs": 149,
+      "variants": {
+       "ontvangstbewijs": 116,
+       "ontvangt": 14,
+       "ontvangstbewijzen": 26,
+       "ontvangstparen": 1,
+       "ontvangen": 10,
+       "ontvangst": 2,
+       "ontvangstketen": 2,
+       "ontvangstpaar": 4
+      }
+     },
+     {
+      "form": "dubbele",
+      "support": 0.403,
+      "base_rate": 0.002,
+      "count": 60,
+      "pairs": 149,
+      "variants": {
+       "dubbele": 60
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "領収書",
+      "support": 0.819,
+      "base_rate": 0.005,
+      "count": 122,
+      "pairs": 149
+     },
+     {
+      "form": "領収",
+      "support": 0.886,
+      "base_rate": 0.031,
+      "count": 132,
+      "pairs": 149
+     },
+     {
+      "form": "収書",
+      "support": 0.819,
+      "base_rate": 0.005,
+      "count": 122,
+      "pairs": 149
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:pavtyanchi",
+    "es:recibo",
+    "fr:reçu",
+    "it:ricevuta",
+    "nl:ontvangstbewijs",
+    "ja:領収"
+   ]
+  },
+  {
+   "term_id": "TERM-HASH",
+   "canonical_label": "hash",
+   "status": "ADMITTED",
+   "occurrences": 139,
+   "sources": {
+    "anchor-canonical-form": 8,
+    "anchor-departure": 8,
+    "anchor-desk": 30,
+    "anchor-service": 1,
+    "api-key-bridge": 4,
+    "chain-builder": 12,
+    "crossing-anatomy": 4,
+    "crossing-bench": 20,
+    "determination-desk": 9,
+    "divergence-finder": 5,
+    "external-pinning": 1,
+    "hash-check": 8,
+    "index": 8,
+    "placement-refusal": 3,
+    "projection": 2,
+    "replay-bench": 11,
+    "signing-bench": 1,
+    "stale-head-fork": 1,
+    "torn-tail": 2,
+    "two-orders": 1
+   },
+   "variants": {
+    "hash": 132,
+    "Hash": 7
+   },
+   "aliases_proposed": [
+    "Hash"
+   ],
+   "definition_evidence": "First, the entries are numbered from 1, and the first entry's prev is the literal word GENESIS, not a hash and not zeros.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "hash",
+      "support": 1.0,
+      "base_rate": 0.007,
+      "count": 103,
+      "pairs": 103,
+      "variants": {
+       "hash": 148
+      }
+     },
+     {
+      "form": "anchor",
+      "support": 0.35,
+      "base_rate": 0.056,
+      "count": 36,
+      "pairs": 103,
+      "variants": {
+       "anchor": 49,
+       "anchored": 4,
+       "anchors": 1
+      }
+     },
+     {
+      "form": "entry",
+      "support": 0.301,
+      "base_rate": 0.04,
+      "count": 31,
+      "pairs": 103,
+      "variants": {
+       "entry": 57
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "hash",
+      "support": 0.99,
+      "base_rate": 0.0,
+      "count": 102,
+      "pairs": 103,
+      "variants": {
+       "hash": 133
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "hash",
+      "support": 0.806,
+      "base_rate": 0.001,
+      "count": 83,
+      "pairs": 103,
+      "variants": {
+       "hash": 109
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "hash",
+      "support": 0.99,
+      "base_rate": 0.005,
+      "count": 102,
+      "pairs": 103,
+      "variants": {
+       "hash": 138
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "hash",
+      "support": 0.893,
+      "base_rate": 0.0,
+      "count": 92,
+      "pairs": 103,
+      "variants": {
+       "hash": 122
+      }
+     },
+     {
+      "form": "opnieuw",
+      "support": 0.33,
+      "base_rate": 0.039,
+      "count": 34,
+      "pairs": 103,
+      "variants": {
+       "opnieuw": 42
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "ハッシュ",
+      "support": 0.883,
+      "base_rate": 0.01,
+      "count": 91,
+      "pairs": 103
+     },
+     {
+      "form": "ハッシ",
+      "support": 0.883,
+      "base_rate": 0.01,
+      "count": 91,
+      "pairs": 103
+     },
+     {
+      "form": "ッシュ",
+      "support": 0.883,
+      "base_rate": 0.017,
+      "count": 91,
+      "pairs": 103
+     },
+     {
+      "form": "ッシ",
+      "support": 0.893,
+      "base_rate": 0.054,
+      "count": 92,
+      "pairs": 103
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:hash",
+    "es:hash",
+    "fr:hash",
+    "it:hash",
+    "nl:hash",
+    "ja:ッシ"
+   ]
+  },
+  {
+   "term_id": "TERM-ANCHOR",
+   "canonical_label": "anchor",
+   "status": "ADMITTED",
+   "occurrences": 126,
+   "sources": {
+    "anchor-canonical-form": 3,
+    "anchor-departure": 11,
+    "anchor-desk": 34,
+    "anchor-service": 8,
+    "crossing-anatomy": 4,
+    "crossing-bench": 2,
+    "determination-desk": 17,
+    "development-structure": 2,
+    "device": 1,
+    "divergence-finder": 1,
+    "external-pinning": 7,
+    "index": 5,
+    "integration": 4,
+    "placement-refusal": 4,
+    "projection": 3,
+    "replay-bench": 6,
+    "stegneuro-derivation": 4,
+    "stegneuro-localization": 1,
+    "stegneuro-observation": 1,
+    "structural-proofs": 1,
+    "torn-tail": 5,
+    "walking-key": 2
+   },
+   "variants": {
+    "Anchor": 7,
+    "anchor": 116,
+    "anchors": 3
+   },
+   "aliases_proposed": [
+    "Anchor",
+    "anchors"
+   ],
+   "definition_evidence": "What it proves: the anchor chain's hashed form is now stated on the record, and any reader can recompute both chains from the statement alone, as the exhibit does for one entry.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "anchor",
+      "support": 1.0,
+      "base_rate": 0.008,
+      "count": 96,
+      "pairs": 96,
+      "variants": {
+       "anchor": 131,
+       "anchored": 4,
+       "anchors": 3
+      }
+     },
+     {
+      "form": "hash",
+      "support": 0.406,
+      "base_rate": 0.058,
+      "count": 39,
+      "pairs": 96,
+      "variants": {
+       "hash": 59
+      }
+     },
+     {
+      "form": "chain",
+      "support": 0.375,
+      "base_rate": 0.056,
+      "count": 36,
+      "pairs": 96,
+      "variants": {
+       "chain": 68,
+       "chains": 3
+      }
+     },
+     {
+      "form": "punha",
+      "support": 0.302,
+      "base_rate": 0.061,
+      "count": 29,
+      "pairs": 96,
+      "variants": {
+       "punha": 43
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "ancla",
+      "support": 0.531,
+      "base_rate": 0.006,
+      "count": 51,
+      "pairs": 96,
+      "variants": {
+       "anclaje": 20,
+       "ancla": 49,
+       "anclado": 3,
+       "ancladas": 1,
+       "anclada": 2,
+       "anclas": 2
+      }
+     },
+     {
+      "form": "anchor",
+      "support": 0.469,
+      "base_rate": 0.002,
+      "count": 45,
+      "pairs": 96,
+      "variants": {
+       "anchored": 1,
+       "anchor": 57,
+       "anchors": 1
+      }
+     },
+     {
+      "form": "cadena",
+      "support": 0.396,
+      "base_rate": 0.074,
+      "count": 38,
+      "pairs": 96,
+      "variants": {
+       "cadena": 68,
+       "cadenas": 4
+      }
+     },
+     {
+      "form": "hash",
+      "support": 0.344,
+      "base_rate": 0.055,
+      "count": 33,
+      "pairs": 96,
+      "variants": {
+       "hash": 46
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "enregistrement",
+      "support": 0.531,
+      "base_rate": 0.09,
+      "count": 51,
+      "pairs": 96,
+      "variants": {
+       "enregistrement": 72,
+       "enregistrements": 5,
+       "enregistre": 3,
+       "enregistrés": 1,
+       "enregistrée": 1
+      }
+     },
+     {
+      "form": "anchor",
+      "support": 0.469,
+      "base_rate": 0.002,
+      "count": 45,
+      "pairs": 96,
+      "variants": {
+       "anchored": 1,
+       "anchor": 57,
+       "anchors": 1
+      }
+     },
+     {
+      "form": "chaîne",
+      "support": 0.396,
+      "base_rate": 0.074,
+      "count": 38,
+      "pairs": 96,
+      "variants": {
+       "chaîne": 69,
+       "chaînes": 4
+      }
+     },
+     {
+      "form": "ancre",
+      "support": 0.354,
+      "base_rate": 0.0,
+      "count": 34,
+      "pairs": 96,
+      "variants": {
+       "ancre": 47,
+       "ancres": 2
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "ancora",
+      "support": 0.531,
+      "base_rate": 0.025,
+      "count": 51,
+      "pairs": 96,
+      "variants": {
+       "ancoraggio": 22,
+       "ancora": 49,
+       "ancorato": 2,
+       "ancorate": 1,
+       "ancorata": 3,
+       "ancore": 2
+      }
+     },
+     {
+      "form": "record",
+      "support": 0.51,
+      "base_rate": 0.092,
+      "count": 49,
+      "pairs": 96,
+      "variants": {
+       "record": 81
+      }
+     },
+     {
+      "form": "anchor",
+      "support": 0.469,
+      "base_rate": 0.002,
+      "count": 45,
+      "pairs": 96,
+      "variants": {
+       "anchored": 1,
+       "anchor": 57,
+       "anchors": 1
+      }
+     },
+     {
+      "form": "catena",
+      "support": 0.396,
+      "base_rate": 0.072,
+      "count": 38,
+      "pairs": 96,
+      "variants": {
+       "catena": 68,
+       "catene": 4
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "anchor",
+      "support": 0.49,
+      "base_rate": 0.002,
+      "count": 47,
+      "pairs": 96,
+      "variants": {
+       "anchored": 1,
+       "anchor": 58,
+       "anchorregel": 1,
+       "anchors": 1
+      }
+     },
+     {
+      "form": "anker",
+      "support": 0.438,
+      "base_rate": 0.0,
+      "count": 42,
+      "pairs": 96,
+      "variants": {
+       "ankerketen": 13,
+       "anker": 38,
+       "ankerdienst": 4,
+       "ankers": 2,
+       "ankeridee": 1,
+       "ankercontrole": 1,
+       "ankerinvoer": 1
+      }
+     },
+     {
+      "form": "opnieuw",
+      "support": 0.302,
+      "base_rate": 0.043,
+      "count": 29,
+      "pairs": 96,
+      "variants": {
+       "opnieuw": 38
+      }
+     },
+     {
+      "form": "keten",
+      "support": 0.302,
+      "base_rate": 0.066,
+      "count": 29,
+      "pairs": 96,
+      "variants": {
+       "keten": 43,
+       "ketens": 4,
+       "ketenregel": 1,
+       "ketenrecord": 1,
+       "ketenanker": 2
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "アンカー",
+      "support": 0.688,
+      "base_rate": 0.004,
+      "count": 66,
+      "pairs": 96
+     },
+     {
+      "form": "アンカ",
+      "support": 0.688,
+      "base_rate": 0.005,
+      "count": 66,
+      "pairs": 96
+     },
+     {
+      "form": "ンカー",
+      "support": 0.688,
+      "base_rate": 0.004,
+      "count": 66,
+      "pairs": 96
+     },
+     {
+      "form": "アン",
+      "support": 0.688,
+      "base_rate": 0.006,
+      "count": 66,
+      "pairs": 96
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:anchor",
+    "es:ancla",
+    "fr:anchor",
+    "it:ancora",
+    "nl:anchor",
+    "ja:アンカー"
+   ]
+  },
+  {
+   "term_id": "TERM-SEGMENT",
+   "canonical_label": "segment",
+   "status": "ADMITTED",
+   "occurrences": 138,
+   "sources": {
+    "determination-desk": 7,
+    "index": 6,
+    "replay-bench": 2,
+    "stale-head-fork": 1,
+    "stegarchitecture": 5,
+    "stegneuro-attribution": 7,
+    "stegneuro-bench": 12,
+    "stegneuro-classification": 3,
+    "stegneuro-derivation": 14,
+    "stegneuro-localization": 16,
+    "stegneuro-noise-floor": 7,
+    "stegneuro-observation": 11,
+    "stegneuro-overlay": 5,
+    "stegneuro-path": 16,
+    "stegneuro": 15,
+    "structural-proofs": 1,
+    "torn-tail": 10
+   },
+   "variants": {
+    "segment": 117,
+    "Segment": 4,
+    "segments": 17
+   },
+   "aliases_proposed": [
+    "Segment",
+    "segments"
+   ],
+   "definition_evidence": "Fourth, every disposition is receipted into a segment as it lands, and the disposition of the case is the fold of the segment: ALLOW when every proposal against an established rule stands ALLOW, otherwise NON-ALLOW, deci",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "segment",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 73,
+      "pairs": 73,
+      "variants": {
+       "segment": 120,
+       "segments": 6
+      }
+     },
+     {
+      "form": "swatachya",
+      "support": 0.466,
+      "base_rate": 0.142,
+      "count": 34,
+      "pairs": 73,
+      "variants": {
+       "swatachya": 16,
+       "swatacha": 7,
+       "swataha": 3,
+       "swata": 3,
+       "swatachi": 1,
+       "swatantra": 6,
+       "swatache": 2,
+       "swatach": 1,
+       "swatala": 1,
+       "swatahala": 1,
+       "swatah": 1,
+       "swatachyach": 1
+      }
+     },
+     {
+      "form": "grade",
+      "support": 0.425,
+      "base_rate": 0.021,
+      "count": 31,
+      "pairs": 73,
+      "variants": {
+       "grade": 45,
+       "graded": 11,
+       "grades": 2
+      }
+     },
+     {
+      "form": "signal",
+      "support": 0.411,
+      "base_rate": 0.013,
+      "count": 30,
+      "pairs": 73,
+      "variants": {
+       "signal": 44,
+       "signals": 1
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "segmento",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 73,
+      "pairs": 73,
+      "variants": {
+       "segmento": 104,
+       "segmentos": 17,
+       "segment": 5
+      }
+     },
+     {
+      "form": "observación",
+      "support": 0.452,
+      "base_rate": 0.018,
+      "count": 33,
+      "pairs": 73,
+      "variants": {
+       "observación": 43,
+       "observaciones": 10,
+       "observador": 1,
+       "observado": 1,
+       "observation": 2,
+       "observa": 1,
+       "observadores": 1,
+       "observó": 1,
+       "observar": 1
+      }
+     },
+     {
+      "form": "señal",
+      "support": 0.411,
+      "base_rate": 0.011,
+      "count": 30,
+      "pairs": 73,
+      "variants": {
+       "señales": 3,
+       "señal": 40
+      }
+     },
+     {
+      "form": "derivación",
+      "support": 0.384,
+      "base_rate": 0.055,
+      "count": 28,
+      "pairs": 73,
+      "variants": {
+       "deriva": 11,
+       "derivación": 20,
+       "derivar": 1,
+       "derivarse": 2,
+       "derivado": 1,
+       "derivable": 1,
+       "derivaciones": 7,
+       "derivó": 2,
+       "derive": 1
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "segment",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 73,
+      "pairs": 73,
+      "variants": {
+       "segment": 109,
+       "segments": 17
+      }
+     },
+     {
+      "form": "observation",
+      "support": 0.438,
+      "base_rate": 0.016,
+      "count": 32,
+      "pairs": 73,
+      "variants": {
+       "observation": 45,
+       "observations": 10,
+       "observateur": 1,
+       "observé": 2,
+       "observateurs": 1,
+       "observés": 1
+      }
+     },
+     {
+      "form": "signal",
+      "support": 0.438,
+      "base_rate": 0.038,
+      "count": 32,
+      "pairs": 73,
+      "variants": {
+       "signaux": 3,
+       "signal": 42,
+       "signalé": 2,
+       "signaler": 1
+      }
+     },
+     {
+      "form": "registre",
+      "support": 0.411,
+      "base_rate": 0.121,
+      "count": 30,
+      "pairs": 73,
+      "variants": {
+       "registre": 40,
+       "registry": 1,
+       "registres": 2
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "segmento",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 73,
+      "pairs": 73,
+      "variants": {
+       "segmento": 104,
+       "segmenti": 17,
+       "segment": 5
+      }
+     },
+     {
+      "form": "segnale",
+      "support": 0.452,
+      "base_rate": 0.015,
+      "count": 33,
+      "pairs": 73,
+      "variants": {
+       "segnali": 3,
+       "segnale": 40,
+       "segnalato": 2,
+       "segnalazione": 1,
+       "segnato": 1,
+       "segnalare": 1,
+       "segna": 1
+      }
+     },
+     {
+      "form": "osservazione",
+      "support": 0.438,
+      "base_rate": 0.016,
+      "count": 32,
+      "pairs": 73,
+      "variants": {
+       "osservazione": 43,
+       "osservazioni": 10,
+       "osservatore": 1,
+       "osservato": 3,
+       "osserva": 1,
+       "osservatori": 1,
+       "osservati": 1
+      }
+     },
+     {
+      "form": "percorso",
+      "support": 0.438,
+      "base_rate": 0.019,
+      "count": 32,
+      "pairs": 73,
+      "variants": {
+       "percorsi": 7,
+       "percorso": 50,
+       "percorre": 1,
+       "percorri": 1,
+       "percorrendo": 1
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "segment",
+      "support": 0.986,
+      "base_rate": 0.0,
+      "count": 72,
+      "pairs": 73,
+      "variants": {
+       "segment": 104,
+       "segmenten": 14,
+       "segmentbestanden": 1,
+       "segmentnamen": 1,
+       "segmentverzameling": 1,
+       "segmentbestand": 1
+      }
+     },
+     {
+      "form": "signaal",
+      "support": 0.411,
+      "base_rate": 0.012,
+      "count": 30,
+      "pairs": 73,
+      "variants": {
+       "signaalkaart": 2,
+       "signaalmaat": 1,
+       "signaal": 33,
+       "signal": 2,
+       "signaalverlies": 2,
+       "signaalvertalingen": 1,
+       "signaalpad": 1,
+       "signalen": 1,
+       "signaaldegradatie": 1,
+       "signaalbank": 1
+      }
+     },
+     {
+      "form": "pad",
+      "support": 0.329,
+      "base_rate": 0.013,
+      "count": 24,
+      "pairs": 73,
+      "variants": {
+       "pad": 41
+      }
+     },
+     {
+      "form": "eerste",
+      "support": 0.301,
+      "base_rate": 0.049,
+      "count": 22,
+      "pairs": 73,
+      "variants": {
+       "eerste": 21,
+       "eerst": 5,
+       "eersteklas": 1
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "セグメント",
+      "support": 0.945,
+      "base_rate": 0.0,
+      "count": 69,
+      "pairs": 73
+     },
+     {
+      "form": "セグメン",
+      "support": 0.945,
+      "base_rate": 0.0,
+      "count": 69,
+      "pairs": 73
+     },
+     {
+      "form": "グメント",
+      "support": 0.945,
+      "base_rate": 0.0,
+      "count": 69,
+      "pairs": 73
+     },
+     {
+      "form": "メント",
+      "support": 0.959,
+      "base_rate": 0.006,
+      "count": 70,
+      "pairs": 73
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:segment",
+    "es:segmento",
+    "fr:segment",
+    "it:segmento",
+    "nl:segment",
+    "ja:メント"
+   ]
+  },
+  {
+   "term_id": "TERM-CROSSING",
+   "canonical_label": "crossing",
+   "status": "ADMITTED",
+   "occurrences": 126,
+   "sources": {
+    "crossing-anatomy": 7,
+    "crossing-bench": 19,
+    "evidence-conjunct": 6,
+    "index": 10,
+    "integration": 1,
+    "kv-assistant-capability": 1,
+    "placement-refusal": 2,
+    "rail-registration": 9,
+    "settlement": 6,
+    "stegarchitecture": 1,
+    "stegneuro-noise-floor": 4,
+    "stegneuro-observation": 2,
+    "stegneuro-overlay": 23,
+    "stegneuro-path": 9,
+    "stegneuro": 5,
+    "structural-proofs": 4,
+    "the-language": 6,
+    "torn-tail": 2,
+    "two-orders": 4,
+    "workspace-capability": 2,
+    "x402": 3
+   },
+   "variants": {
+    "Crossing": 10,
+    "crossing": 103,
+    "crossings": 11,
+    "Crossings": 1,
+    "CROSSING": 1
+   },
+   "aliases_proposed": [
+    "Crossing",
+    "crossings"
+   ],
+   "definition_evidence": "A crossing is the rail's unit of work, and it issues exactly one pair of receipts for it.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "crossing",
+      "support": 1.0,
+      "base_rate": 0.003,
+      "count": 90,
+      "pairs": 90,
+      "variants": {
+       "crossing": 118,
+       "crossings": 6,
+       "cross": 6
+      }
+     },
+     {
+      "form": "pratyek",
+      "support": 0.333,
+      "base_rate": 0.105,
+      "count": 30,
+      "pairs": 90,
+      "variants": {
+       "pratyek": 35,
+       "pratyekachya": 1,
+       "pratyekasaathi": 1,
+       "pratyeki": 1,
+       "pratyekavar": 2,
+       "pratyakshik": 1
+      }
+     },
+     {
+      "form": "don",
+      "support": 0.333,
+      "base_rate": 0.057,
+      "count": 30,
+      "pairs": 90,
+      "variants": {
+       "don": 43
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "cruce",
+      "support": 0.933,
+      "base_rate": 0.0,
+      "count": 84,
+      "pairs": 90,
+      "variants": {
+       "cruce": 103,
+       "cruces": 13
+      }
+     },
+     {
+      "form": "dos",
+      "support": 0.411,
+      "base_rate": 0.092,
+      "count": 37,
+      "pairs": 90,
+      "variants": {
+       "dos": 52
+      }
+     },
+     {
+      "form": "par",
+      "support": 0.3,
+      "base_rate": 0.071,
+      "count": 27,
+      "pairs": 90,
+      "variants": {
+       "par": 40
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "croisement",
+      "support": 0.7,
+      "base_rate": 0.002,
+      "count": 63,
+      "pairs": 90,
+      "variants": {
+       "croisement": 85,
+       "croisements": 8,
+       "croisé": 1,
+       "croisent": 1
+      }
+     },
+     {
+      "form": "deux",
+      "support": 0.478,
+      "base_rate": 0.107,
+      "count": 43,
+      "pairs": 90,
+      "variants": {
+       "deux": 66
+      }
+     },
+     {
+      "form": "paire",
+      "support": 0.333,
+      "base_rate": 0.074,
+      "count": 30,
+      "pairs": 90,
+      "variants": {
+       "paire": 39,
+       "paires": 8
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "attraversamento",
+      "support": 0.711,
+      "base_rate": 0.021,
+      "count": 64,
+      "pairs": 90,
+      "variants": {
+       "attraversamento": 76,
+       "attraversamenti": 12,
+       "attraverso": 4,
+       "attraversato": 2,
+       "attraversa": 6
+      }
+     },
+     {
+      "form": "due",
+      "support": 0.411,
+      "base_rate": 0.091,
+      "count": 37,
+      "pairs": 90,
+      "variants": {
+       "due": 51
+      }
+     },
+     {
+      "form": "coppia",
+      "support": 0.333,
+      "base_rate": 0.073,
+      "count": 30,
+      "pairs": 90,
+      "variants": {
+       "coppia": 40,
+       "coppie": 8
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "crossing",
+      "support": 0.522,
+      "base_rate": 0.001,
+      "count": 47,
+      "pairs": 90,
+      "variants": {
+       "crossing": 65,
+       "crossings": 6,
+       "crossingketen": 1,
+       "crossinggetrouwheid": 1,
+       "cross": 1
+      }
+     },
+     {
+      "form": "twee",
+      "support": 0.4,
+      "base_rate": 0.085,
+      "count": 36,
+      "pairs": 90,
+      "variants": {
+       "twee": 48
+      }
+     },
+     {
+      "form": "kruising",
+      "support": 0.356,
+      "base_rate": 0.002,
+      "count": 32,
+      "pairs": 90,
+      "variants": {
+       "kruising": 30,
+       "kruisingen": 2,
+       "kruisingsvolgorde": 1,
+       "kruiste": 2,
+       "kruist": 2,
+       "kruisen": 1
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "クロッシング",
+      "support": 0.5,
+      "base_rate": 0.0,
+      "count": 45,
+      "pairs": 90
+     },
+     {
+      "form": "クロッシン",
+      "support": 0.5,
+      "base_rate": 0.0,
+      "count": 45,
+      "pairs": 90
+     },
+     {
+      "form": "ロッシング",
+      "support": 0.5,
+      "base_rate": 0.0,
+      "count": 45,
+      "pairs": 90
+     },
+     {
+      "form": "ロッシン",
+      "support": 0.5,
+      "base_rate": 0.0,
+      "count": 45,
+      "pairs": 90
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:crossing",
+    "es:cruce",
+    "fr:croisement",
+    "it:attraversamento",
+    "nl:crossing",
+    "ja:クロッシング"
+   ]
+  },
+  {
+   "term_id": "TERM-KEY",
+   "canonical_label": "key",
+   "status": "ADMITTED",
+   "occurrences": 115,
+   "sources": {
+    "anchor-canonical-form": 1,
+    "anchor-departure": 4,
+    "api-key-bridge": 14,
+    "crossing-bench": 17,
+    "first-installation": 1,
+    "index": 3,
+    "lane-engine": 1,
+    "local-lane": 2,
+    "signing-bench": 49,
+    "structural-proofs": 1,
+    "walking-key": 22
+   },
+   "variants": {
+    "keys": 14,
+    "key": 98,
+    "Key": 3
+   },
+   "aliases_proposed": [
+    "Key",
+    "keys"
+   ],
+   "definition_evidence": "Third, that object is serialized as JSON with its keys in sorted order and the tight separators, a comma and a colon with no spaces: those bytes, and no others, are what the hash covers.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "key",
+      "support": 0.937,
+      "base_rate": 0.001,
+      "count": 59,
+      "pairs": 63,
+      "variants": {
+       "key": 113
+      }
+     },
+     {
+      "form": "sahi",
+      "support": 0.444,
+      "base_rate": 0.017,
+      "count": 28,
+      "pairs": 63,
+      "variants": {
+       "sahi": 58
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "clave",
+      "support": 0.968,
+      "base_rate": 0.001,
+      "count": 61,
+      "pairs": 63,
+      "variants": {
+       "claves": 22,
+       "clave": 92
+      }
+     },
+     {
+      "form": "firma",
+      "support": 0.413,
+      "base_rate": 0.015,
+      "count": 26,
+      "pairs": 63,
+      "variants": {
+       "firma": 30,
+       "firmas": 7,
+       "firmado": 8,
+       "firmar": 3,
+       "firmaron": 1,
+       "firmante": 1
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "clé",
+      "support": 0.778,
+      "base_rate": 0.0,
+      "count": 49,
+      "pairs": 63,
+      "variants": {
+       "clé": 91
+      }
+     },
+     {
+      "form": "signature",
+      "support": 0.333,
+      "base_rate": 0.046,
+      "count": 21,
+      "pairs": 63,
+      "variants": {
+       "signature": 24,
+       "signatures": 5,
+       "signataire": 2
+      }
+     },
+     {
+      "form": "vérifie",
+      "support": 0.302,
+      "base_rate": 0.092,
+      "count": 19,
+      "pairs": 63,
+      "variants": {
+       "vérificateur": 1,
+       "vérification": 4,
+       "vérifier": 3,
+       "vérifiée": 2,
+       "vérifie": 12,
+       "vérifieront": 1,
+       "vérifié": 1,
+       "vérifiable": 1
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "chiave",
+      "support": 0.968,
+      "base_rate": 0.001,
+      "count": 61,
+      "pairs": 63,
+      "variants": {
+       "chiavi": 21,
+       "chiave": 93
+      }
+     },
+     {
+      "form": "firma",
+      "support": 0.429,
+      "base_rate": 0.015,
+      "count": 27,
+      "pairs": 63,
+      "variants": {
+       "firma": 29,
+       "firmato": 15,
+       "firmare": 3,
+       "firmatario": 2,
+       "firmate": 1,
+       "firmata": 1
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "sleutel",
+      "support": 0.952,
+      "base_rate": 0.001,
+      "count": 60,
+      "pairs": 63,
+      "variants": {
+       "sleutels": 10,
+       "sleutelbrug": 2,
+       "sleutel": 81,
+       "sleutelpaar": 2,
+       "sleutelhygiëne": 1,
+       "sleutelloze": 1,
+       "sleutelgeschiedenis": 1
+      }
+     },
+     {
+      "form": "ondertekend",
+      "support": 0.397,
+      "base_rate": 0.026,
+      "count": 25,
+      "pairs": 63,
+      "variants": {
+       "ondertekent": 4,
+       "ondertekende": 8,
+       "ondertekenen": 3,
+       "onderteken": 3,
+       "ondertekend": 9,
+       "ondertekenaar": 2,
+       "ondertekeningssleutel": 1
+      }
+     },
+     {
+      "form": "handtekening",
+      "support": 0.302,
+      "base_rate": 0.007,
+      "count": 19,
+      "pairs": 63,
+      "variants": {
+       "handtekening": 23,
+       "handtekeningen": 5
+      }
+     }
+    ],
+    "ja": []
+   },
+   "language_forms_admitted": [
+    "mr:key",
+    "es:clave",
+    "fr:clé",
+    "it:chiave",
+    "nl:sleutel"
+   ]
+  },
+  {
+   "term_id": "TERM-STANDING",
+   "canonical_label": "standing",
+   "status": "ADMITTED",
+   "occurrences": 136,
+   "sources": {
+    "anchor-canonical-form": 2,
+    "anchor-departure": 2,
+    "anchor-service": 2,
+    "api-key-bridge": 1,
+    "artkv": 6,
+    "assistant-at-work": 7,
+    "chamber": 1,
+    "crossing-anatomy": 1,
+    "determination-desk": 7,
+    "development-structure": 2,
+    "device": 2,
+    "eos-app-connect": 3,
+    "eos-app-demo": 2,
+    "eos-app": 5,
+    "evidence-conjunct": 1,
+    "external-pinning": 1,
+    "first-installation": 3,
+    "index": 1,
+    "inherited-offset": 4,
+    "integration": 1,
+    "kv-assistant-capability": 2,
+    "kv-interface": 1,
+    "local-lane": 1,
+    "membership": 7,
+    "placement-refusal": 4,
+    "projection": 1,
+    "proof-surfaces": 2,
+    "reviewer": 1,
+    "stegarchitecture": 6,
+    "stegneuro-attribution": 2,
+    "stegneuro-bench": 4,
+    "stegneuro-classification": 6,
+    "stegneuro-derivation": 6,
+    "stegneuro-localization": 2,
+    "stegneuro-noise-floor": 3,
+    "stegneuro-observation": 6,
+    "stegneuro-overlay": 5,
+    "stegneuro-path": 2,
+    "stegneuro": 3,
+    "structural-proofs": 11,
+    "the-language": 2,
+    "two-orders": 3,
+    "walking-key": 2
+   },
+   "variants": {
+    "standing": 108,
+    "Standing": 5,
+    "standings": 4,
+    "STANDING": 19
+   },
+   "aliases_proposed": [
+    "STANDING",
+    "Standing",
+    "standings"
+   ],
+   "definition_evidence": "seq: 3\nprev: ff48646ba404dd274e02aa7dedc36d03f7af3a3aa3d87f84cea77a8f47bfe0a2\npayload: {\"digest\": \"18b02ec9c35209bfbe5b8f9eef7c5dfc2bbf77f55e2de7ae44a812b662373e14\", \"label\": \"\", \"issued_at\": \"2026-12-05T04:38:00Z\", \"pay",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "tyacha",
+      "support": 0.39,
+      "base_rate": 0.082,
+      "count": 41,
+      "pairs": 105,
+      "variants": {
+       "tyachi": 10,
+       "tyacha": 22,
+       "tyache": 15,
+       "tyachyadware": 1,
+       "tyach": 9,
+       "tyachyashi": 1,
+       "tyachyabaddal": 1
+      }
+     },
+     {
+      "form": "mhanun",
+      "support": 0.343,
+      "base_rate": 0.082,
+      "count": 36,
+      "pairs": 105,
+      "variants": {
+       "mhanun": 51,
+       "mhanunch": 2
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "posición",
+      "support": 0.371,
+      "base_rate": 0.018,
+      "count": 39,
+      "pairs": 105,
+      "variants": {
+       "posición": 45,
+       "posiciones": 6
+      }
+     },
+     {
+      "form": "cadena",
+      "support": 0.333,
+      "base_rate": 0.077,
+      "count": 35,
+      "pairs": 105,
+      "variants": {
+       "cadena": 47,
+       "cadenas": 5,
+       "cadencia": 3
+      }
+     },
+     {
+      "form": "pie",
+      "support": 0.333,
+      "base_rate": 0.014,
+      "count": 35,
+      "pairs": 105,
+      "variants": {
+       "pie": 41
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "position",
+      "support": 0.381,
+      "base_rate": 0.018,
+      "count": 40,
+      "pairs": 105,
+      "variants": {
+       "position": 47,
+       "positions": 7
+      }
+     },
+     {
+      "form": "chaîne",
+      "support": 0.324,
+      "base_rate": 0.077,
+      "count": 34,
+      "pairs": 105,
+      "variants": {
+       "chaîne": 47,
+       "chaînes": 5
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "posizione",
+      "support": 0.41,
+      "base_rate": 0.028,
+      "count": 43,
+      "pairs": 105,
+      "variants": {
+       "posizionata": 3,
+       "posizionamento": 4,
+       "posiziona": 1,
+       "posizione": 47,
+       "posizioni": 6
+      }
+     },
+     {
+      "form": "stesso",
+      "support": 0.333,
+      "base_rate": 0.084,
+      "count": 35,
+      "pairs": 105,
+      "variants": {
+       "stessa": 19,
+       "stesse": 4,
+       "stesso": 20,
+       "stessi": 1
+      }
+     },
+     {
+      "form": "piedi",
+      "support": 0.333,
+      "base_rate": 0.019,
+      "count": 35,
+      "pairs": 105,
+      "variants": {
+       "piedi": 42
+      }
+     },
+     {
+      "form": "catena",
+      "support": 0.324,
+      "base_rate": 0.076,
+      "count": 34,
+      "pairs": 105,
+      "variants": {
+       "catena": 47,
+       "catene": 5
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "staande",
+      "support": 0.429,
+      "base_rate": 0.032,
+      "count": 45,
+      "pairs": 105,
+      "variants": {
+       "staan": 19,
+       "staande": 30,
+       "staand": 8
+      }
+     },
+     {
+      "form": "haar",
+      "support": 0.39,
+      "base_rate": 0.093,
+      "count": 41,
+      "pairs": 105,
+      "variants": {
+       "haar": 70
+      }
+     },
+     {
+      "form": "standing",
+      "support": 0.324,
+      "base_rate": 0.006,
+      "count": 34,
+      "pairs": 105,
+      "variants": {
+       "standing": 45,
+       "standaard": 1,
+       "standings": 1
+      }
+     },
+     {
+      "form": "keten",
+      "support": 0.314,
+      "base_rate": 0.063,
+      "count": 33,
+      "pairs": 105,
+      "variants": {
+       "ketens": 5,
+       "ketenregel": 1,
+       "keten": 37,
+       "ketenbestand": 1
+      }
+     }
+    ],
+    "ja": []
+   },
+   "language_forms_admitted": [
+    "mr:tyacha",
+    "es:posición",
+    "fr:position",
+    "it:posizione",
+    "nl:staande"
+   ]
+  },
+  {
+   "term_id": "TERM-ENTRY",
+   "canonical_label": "entry",
+   "status": "ADMITTED",
+   "occurrences": 133,
+   "sources": {
+    "anchor-canonical-form": 7,
+    "anchor-departure": 11,
+    "anchor-desk": 6,
+    "anchor-service": 1,
+    "api-key-bridge": 2,
+    "chain-builder": 8,
+    "crossing-anatomy": 2,
+    "determination-desk": 7,
+    "development-structure": 2,
+    "divergence-finder": 17,
+    "index": 7,
+    "inherited-offset": 7,
+    "integration": 1,
+    "kv-assistant-capability": 1,
+    "kv-interface": 3,
+    "placement-refusal": 10,
+    "rail-changelog": 1,
+    "replay-bench": 6,
+    "social": 1,
+    "stale-head-fork": 8,
+    "stegarchitecture": 1,
+    "structural-proofs": 4,
+    "torn-tail": 7,
+    "two-orders": 3,
+    "walking-key": 10
+   },
+   "variants": {
+    "entry": 129,
+    "Entry": 4
+   },
+   "aliases_proposed": [
+    "Entry"
+   ],
+   "definition_evidence": "First, the entries are numbered from 1, and the first entry's prev is the literal word GENESIS, not a hash and not zeros.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "entry",
+      "support": 0.884,
+      "base_rate": 0.004,
+      "count": 76,
+      "pairs": 86,
+      "variants": {
+       "entry": 127
+      }
+     },
+     {
+      "form": "hash",
+      "support": 0.36,
+      "base_rate": 0.064,
+      "count": 31,
+      "pairs": 86,
+      "variants": {
+       "hash": 54
+      }
+     },
+     {
+      "form": "pratyek",
+      "support": 0.326,
+      "base_rate": 0.106,
+      "count": 28,
+      "pairs": 86,
+      "variants": {
+       "pratyek": 29,
+       "pratyakshik": 2,
+       "pratyeka": 1
+      }
+     },
+     {
+      "form": "anchor",
+      "support": 0.314,
+      "base_rate": 0.062,
+      "count": 27,
+      "pairs": 86,
+      "variants": {
+       "anchor": 33,
+       "anchoring": 2,
+       "anchored": 4,
+       "anchors": 1
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "entrada",
+      "support": 0.942,
+      "base_rate": 0.019,
+      "count": 81,
+      "pairs": 86,
+      "variants": {
+       "entradas": 16,
+       "entrada": 120,
+       "entrar": 1
+      }
+     },
+     {
+      "form": "cadena",
+      "support": 0.372,
+      "base_rate": 0.078,
+      "count": 32,
+      "pairs": 86,
+      "variants": {
+       "cadena": 55,
+       "cadenas": 3,
+       "cadencia": 2
+      }
+     },
+     {
+      "form": "hash",
+      "support": 0.337,
+      "base_rate": 0.057,
+      "count": 29,
+      "pairs": 86,
+      "variants": {
+       "hash": 45
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "entrée",
+      "support": 0.942,
+      "base_rate": 0.018,
+      "count": 81,
+      "pairs": 86,
+      "variants": {
+       "entrées": 16,
+       "entrée": 120
+      }
+     },
+     {
+      "form": "chaîne",
+      "support": 0.36,
+      "base_rate": 0.079,
+      "count": 31,
+      "pairs": 86,
+      "variants": {
+       "chaîne": 55,
+       "chaînes": 3
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "voce",
+      "support": 0.849,
+      "base_rate": 0.004,
+      "count": 73,
+      "pairs": 86,
+      "variants": {
+       "voce": 111
+      }
+     },
+     {
+      "form": "hash",
+      "support": 0.372,
+      "base_rate": 0.06,
+      "count": 32,
+      "pairs": 86,
+      "variants": {
+       "hash": 49
+      }
+     },
+     {
+      "form": "catena",
+      "support": 0.36,
+      "base_rate": 0.077,
+      "count": 31,
+      "pairs": 86,
+      "variants": {
+       "catena": 55,
+       "catene": 3
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "invoer",
+      "support": 0.407,
+      "base_rate": 0.009,
+      "count": 35,
+      "pairs": 86,
+      "variants": {
+       "invoer": 55,
+       "invoeren": 10,
+       "invoercode": 1,
+       "invoernummer": 1
+      }
+     },
+     {
+      "form": "keten",
+      "support": 0.326,
+      "base_rate": 0.066,
+      "count": 28,
+      "pairs": 86,
+      "variants": {
+       "ketenbestand": 1,
+       "keten": 41,
+       "ketens": 3,
+       "ketenregel": 1
+      }
+     },
+     {
+      "form": "hash",
+      "support": 0.314,
+      "base_rate": 0.051,
+      "count": 27,
+      "pairs": 86,
+      "variants": {
+       "hash": 42
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "エントリ",
+      "support": 0.872,
+      "base_rate": 0.012,
+      "count": 75,
+      "pairs": 86
+     },
+     {
+      "form": "ントリ",
+      "support": 0.872,
+      "base_rate": 0.012,
+      "count": 75,
+      "pairs": 86
+     },
+     {
+      "form": "エント",
+      "support": 0.872,
+      "base_rate": 0.012,
+      "count": 75,
+      "pairs": 86
+     },
+     {
+      "form": "トリ",
+      "support": 0.872,
+      "base_rate": 0.017,
+      "count": 75,
+      "pairs": 86
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:entry",
+    "es:entrada",
+    "fr:entrée",
+    "it:voce",
+    "nl:invoer",
+    "ja:エントリ"
+   ]
+  },
+  {
+   "term_id": "TERM-STATE",
+   "canonical_label": "state",
+   "status": "ADMITTED",
+   "occurrences": 89,
+   "sources": {
+    "anchor-canonical-form": 3,
+    "artkv": 1,
+    "assistant-at-work": 4,
+    "determination-desk": 3,
+    "device": 2,
+    "evidence-conjunct": 1,
+    "external-pinning": 3,
+    "index": 13,
+    "placement-refusal": 4,
+    "projection": 2,
+    "proof-surfaces": 1,
+    "rail-registration": 1,
+    "settlement": 4,
+    "social": 1,
+    "stegarchitecture": 6,
+    "stegneuro-attribution": 2,
+    "stegneuro-bench": 5,
+    "stegneuro-classification": 1,
+    "stegneuro-derivation": 7,
+    "stegneuro-localization": 2,
+    "stegneuro-observation": 1,
+    "stegneuro-path": 1,
+    "stegneuro": 3,
+    "structural-proofs": 2,
+    "the-language": 10,
+    "torn-tail": 2,
+    "two-orders": 3,
+    "workspace-capability": 1
+   },
+   "variants": {
+    "state": 62,
+    "State": 7,
+    "states": 19,
+    "STATE": 1
+   },
+   "aliases_proposed": [
+    "State",
+    "states"
+   ],
+   "definition_evidence": "A form that only its keeper can state is a claim, not a check.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "state",
+      "support": 0.452,
+      "base_rate": 0.002,
+      "count": 33,
+      "pairs": 73,
+      "variants": {
+       "statement": 2,
+       "state": 33,
+       "states": 3
+      }
+     },
+     {
+      "form": "pratyek",
+      "support": 0.329,
+      "base_rate": 0.108,
+      "count": 24,
+      "pairs": 73,
+      "variants": {
+       "pratyek": 26,
+       "pratyekasaathi": 2,
+       "pratyekasobat": 1,
+       "pratyakshik": 1,
+       "pratyakshikane": 1,
+       "pratyeka": 1
+      }
+     },
+     {
+      "form": "mhanun",
+      "support": 0.315,
+      "base_rate": 0.09,
+      "count": 23,
+      "pairs": 73,
+      "variants": {
+       "mhanun": 35
+      }
+     },
+     {
+      "form": "kelele",
+      "support": 0.301,
+      "base_rate": 0.097,
+      "count": 22,
+      "pairs": 73,
+      "variants": {
+       "keleli": 5,
+       "kelele": 12,
+       "kelela": 5,
+       "kelelya": 10
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "estado",
+      "support": 0.753,
+      "base_rate": 0.003,
+      "count": 55,
+      "pairs": 73,
+      "variants": {
+       "estados": 11,
+       "estado": 55
+      }
+     },
+     {
+      "form": "cada",
+      "support": 0.301,
+      "base_rate": 0.095,
+      "count": 22,
+      "pairs": 73,
+      "variants": {
+       "cada": 27
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "état",
+      "support": 0.63,
+      "base_rate": 0.002,
+      "count": 46,
+      "pairs": 73,
+      "variants": {
+       "état": 55
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "stato",
+      "support": 0.658,
+      "base_rate": 0.055,
+      "count": 48,
+      "pairs": 73,
+      "variants": {
+       "stato": 59
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "toestand",
+      "support": 0.479,
+      "base_rate": 0.002,
+      "count": 35,
+      "pairs": 73,
+      "variants": {
+       "toestanden": 8,
+       "toestand": 33,
+       "toestaat": 1,
+       "toestandsovergang": 1,
+       "toestandsovergangsvorm": 1,
+       "toestandsovergangen": 1
+      }
+     },
+     {
+      "form": "staat",
+      "support": 0.411,
+      "base_rate": 0.072,
+      "count": 30,
+      "pairs": 73,
+      "variants": {
+       "staat": 38,
+       "staatsnamen": 1,
+       "staatsovergangen": 1
+      }
+     },
+     {
+      "form": "geen",
+      "support": 0.315,
+      "base_rate": 0.09,
+      "count": 23,
+      "pairs": 73,
+      "variants": {
+       "geen": 31
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "状態",
+      "support": 0.74,
+      "base_rate": 0.005,
+      "count": 54,
+      "pairs": 73
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:state",
+    "es:estado",
+    "fr:état",
+    "it:stato",
+    "nl:toestand",
+    "ja:状態"
+   ]
+  },
+  {
+   "term_id": "TERM-EVIDENCE",
+   "canonical_label": "evidence",
+   "status": "ADMITTED",
+   "occurrences": 67,
+   "sources": {
+    "assistant-at-work": 2,
+    "crossing-anatomy": 1,
+    "determination-desk": 2,
+    "device": 1,
+    "evidence-conjunct": 10,
+    "index": 3,
+    "inherited-offset": 1,
+    "lane-engine": 4,
+    "projection": 1,
+    "ratings": 2,
+    "reviewer": 3,
+    "stegarchitecture": 2,
+    "stegneuro-attribution": 2,
+    "stegneuro-bench": 1,
+    "stegneuro-classification": 1,
+    "stegneuro-derivation": 2,
+    "stegneuro-noise-floor": 2,
+    "stegneuro-observation": 17,
+    "stegneuro-overlay": 3,
+    "stegneuro": 4,
+    "structural-proofs": 1,
+    "the-language": 1,
+    "torn-tail": 1
+   },
+   "variants": {
+    "evidence": 61,
+    "Evidence": 6
+   },
+   "aliases_proposed": [
+    "Evidence"
+   ],
+   "definition_evidence": "Standing is about provenance; correctness is graded on the answers' own evidence.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "purava",
+      "support": 0.98,
+      "base_rate": 0.016,
+      "count": 49,
+      "pairs": 50,
+      "variants": {
+       "puravyachya": 1,
+       "puravyavar": 7,
+       "purava": 45,
+       "puravyavarun": 1,
+       "puravyashivay": 1,
+       "puravyasah": 3,
+       "puravyacha": 1,
+       "puravya": 1,
+       "puravyane": 3,
+       "purave": 1
+      }
+     },
+     {
+      "form": "grade",
+      "support": 0.3,
+      "base_rate": 0.033,
+      "count": 15,
+      "pairs": 50,
+      "variants": {
+       "grade": 25,
+       "graded": 3,
+       "grades": 1
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "evidencia",
+      "support": 1.0,
+      "base_rate": 0.002,
+      "count": 50,
+      "pairs": 50,
+      "variants": {
+       "evidencia": 65,
+       "evidence": 4,
+       "evidenciada": 1
+      }
+     },
+     {
+      "form": "puede",
+      "support": 0.36,
+      "base_rate": 0.105,
+      "count": 18,
+      "pairs": 50,
+      "variants": {
+       "puede": 16,
+       "pueden": 5
+      }
+     },
+     {
+      "form": "derivación",
+      "support": 0.34,
+      "base_rate": 0.062,
+      "count": 17,
+      "pairs": 50,
+      "variants": {
+       "derivable": 1,
+       "derivan": 3,
+       "derivación": 8,
+       "deriva": 4,
+       "derivaciones": 4,
+       "derivarse": 1
+      }
+     },
+     {
+      "form": "califica",
+      "support": 0.32,
+      "base_rate": 0.034,
+      "count": 16,
+      "pairs": 50,
+      "variants": {
+       "califica": 9,
+       "calificaciones": 3,
+       "calificación": 9,
+       "calificarse": 1,
+       "calificado": 3
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "preuve",
+      "support": 0.98,
+      "base_rate": 0.018,
+      "count": 49,
+      "pairs": 50,
+      "variants": {
+       "preuves": 31,
+       "preuve": 34
+      }
+     },
+     {
+      "form": "dérivation",
+      "support": 0.34,
+      "base_rate": 0.061,
+      "count": 17,
+      "pairs": 50,
+      "variants": {
+       "dérivable": 1,
+       "dérivent": 2,
+       "dérivation": 8,
+       "dérivés": 1,
+       "dérive": 4,
+       "dérivations": 4,
+       "dérivée": 1
+      }
+     },
+     {
+      "form": "classe",
+      "support": 0.34,
+      "base_rate": 0.031,
+      "count": 17,
+      "pairs": 50,
+      "variants": {
+       "classes": 10,
+       "classe": 14,
+       "classent": 2,
+       "classez": 1,
+       "classification": 2,
+       "classées": 1,
+       "classée": 1
+      }
+     },
+     {
+      "form": "observation",
+      "support": 0.3,
+      "base_rate": 0.029,
+      "count": 15,
+      "pairs": 50,
+      "variants": {
+       "observation": 24,
+       "observé": 2,
+       "observations": 2
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "prova",
+      "support": 0.74,
+      "base_rate": 0.112,
+      "count": 37,
+      "pairs": 50,
+      "variants": {
+       "prova": 53
+      }
+     },
+     {
+      "form": "classe",
+      "support": 0.36,
+      "base_rate": 0.031,
+      "count": 18,
+      "pairs": 50,
+      "variants": {
+       "classi": 9,
+       "classifica": 1,
+       "classe": 15,
+       "classificalo": 1,
+       "classificazione": 2,
+       "classificato": 1
+      }
+     },
+     {
+      "form": "derivazione",
+      "support": 0.34,
+      "base_rate": 0.062,
+      "count": 17,
+      "pairs": 50,
+      "variants": {
+       "derivabile": 1,
+       "derivano": 2,
+       "derivazione": 8,
+       "derivate": 1,
+       "deriva": 4,
+       "derivazioni": 4,
+       "derivato": 1
+      }
+     },
+     {
+      "form": "cui",
+      "support": 0.32,
+      "base_rate": 0.08,
+      "count": 16,
+      "pairs": 50,
+      "variants": {
+       "cui": 20
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "bewijs",
+      "support": 0.98,
+      "base_rate": 0.12,
+      "count": 49,
+      "pairs": 50,
+      "variants": {
+       "bewijs": 47,
+       "bewijst": 16,
+       "bewijsconjunct": 1,
+       "bewijsobject": 2,
+       "bewijsklassen": 7,
+       "bewijsposities": 1,
+       "bewijsregel": 1,
+       "bewijsklasse": 3,
+       "bewijsreferenties": 2,
+       "bewijsregels": 1
+      }
+     },
+     {
+      "form": "haar",
+      "support": 0.44,
+      "base_rate": 0.104,
+      "count": 22,
+      "pairs": 50,
+      "variants": {
+       "haar": 37
+      }
+     },
+     {
+      "form": "kan",
+      "support": 0.3,
+      "base_rate": 0.095,
+      "count": 15,
+      "pairs": 50,
+      "variants": {
+       "kan": 18
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "証拠",
+      "support": 0.98,
+      "base_rate": 0.006,
+      "count": 49,
+      "pairs": 50
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:purava",
+    "es:evidencia",
+    "fr:preuve",
+    "it:prova",
+    "nl:bewijs",
+    "ja:証拠"
+   ]
+  },
+  {
+   "term_id": "TERM-RULE",
+   "canonical_label": "rule",
+   "status": "ADMITTED",
+   "occurrences": 102,
+   "sources": {
+    "anchor-departure": 1,
+    "determination-desk": 32,
+    "eos-app-demo": 2,
+    "index": 7,
+    "inherited-offset": 3,
+    "placement-refusal": 3,
+    "projection": 7,
+    "rail-changelog": 16,
+    "stegneuro-attribution": 1,
+    "stegneuro-bench": 5,
+    "stegneuro-classification": 1,
+    "stegneuro-derivation": 3,
+    "stegneuro-noise-floor": 6,
+    "stegneuro-observation": 2,
+    "stegneuro": 3,
+    "structural-proofs": 1,
+    "the-language": 7,
+    "torn-tail": 2
+   },
+   "variants": {
+    "rule": 67,
+    "rules": 29,
+    "Rule": 5,
+    "Rules": 1
+   },
+   "aliases_proposed": [
+    "Rule",
+    "rules"
+   ],
+   "definition_evidence": "Each is an outcome under the governance that produced it, and each is receipted with the rule that decided it, so the outcome can be evaluated under any other governance, including one that reverses it.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "niyam",
+      "support": 0.847,
+      "base_rate": 0.0,
+      "count": 50,
+      "pairs": 59,
+      "variants": {
+       "niyam": 59,
+       "niyamanchya": 1,
+       "niyamane": 4,
+       "niyama": 3,
+       "niyamacha": 1,
+       "niyamavaril": 1,
+       "niyamsanchacha": 1,
+       "niyamankhali": 5,
+       "niyamanviruddha": 4,
+       "niyamanmadhe": 1,
+       "niyamakhali": 1
+      }
+     },
+     {
+      "form": "pratyek",
+      "support": 0.373,
+      "base_rate": 0.109,
+      "count": 22,
+      "pairs": 59,
+      "variants": {
+       "pratyek": 29,
+       "pratyekatil": 1,
+       "pratyekasobat": 1,
+       "pratyakshit": 1
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "regla",
+      "support": 0.983,
+      "base_rate": 0.0,
+      "count": 58,
+      "pairs": 59,
+      "variants": {
+       "regla": 63,
+       "reglas": 29
+      }
+     },
+     {
+      "form": "cada",
+      "support": 0.356,
+      "base_rate": 0.095,
+      "count": 21,
+      "pairs": 59,
+      "variants": {
+       "cada": 31
+      }
+     },
+     {
+      "form": "derivación",
+      "support": 0.339,
+      "base_rate": 0.06,
+      "count": 20,
+      "pairs": 59,
+      "variants": {
+       "derivada": 1,
+       "derivadas": 2,
+       "derivaba": 1,
+       "deriva": 10,
+       "derivación": 16,
+       "derivan": 1,
+       "derivando": 1,
+       "derives": 3,
+       "derivar": 1,
+       "derivaciones": 1
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "règle",
+      "support": 0.983,
+      "base_rate": 0.017,
+      "count": 58,
+      "pairs": 59,
+      "variants": {
+       "règle": 64,
+       "règles": 29,
+       "règlement": 1
+      }
+     },
+     {
+      "form": "vérification",
+      "support": 0.356,
+      "base_rate": 0.09,
+      "count": 21,
+      "pairs": 59,
+      "variants": {
+       "vérification": 6,
+       "vérifie": 5,
+       "vérifications": 1,
+       "vérificateur": 2,
+       "vérifient": 1,
+       "vérifier": 3,
+       "vérifiables": 1,
+       "vérifiez": 2,
+       "vérifiée": 2,
+       "vérifiable": 1
+      }
+     },
+     {
+      "form": "dérivation",
+      "support": 0.322,
+      "base_rate": 0.06,
+      "count": 19,
+      "pairs": 59,
+      "variants": {
+       "dérivée": 1,
+       "dérivées": 2,
+       "dérivait": 1,
+       "dérive": 9,
+       "dérivation": 16,
+       "dérivent": 1,
+       "dérivant": 1,
+       "dériver": 1,
+       "dérivez": 2,
+       "dérivations": 1
+      }
+     },
+     {
+      "form": "chaque",
+      "support": 0.305,
+      "base_rate": 0.079,
+      "count": 18,
+      "pairs": 59,
+      "variants": {
+       "chaque": 24
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "regola",
+      "support": 0.983,
+      "base_rate": 0.001,
+      "count": 58,
+      "pairs": 59,
+      "variants": {
+       "regola": 63,
+       "regole": 29
+      }
+     },
+     {
+      "form": "stesso",
+      "support": 0.373,
+      "base_rate": 0.091,
+      "count": 22,
+      "pairs": 59,
+      "variants": {
+       "stesso": 13,
+       "stessi": 2,
+       "stesse": 7,
+       "stessa": 9
+      }
+     },
+     {
+      "form": "derivazione",
+      "support": 0.339,
+      "base_rate": 0.06,
+      "count": 20,
+      "pairs": 59,
+      "variants": {
+       "derivata": 1,
+       "derivate": 2,
+       "derivava": 1,
+       "deriva": 10,
+       "derivazione": 16,
+       "derivano": 1,
+       "derivando": 1,
+       "derives": 3,
+       "derivare": 1,
+       "derivarlo": 1,
+       "derivazioni": 1
+      }
+     },
+     {
+      "form": "ogni",
+      "support": 0.305,
+      "base_rate": 0.08,
+      "count": 18,
+      "pairs": 59,
+      "variants": {
+       "ogni": 25
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "regel",
+      "support": 0.831,
+      "base_rate": 0.022,
+      "count": 49,
+      "pairs": 59,
+      "variants": {
+       "regels": 25,
+       "regel": 54,
+       "regelverzameling": 2,
+       "regelartefact": 1,
+       "regelwijziging": 1,
+       "regelset": 1
+      }
+     },
+     {
+      "form": "haar",
+      "support": 0.322,
+      "base_rate": 0.107,
+      "count": 19,
+      "pairs": 59,
+      "variants": {
+       "haar": 35
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "ール",
+      "support": 0.559,
+      "base_rate": 0.079,
+      "count": 33,
+      "pairs": 59
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:niyam",
+    "es:regla",
+    "fr:règle",
+    "it:regola",
+    "nl:regel",
+    "ja:ール"
+   ]
+  },
+  {
+   "term_id": "TERM-TABLE",
+   "canonical_label": "table",
+   "status": "ADMITTED",
+   "occurrences": 100,
+   "sources": {
+    "anchor-canonical-form": 1,
+    "anchor-departure": 3,
+    "anchor-service": 1,
+    "api-key-bridge": 2,
+    "artkv": 1,
+    "assistant-at-work": 1,
+    "chamber": 1,
+    "content": 1,
+    "crossing-anatomy": 1,
+    "determination-desk": 1,
+    "development-structure": 1,
+    "device": 1,
+    "eos-app-connect": 1,
+    "eos-app-demo": 1,
+    "eos-app": 1,
+    "evidence-conjunct": 1,
+    "external-pinning": 1,
+    "first-installation": 3,
+    "index": 40,
+    "inherited-offset": 1,
+    "integration": 1,
+    "kv-assistant-capability": 1,
+    "kv-interface": 1,
+    "labels": 1,
+    "lane-engine": 1,
+    "local-lane": 1,
+    "membership": 1,
+    "placement-refusal": 1,
+    "projection": 1,
+    "proof-surfaces": 1,
+    "rail-changelog": 1,
+    "rail-registration": 1,
+    "ratings": 1,
+    "reviewer": 1,
+    "settlement": 1,
+    "social": 1,
+    "stale-head-fork": 1,
+    "stegarchitecture": 1,
+    "stegneuro-attribution": 1,
+    "stegneuro-bench": 1,
+    "stegneuro-classification": 1,
+    "stegneuro-derivation": 1,
+    "stegneuro-localization": 1,
+    "stegneuro-noise-floor": 1,
+    "stegneuro-observation": 1,
+    "stegneuro-overlay": 1,
+    "stegneuro-path": 1,
+    "stegneuro": 1,
+    "structural-proofs": 1,
+    "the-language": 2,
+    "torn-tail": 1,
+    "two-orders": 1,
+    "walking-key": 1,
+    "workspace-capability": 1,
+    "x402": 1
+   },
+   "variants": {
+    "table": 95,
+    "tables": 2,
+    "Tables": 1,
+    "Table": 2
+   },
+   "aliases_proposed": [
+    "Table",
+    "tables"
+   ],
+   "definition_evidence": "Either side can be audited without the other being opened, which is the point of the separation: the table holds records, the vault holds secrets, and the bridge is the only door between them.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "anukramanikekade",
+      "support": 0.564,
+      "base_rate": 0.0,
+      "count": 53,
+      "pairs": 94,
+      "variants": {
+       "anukramanike": 3,
+       "anukramanikekade": 50
+      }
+     },
+     {
+      "form": "parat",
+      "support": 0.564,
+      "base_rate": 0.033,
+      "count": 53,
+      "pairs": 94,
+      "variants": {
+       "parat": 53
+      }
+     },
+     {
+      "form": "table",
+      "support": 0.436,
+      "base_rate": 0.0,
+      "count": 41,
+      "pairs": 94,
+      "variants": {
+       "table": 44,
+       "tables": 2
+      }
+     },
+     {
+      "form": "aani",
+      "support": 0.362,
+      "base_rate": 0.025,
+      "count": 34,
+      "pairs": 94,
+      "variants": {
+       "aani": 73
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "índice",
+      "support": 0.574,
+      "base_rate": 0.006,
+      "count": 54,
+      "pairs": 94,
+      "variants": {
+       "índice": 53,
+       "índices": 1
+      }
+     },
+     {
+      "form": "volver",
+      "support": 0.564,
+      "base_rate": 0.014,
+      "count": 53,
+      "pairs": 94,
+      "variants": {
+       "volver": 53
+      }
+     },
+     {
+      "form": "tabla",
+      "support": 0.426,
+      "base_rate": 0.0,
+      "count": 40,
+      "pairs": 94,
+      "variants": {
+       "tabla": 42,
+       "tablas": 2
+      }
+     },
+     {
+      "form": "completa",
+      "support": 0.351,
+      "base_rate": 0.026,
+      "count": 33,
+      "pairs": 94,
+      "variants": {
+       "completa": 32,
+       "completitud": 1
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "table",
+      "support": 1.0,
+      "base_rate": 0.001,
+      "count": 94,
+      "pairs": 94,
+      "variants": {
+       "table": 64,
+       "tableau": 33,
+       "tableaux": 3,
+       "tables": 3
+      }
+     },
+     {
+      "form": "retourner",
+      "support": 0.564,
+      "base_rate": 0.014,
+      "count": 53,
+      "pairs": 94,
+      "variants": {
+       "retour": 3,
+       "retourner": 50
+      }
+     },
+     {
+      "form": "matières",
+      "support": 0.564,
+      "base_rate": 0.0,
+      "count": 53,
+      "pairs": 94,
+      "variants": {
+       "matières": 53
+      }
+     },
+     {
+      "form": "équivalents",
+      "support": 0.351,
+      "base_rate": 0.001,
+      "count": 33,
+      "pairs": 94,
+      "variants": {
+       "équivalents": 32,
+       "équivalence": 1
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "indice",
+      "support": 0.574,
+      "base_rate": 0.007,
+      "count": 54,
+      "pairs": 94,
+      "variants": {
+       "indice": 53,
+       "indici": 1
+      }
+     },
+     {
+      "form": "torna",
+      "support": 0.564,
+      "base_rate": 0.009,
+      "count": 53,
+      "pairs": 94,
+      "variants": {
+       "torna": 53
+      }
+     },
+     {
+      "form": "all",
+      "support": 0.564,
+      "base_rate": 0.044,
+      "count": 53,
+      "pairs": 94,
+      "variants": {
+       "all": 53
+      }
+     },
+     {
+      "form": "tabella",
+      "support": 0.426,
+      "base_rate": 0.0,
+      "count": 40,
+      "pairs": 94,
+      "variants": {
+       "tabella": 42,
+       "tabelle": 2
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "naar",
+      "support": 0.574,
+      "base_rate": 0.033,
+      "count": 54,
+      "pairs": 94,
+      "variants": {
+       "naar": 54
+      }
+     },
+     {
+      "form": "inhoudsopgave",
+      "support": 0.564,
+      "base_rate": 0.02,
+      "count": 53,
+      "pairs": 94,
+      "variants": {
+       "inhoudsopgave": 53
+      }
+     },
+     {
+      "form": "terug",
+      "support": 0.564,
+      "base_rate": 0.023,
+      "count": 53,
+      "pairs": 94,
+      "variants": {
+       "terug": 53
+      }
+     },
+     {
+      "form": "volledige",
+      "support": 0.351,
+      "base_rate": 0.02,
+      "count": 33,
+      "pairs": 94,
+      "variants": {
+       "volledige": 32,
+       "volledigheid": 1
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "目次に戻る",
+      "support": 0.564,
+      "base_rate": 0.0,
+      "count": 53,
+      "pairs": 94
+     },
+     {
+      "form": "次に戻る",
+      "support": 0.564,
+      "base_rate": 0.0,
+      "count": 53,
+      "pairs": 94
+     },
+     {
+      "form": "目次に戻",
+      "support": 0.564,
+      "base_rate": 0.0,
+      "count": 53,
+      "pairs": 94
+     },
+     {
+      "form": "次に戻",
+      "support": 0.564,
+      "base_rate": 0.0,
+      "count": 53,
+      "pairs": 94
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:anukramanikekade",
+    "es:índice",
+    "fr:table",
+    "it:indice",
+    "nl:naar",
+    "ja:目次に戻る"
+   ]
+  },
+  {
+   "term_id": "TERM-PATH",
+   "canonical_label": "path",
+   "status": "ADMITTED",
+   "occurrences": 94,
+   "sources": {
+    "artkv": 1,
+    "development-structure": 1,
+    "index": 5,
+    "stegarchitecture": 9,
+    "stegneuro-attribution": 11,
+    "stegneuro-bench": 5,
+    "stegneuro-classification": 7,
+    "stegneuro-derivation": 10,
+    "stegneuro-localization": 9,
+    "stegneuro-observation": 2,
+    "stegneuro-overlay": 1,
+    "stegneuro-path": 21,
+    "stegneuro": 11,
+    "structural-proofs": 1
+   },
+   "variants": {
+    "path": 73,
+    "Path": 5,
+    "paths": 16
+   },
+   "aliases_proposed": [
+    "Path",
+    "paths"
+   ],
+   "definition_evidence": "The student's check is the order of states: deposit, no standing, curation, standing, and no path in the exercise reaches standing by skipping the curation.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "segment",
+      "support": 0.596,
+      "base_rate": 0.032,
+      "count": 31,
+      "pairs": 52,
+      "variants": {
+       "segment": 62,
+       "segments": 5
+      }
+     },
+     {
+      "form": "swatachya",
+      "support": 0.519,
+      "base_rate": 0.145,
+      "count": 27,
+      "pairs": 52,
+      "variants": {
+       "swatachya": 14,
+       "swatachi": 2,
+       "swatache": 3,
+       "swataha": 1,
+       "swata": 5,
+       "swatantra": 2,
+       "swatah": 1,
+       "swatacha": 6,
+       "swatala": 1,
+       "swatachyach": 1
+      }
+     },
+     {
+      "form": "pratyek",
+      "support": 0.5,
+      "base_rate": 0.105,
+      "count": 26,
+      "pairs": 52,
+      "variants": {
+       "pratyek": 29,
+       "pratyakshik": 2,
+       "pratyekasobat": 1,
+       "pratyekavar": 2
+      }
+     },
+     {
+      "form": "tyacha",
+      "support": 0.481,
+      "base_rate": 0.09,
+      "count": 25,
+      "pairs": 52,
+      "variants": {
+       "tyache": 13,
+       "tyachi": 4,
+       "tyacha": 14,
+       "tyach": 8,
+       "tyachyabaddal": 1
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "camino",
+      "support": 0.635,
+      "base_rate": 0.005,
+      "count": 33,
+      "pairs": 52,
+      "variants": {
+       "camino": 49,
+       "caminos": 7
+      }
+     },
+     {
+      "form": "segmento",
+      "support": 0.596,
+      "base_rate": 0.032,
+      "count": 31,
+      "pairs": 52,
+      "variants": {
+       "segmento": 54,
+       "segment": 1,
+       "segmentos": 12
+      }
+     },
+     {
+      "form": "observación",
+      "support": 0.519,
+      "base_rate": 0.022,
+      "count": 27,
+      "pairs": 52,
+      "variants": {
+       "observación": 38,
+       "observaciones": 10,
+       "observado": 1,
+       "observation": 2,
+       "observa": 1,
+       "observadores": 1,
+       "observó": 1,
+       "observar": 1
+      }
+     },
+     {
+      "form": "derivación",
+      "support": 0.462,
+      "base_rate": 0.057,
+      "count": 24,
+      "pairs": 52,
+      "variants": {
+       "derivada": 2,
+       "deriva": 10,
+       "derivan": 1,
+       "derivación": 19,
+       "derivar": 1,
+       "derivarse": 2,
+       "derivado": 1,
+       "derivable": 1,
+       "derivó": 1
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "chemin",
+      "support": 0.962,
+      "base_rate": 0.001,
+      "count": 50,
+      "pairs": 52,
+      "variants": {
+       "chemin": 69,
+       "chemins": 13
+      }
+     },
+     {
+      "form": "segment",
+      "support": 0.596,
+      "base_rate": 0.032,
+      "count": 31,
+      "pairs": 52,
+      "variants": {
+       "segment": 55,
+       "segments": 12
+      }
+     },
+     {
+      "form": "observation",
+      "support": 0.5,
+      "base_rate": 0.021,
+      "count": 26,
+      "pairs": 52,
+      "variants": {
+       "observation": 40,
+       "observations": 10,
+       "observé": 2,
+       "observateurs": 1,
+       "observés": 1
+      }
+     },
+     {
+      "form": "dérivation",
+      "support": 0.462,
+      "base_rate": 0.056,
+      "count": 24,
+      "pairs": 52,
+      "variants": {
+       "dérivée": 3,
+       "dérive": 9,
+       "dérivés": 1,
+       "dérivation": 19,
+       "dériver": 1,
+       "dérivez": 2,
+       "dérivé": 3,
+       "dérivable": 1
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "percorso",
+      "support": 0.981,
+      "base_rate": 0.005,
+      "count": 51,
+      "pairs": 52,
+      "variants": {
+       "percorre": 3,
+       "percorso": 73,
+       "percorsi": 12,
+       "percorri": 1
+      }
+     },
+     {
+      "form": "segmento",
+      "support": 0.596,
+      "base_rate": 0.032,
+      "count": 31,
+      "pairs": 52,
+      "variants": {
+       "segmento": 54,
+       "segment": 1,
+       "segmenti": 12
+      }
+     },
+     {
+      "form": "osservazione",
+      "support": 0.5,
+      "base_rate": 0.021,
+      "count": 26,
+      "pairs": 52,
+      "variants": {
+       "osservazione": 38,
+       "osservazioni": 10,
+       "osservato": 3,
+       "osserva": 1,
+       "osservatori": 1,
+       "osservati": 1
+      }
+     },
+     {
+      "form": "segnale",
+      "support": 0.481,
+      "base_rate": 0.021,
+      "count": 25,
+      "pairs": 52,
+      "variants": {
+       "segnale": 30,
+       "segnali": 2,
+       "segnalato": 1,
+       "segnalazione": 1,
+       "segnalare": 1,
+       "segna": 1
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "pad",
+      "support": 0.788,
+      "base_rate": 0.0,
+      "count": 41,
+      "pairs": 52,
+      "variants": {
+       "pad": 62
+      }
+     },
+     {
+      "form": "segment",
+      "support": 0.577,
+      "base_rate": 0.032,
+      "count": 30,
+      "pairs": 52,
+      "variants": {
+       "segment": 52,
+       "segmenten": 9,
+       "segmentnamen": 1,
+       "segmentverzameling": 1
+      }
+     },
+     {
+      "form": "signaal",
+      "support": 0.423,
+      "base_rate": 0.018,
+      "count": 22,
+      "pairs": 52,
+      "variants": {
+       "signaal": 25,
+       "signaalkaart": 2,
+       "signaalmaat": 2,
+       "signaalprestaties": 1,
+       "signal": 2,
+       "signaalpad": 1,
+       "signaalbank": 1
+      }
+     },
+     {
+      "form": "eigen",
+      "support": 0.365,
+      "base_rate": 0.12,
+      "count": 19,
+      "pairs": 52,
+      "variants": {
+       "eigen": 25,
+       "eigenschappen": 1,
+       "eigenaar": 8
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "セグメント",
+      "support": 0.596,
+      "base_rate": 0.029,
+      "count": 31,
+      "pairs": 52
+     },
+     {
+      "form": "セグメン",
+      "support": 0.596,
+      "base_rate": 0.029,
+      "count": 31,
+      "pairs": 52
+     },
+     {
+      "form": "グメント",
+      "support": 0.596,
+      "base_rate": 0.029,
+      "count": 31,
+      "pairs": 52
+     },
+     {
+      "form": "グメン",
+      "support": 0.596,
+      "base_rate": 0.029,
+      "count": 31,
+      "pairs": 52
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:swatachya",
+    "es:camino",
+    "fr:chemin",
+    "it:percorso",
+    "nl:pad",
+    "ja:セグメント"
+   ]
+  },
+  {
+   "term_id": "TERM-WITNESS",
+   "canonical_label": "witness",
+   "status": "ADMITTED",
+   "occurrences": 21,
+   "sources": {
+    "crossing-bench": 15,
+    "external-pinning": 3,
+    "index": 3
+   },
+   "variants": {
+    "witness": 20,
+    "Witness": 1
+   },
+   "aliases_proposed": [],
+   "definition_evidence": "When a third party, a witness, also binds to the same crossing, the crossing is called something different.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "sakshidar",
+      "support": 0.778,
+      "base_rate": 0.004,
+      "count": 14,
+      "pairs": 18,
+      "variants": {
+       "sakshidar": 16,
+       "sakshidarasah": 1,
+       "sakshidarache": 1
+      }
+     },
+     {
+      "form": "crossing",
+      "support": 0.556,
+      "base_rate": 0.063,
+      "count": 10,
+      "pairs": 18,
+      "variants": {
+       "crossing": 14
+      }
+     },
+     {
+      "form": "bandhala",
+      "support": 0.444,
+      "base_rate": 0.035,
+      "count": 8,
+      "pairs": 18,
+      "variants": {
+       "bandhat": 1,
+       "bandhala": 4,
+       "bandhanan": 2,
+       "bandhane": 3,
+       "bandhan": 1,
+       "bandhlela": 1
+      }
+     },
+     {
+      "form": "paksha",
+      "support": 0.389,
+      "base_rate": 0.01,
+      "count": 7,
+      "pairs": 18,
+      "variants": {
+       "paksha": 6,
+       "pakshan": 1,
+       "pakshanchya": 1,
+       "pakshanchi": 3
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "testigo",
+      "support": 0.833,
+      "base_rate": 0.0,
+      "count": 15,
+      "pairs": 18,
+      "variants": {
+       "testigo": 19
+      }
+     },
+     {
+      "form": "cruce",
+      "support": 0.556,
+      "base_rate": 0.055,
+      "count": 10,
+      "pairs": 18,
+      "variants": {
+       "cruce": 14
+      }
+     },
+     {
+      "form": "dos",
+      "support": 0.5,
+      "base_rate": 0.108,
+      "count": 9,
+      "pairs": 18,
+      "variants": {
+       "dos": 11
+      }
+     },
+     {
+      "form": "recibo",
+      "support": 0.444,
+      "base_rate": 0.137,
+      "count": 8,
+      "pairs": 18,
+      "variants": {
+       "recibo": 9,
+       "recibos": 2,
+       "recibe": 1
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "témoin",
+      "support": 0.833,
+      "base_rate": 0.0,
+      "count": 15,
+      "pairs": 18,
+      "variants": {
+       "témoin": 19
+      }
+     },
+     {
+      "form": "croisement",
+      "support": 0.5,
+      "base_rate": 0.043,
+      "count": 9,
+      "pairs": 18,
+      "variants": {
+       "croisement": 13
+      }
+     },
+     {
+      "form": "deux",
+      "support": 0.5,
+      "base_rate": 0.127,
+      "count": 9,
+      "pairs": 18,
+      "variants": {
+       "deux": 11
+      }
+     },
+     {
+      "form": "parties",
+      "support": 0.444,
+      "base_rate": 0.075,
+      "count": 8,
+      "pairs": 18,
+      "variants": {
+       "parties": 8,
+       "partie": 3,
+       "partir": 1
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "testimone",
+      "support": 0.833,
+      "base_rate": 0.007,
+      "count": 15,
+      "pairs": 18,
+      "variants": {
+       "testimone": 19
+      }
+     },
+     {
+      "form": "incrocio",
+      "support": 0.5,
+      "base_rate": 0.012,
+      "count": 9,
+      "pairs": 18,
+      "variants": {
+       "incrocio": 13
+      }
+     },
+     {
+      "form": "ricevuta",
+      "support": 0.444,
+      "base_rate": 0.137,
+      "count": 8,
+      "pairs": 18,
+      "variants": {
+       "ricevuta": 9,
+       "ricevimenti": 2
+      }
+     },
+     {
+      "form": "nessun",
+      "support": 0.389,
+      "base_rate": 0.064,
+      "count": 7,
+      "pairs": 18,
+      "variants": {
+       "nessun": 5,
+       "nessuno": 2
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "getuige",
+      "support": 0.833,
+      "base_rate": 0.001,
+      "count": 15,
+      "pairs": 18,
+      "variants": {
+       "getuige": 17,
+       "getuigenbinding": 1
+      }
+     },
+     {
+      "form": "kruising",
+      "support": 0.5,
+      "base_rate": 0.019,
+      "count": 9,
+      "pairs": 18,
+      "variants": {
+       "kruising": 13
+      }
+     },
+     {
+      "form": "ontvangstbewijs",
+      "support": 0.444,
+      "base_rate": 0.127,
+      "count": 8,
+      "pairs": 18,
+      "variants": {
+       "ontvangstbewijs": 9,
+       "ontvangstbewijzen": 2
+      }
+     },
+     {
+      "form": "partijen",
+      "support": 0.389,
+      "base_rate": 0.013,
+      "count": 7,
+      "pairs": 18,
+      "variants": {
+       "partijen": 7,
+       "partij": 3,
+       "partijnamen": 1
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "証人",
+      "support": 0.833,
+      "base_rate": 0.0,
+      "count": 15,
+      "pairs": 18
+     },
+     {
+      "form": "ング",
+      "support": 0.556,
+      "base_rate": 0.071,
+      "count": 10,
+      "pairs": 18
+     },
+     {
+      "form": "クロ",
+      "support": 0.5,
+      "base_rate": 0.034,
+      "count": 9,
+      "pairs": 18
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:sakshidar",
+    "es:testigo",
+    "fr:témoin",
+    "it:testimone",
+    "nl:getuige",
+    "ja:証人"
+   ]
+  },
+  {
+   "term_id": "TERM-VAULT",
+   "canonical_label": "vault",
+   "status": "ADMITTED",
+   "occurrences": 18,
+   "sources": {
+    "api-key-bridge": 7,
+    "development-structure": 2,
+    "eos-app": 1,
+    "first-installation": 2,
+    "proof-surfaces": 4,
+    "structural-proofs": 2
+   },
+   "variants": {
+    "Vault": 4,
+    "vault": 14
+   },
+   "aliases_proposed": [
+    "Vault"
+   ],
+   "definition_evidence": "A KV's provider keys are produced for that KV, owned by that KV, and sealed in the SKAP Vault under that KV; the human owner's one irreducible act is authenticating the provider account at production.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "vault",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 12,
+      "pairs": 12,
+      "variants": {
+       "vault": 18
+      }
+     },
+     {
+      "form": "swatachya",
+      "support": 0.833,
+      "base_rate": 0.153,
+      "count": 10,
+      "pairs": 12,
+      "variants": {
+       "swatachya": 10,
+       "swataha": 3,
+       "swatachi": 2,
+       "swatacha": 2
+      }
+     },
+     {
+      "form": "record",
+      "support": 0.75,
+      "base_rate": 0.247,
+      "count": 9,
+      "pairs": 12,
+      "variants": {
+       "record": 8,
+       "records": 3
+      }
+     },
+     {
+      "form": "surfaces",
+      "support": 0.5,
+      "base_rate": 0.019,
+      "count": 6,
+      "pairs": 12,
+      "variants": {
+       "surfaces": 4,
+       "surface": 3
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "propia",
+      "support": 0.833,
+      "base_rate": 0.129,
+      "count": 10,
+      "pairs": 12,
+      "variants": {
+       "propiedad": 2,
+       "propietario": 1,
+       "propias": 2,
+       "propio": 5,
+       "propia": 8,
+       "propiedades": 1,
+       "propios": 1
+      }
+     },
+     {
+      "form": "bóveda",
+      "support": 0.833,
+      "base_rate": 0.0,
+      "count": 10,
+      "pairs": 12,
+      "variants": {
+       "bóveda": 15
+      }
+     },
+     {
+      "form": "instalación",
+      "support": 0.583,
+      "base_rate": 0.033,
+      "count": 7,
+      "pairs": 12,
+      "variants": {
+       "instalado": 1,
+       "instalación": 3,
+       "instala": 1,
+       "instalabilidad": 1,
+       "instalada": 1
+      }
+     },
+     {
+      "form": "reconocimiento",
+      "support": 0.5,
+      "base_rate": 0.025,
+      "count": 6,
+      "pairs": 12,
+      "variants": {
+       "reconocimiento": 3,
+       "reconoce": 2,
+       "reconstrucción": 3,
+       "reconstructibilidad": 1
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "coffre",
+      "support": 0.833,
+      "base_rate": 0.0,
+      "count": 10,
+      "pairs": 12,
+      "variants": {
+       "coffre": 15
+      }
+     },
+     {
+      "form": "propre",
+      "support": 0.75,
+      "base_rate": 0.128,
+      "count": 9,
+      "pairs": 12,
+      "variants": {
+       "propriétaire": 1,
+       "propres": 2,
+       "propriété": 1,
+       "propre": 12,
+       "propriétés": 1
+      }
+     },
+     {
+      "form": "enregistrement",
+      "support": 0.667,
+      "base_rate": 0.117,
+      "count": 8,
+      "pairs": 12,
+      "variants": {
+       "enregistrement": 6,
+       "enregistrements": 3,
+       "enregistre": 1
+      }
+     },
+     {
+      "form": "installation",
+      "support": 0.583,
+      "base_rate": 0.033,
+      "count": 7,
+      "pairs": 12,
+      "variants": {
+       "installé": 1,
+       "installation": 3,
+       "installe": 1,
+       "installabilité": 1,
+       "installée": 1
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "vault",
+      "support": 0.917,
+      "base_rate": 0.0,
+      "count": 11,
+      "pairs": 12,
+      "variants": {
+       "vault": 17
+      }
+     },
+     {
+      "form": "proprio",
+      "support": 0.75,
+      "base_rate": 0.075,
+      "count": 9,
+      "pairs": 12,
+      "variants": {
+       "proprietà": 3,
+       "proprietario": 1,
+       "proprie": 1,
+       "proprio": 7,
+       "propria": 5,
+       "propri": 1
+      }
+     },
+     {
+      "form": "record",
+      "support": 0.667,
+      "base_rate": 0.117,
+      "count": 8,
+      "pairs": 12,
+      "variants": {
+       "record": 9
+      }
+     },
+     {
+      "form": "installazione",
+      "support": 0.583,
+      "base_rate": 0.02,
+      "count": 7,
+      "pairs": 12,
+      "variants": {
+       "installato": 1,
+       "installazione": 3,
+       "installa": 1,
+       "installabilità": 1,
+       "installata": 1
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "vault",
+      "support": 0.917,
+      "base_rate": 0.0,
+      "count": 11,
+      "pairs": 12,
+      "variants": {
+       "vault": 17
+      }
+     },
+     {
+      "form": "eigen",
+      "support": 0.75,
+      "base_rate": 0.124,
+      "count": 9,
+      "pairs": 12,
+      "variants": {
+       "eigendom": 2,
+       "eigenaar": 1,
+       "eigen": 14,
+       "eigenschappen": 1
+      }
+     },
+     {
+      "form": "haar",
+      "support": 0.667,
+      "base_rate": 0.112,
+      "count": 8,
+      "pairs": 12,
+      "variants": {
+       "haar": 14
+      }
+     },
+     {
+      "form": "bewijst",
+      "support": 0.5,
+      "base_rate": 0.149,
+      "count": 6,
+      "pairs": 12,
+      "variants": {
+       "bewijst": 5,
+       "bewijsoppervlakken": 2,
+       "bewijs": 3
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "インストール",
+      "support": 0.583,
+      "base_rate": 0.018,
+      "count": 7,
+      "pairs": 12
+     },
+     {
+      "form": "ンストール",
+      "support": 0.583,
+      "base_rate": 0.018,
+      "count": 7,
+      "pairs": 12
+     },
+     {
+      "form": "インストー",
+      "support": 0.583,
+      "base_rate": 0.018,
+      "count": 7,
+      "pairs": 12
+     },
+     {
+      "form": "ボールト",
+      "support": 0.75,
+      "base_rate": 0.0,
+      "count": 9,
+      "pairs": 12
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:vault",
+    "es:propia",
+    "fr:coffre",
+    "it:vault",
+    "nl:vault",
+    "ja:ボールト"
+   ]
+  },
+  {
+   "term_id": "TERM-SEAL",
+   "canonical_label": "seal",
+   "status": "PROPOSED",
+   "occurrences": 4,
+   "sources": {
+    "determination-desk": 2,
+    "proof-surfaces": 1,
+    "the-language": 1
+   },
+   "variants": {
+    "seal": 3,
+    "seals": 1
+   },
+   "aliases_proposed": [],
+   "definition_evidence": "The seal is the SHA-256 of every line above it.",
+   "language_form_votes": {
+    "mr": [],
+    "es": [],
+    "fr": [],
+    "it": [],
+    "nl": [],
+    "ja": []
+   },
+   "language_forms_admitted": []
+  },
+  {
+   "term_id": "TERM-FOLD",
+   "canonical_label": "fold",
+   "status": "ADMITTED",
+   "occurrences": 40,
+   "sources": {
+    "determination-desk": 2,
+    "index": 1,
+    "labels": 6,
+    "lane-engine": 1,
+    "local-lane": 1,
+    "ratings": 4,
+    "reviewer": 6,
+    "stegarchitecture": 2,
+    "stegneuro-attribution": 3,
+    "stegneuro-derivation": 2,
+    "stegneuro": 2,
+    "the-language": 4,
+    "two-orders": 6
+   },
+   "variants": {
+    "fold": 30,
+    "folds": 10
+   },
+   "aliases_proposed": [
+    "folds"
+   ],
+   "definition_evidence": "Fourth, every disposition is receipted into a segment as it lands, and the disposition of the case is the fold of the segment: ALLOW when every proposal against an established rule stands ALLOW, otherwise NON-ALLOW, deci",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "fold",
+      "support": 0.923,
+      "base_rate": 0.004,
+      "count": 24,
+      "pairs": 26,
+      "variants": {
+       "fold": 34
+      }
+     },
+     {
+      "form": "karat",
+      "support": 0.538,
+      "base_rate": 0.148,
+      "count": 14,
+      "pairs": 26,
+      "variants": {
+       "karato": 7,
+       "karat": 8,
+       "karatat": 1,
+       "karate": 3,
+       "karata": 2
+      }
+     },
+     {
+      "form": "pratyek",
+      "support": 0.423,
+      "base_rate": 0.114,
+      "count": 11,
+      "pairs": 26,
+      "variants": {
+       "pratyek": 11,
+       "pratyeka": 1
+      }
+     },
+     {
+      "form": "kelelya",
+      "support": 0.423,
+      "base_rate": 0.102,
+      "count": 11,
+      "pairs": 26,
+      "variants": {
+       "kelelya": 9,
+       "keleli": 2,
+       "kelele": 4,
+       "kelela": 3
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "pliegue",
+      "support": 1.0,
+      "base_rate": 0.001,
+      "count": 26,
+      "pairs": 26,
+      "variants": {
+       "pliegues": 3,
+       "pliegue": 25,
+       "pliega": 7,
+       "pliegan": 1
+      }
+     },
+     {
+      "form": "calificaciones",
+      "support": 0.462,
+      "base_rate": 0.037,
+      "count": 12,
+      "pairs": 26,
+      "variants": {
+       "calificaciones": 10,
+       "califica": 6,
+       "calificación": 5,
+       "calificar": 1,
+       "calificado": 1,
+       "califique": 1
+      }
+     },
+     {
+      "form": "contra",
+      "support": 0.385,
+      "base_rate": 0.086,
+      "count": 10,
+      "pairs": 26,
+      "variants": {
+       "contra": 10,
+       "contratos": 1
+      }
+     },
+     {
+      "form": "puede",
+      "support": 0.385,
+      "base_rate": 0.109,
+      "count": 10,
+      "pairs": 26,
+      "variants": {
+       "puede": 8,
+       "pueden": 4,
+       "puedes": 1
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "pli",
+      "support": 0.769,
+      "base_rate": 0.0,
+      "count": 20,
+      "pairs": 26,
+      "variants": {
+       "pli": 25
+      }
+     },
+     {
+      "form": "chaque",
+      "support": 0.346,
+      "base_rate": 0.083,
+      "count": 9,
+      "pairs": 26,
+      "variants": {
+       "chaque": 9
+      }
+     },
+     {
+      "form": "être",
+      "support": 0.346,
+      "base_rate": 0.078,
+      "count": 9,
+      "pairs": 26,
+      "variants": {
+       "être": 11
+      }
+     },
+     {
+      "form": "vérification",
+      "support": 0.308,
+      "base_rate": 0.098,
+      "count": 8,
+      "pairs": 26,
+      "variants": {
+       "vérifiant": 2,
+       "vérification": 4,
+       "vérifié": 1,
+       "vérifiées": 1,
+       "vérifie": 2,
+       "vérifiée": 1,
+       "vérifiez": 1
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "piega",
+      "support": 0.885,
+      "base_rate": 0.003,
+      "count": 23,
+      "pairs": 26,
+      "variants": {
+       "piega": 31,
+       "piegato": 1,
+       "piegano": 1
+      }
+     },
+     {
+      "form": "valutazioni",
+      "support": 0.5,
+      "base_rate": 0.047,
+      "count": 13,
+      "pairs": 26,
+      "variants": {
+       "valutazioni": 9,
+       "valutazione": 7,
+       "valutato": 3,
+       "valuta": 1,
+       "valutare": 1
+      }
+     },
+     {
+      "form": "stessi",
+      "support": 0.462,
+      "base_rate": 0.096,
+      "count": 12,
+      "pairs": 26,
+      "variants": {
+       "stessi": 4,
+       "stessa": 4,
+       "stesso": 4,
+       "stesse": 1
+      }
+     },
+     {
+      "form": "essere",
+      "support": 0.346,
+      "base_rate": 0.081,
+      "count": 9,
+      "pairs": 26,
+      "variants": {
+       "essere": 11
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "vouw",
+      "support": 0.692,
+      "base_rate": 0.0,
+      "count": 18,
+      "pairs": 26,
+      "variants": {
+       "vouw": 22
+      }
+     },
+     {
+      "form": "beoordeling",
+      "support": 0.462,
+      "base_rate": 0.041,
+      "count": 12,
+      "pairs": 26,
+      "variants": {
+       "beoordeelt": 2,
+       "beoordeling": 5,
+       "beoordelingen": 4,
+       "beoordeeld": 5,
+       "beoordelaar": 2,
+       "beoordelingsles": 2,
+       "beoordelingsvouw": 1,
+       "beoordelen": 1
+      }
+     },
+     {
+      "form": "haar",
+      "support": 0.423,
+      "base_rate": 0.11,
+      "count": 11,
+      "pairs": 26,
+      "variants": {
+       "haar": 11
+      }
+     },
+     {
+      "form": "handelingen",
+      "support": 0.385,
+      "base_rate": 0.108,
+      "count": 10,
+      "pairs": 26,
+      "variants": {
+       "handelingen": 7,
+       "handeling": 3
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "であり",
+      "support": 0.538,
+      "base_rate": 0.099,
+      "count": 14,
+      "pairs": 26
+     },
+     {
+      "form": "折り",
+      "support": 0.846,
+      "base_rate": 0.004,
+      "count": 22,
+      "pairs": 26
+     },
+     {
+      "form": "レー",
+      "support": 0.654,
+      "base_rate": 0.067,
+      "count": 17,
+      "pairs": 26
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:fold",
+    "es:pliegue",
+    "fr:pli",
+    "it:piega",
+    "nl:vouw",
+    "ja:折り"
+   ]
+  },
+  {
+   "term_id": "TERM-GENESIS",
+   "canonical_label": "genesis",
+   "status": "ADMITTED",
+   "occurrences": 9,
+   "sources": {
+    "anchor-canonical-form": 1,
+    "anchor-desk": 2,
+    "determination-desk": 4,
+    "replay-bench": 1,
+    "the-language": 1
+   },
+   "variants": {
+    "GENESIS": 2,
+    "Genesis": 1,
+    "genesis": 6
+   },
+   "aliases_proposed": [
+    "GENESIS"
+   ],
+   "definition_evidence": "First, the entries are numbered from 1, and the first entry's prev is the literal word GENESIS, not a hash and not zeros.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "genesis",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 8,
+      "pairs": 8,
+      "variants": {
+       "genesis": 8
+      }
+     },
+     {
+      "form": "pratyek",
+      "support": 0.75,
+      "base_rate": 0.116,
+      "count": 6,
+      "pairs": 8,
+      "variants": {
+       "pratyek": 7
+      }
+     },
+     {
+      "form": "record",
+      "support": 0.75,
+      "base_rate": 0.249,
+      "count": 6,
+      "pairs": 8,
+      "variants": {
+       "record": 8
+      }
+     },
+     {
+      "form": "pasun",
+      "support": 0.625,
+      "base_rate": 0.03,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "pasun": 5
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "cada",
+      "support": 0.75,
+      "base_rate": 0.102,
+      "count": 6,
+      "pairs": 8,
+      "variants": {
+       "cada": 7
+      }
+     },
+     {
+      "form": "entrada",
+      "support": 0.625,
+      "base_rate": 0.074,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "entradas": 1,
+       "entrada": 9
+      }
+     },
+     {
+      "form": "génesis",
+      "support": 0.625,
+      "base_rate": 0.0,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "génesis": 5
+      }
+     },
+     {
+      "form": "hash",
+      "support": 0.625,
+      "base_rate": 0.072,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "hash": 10
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "enregistrement",
+      "support": 0.75,
+      "base_rate": 0.118,
+      "count": 6,
+      "pairs": 8,
+      "variants": {
+       "enregistrement": 8
+      }
+     },
+     {
+      "form": "genesis",
+      "support": 0.75,
+      "base_rate": 0.0,
+      "count": 6,
+      "pairs": 8,
+      "variants": {
+       "genesis": 6
+      }
+     },
+     {
+      "form": "chaque",
+      "support": 0.75,
+      "base_rate": 0.085,
+      "count": 6,
+      "pairs": 8,
+      "variants": {
+       "chaque": 7
+      }
+     },
+     {
+      "form": "entrée",
+      "support": 0.625,
+      "base_rate": 0.073,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "entrées": 1,
+       "entrée": 9
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "genesis",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 8,
+      "pairs": 8,
+      "variants": {
+       "genesis": 6,
+       "genesi": 2
+      }
+     },
+     {
+      "form": "record",
+      "support": 0.75,
+      "base_rate": 0.118,
+      "count": 6,
+      "pairs": 8,
+      "variants": {
+       "record": 8
+      }
+     },
+     {
+      "form": "ogni",
+      "support": 0.75,
+      "base_rate": 0.086,
+      "count": 6,
+      "pairs": 8,
+      "variants": {
+       "ogni": 7
+      }
+     },
+     {
+      "form": "voce",
+      "support": 0.625,
+      "base_rate": 0.054,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "voce": 9
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "genesis",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 8,
+      "pairs": 8,
+      "variants": {
+       "genesis": 8
+      }
+     },
+     {
+      "form": "record",
+      "support": 0.75,
+      "base_rate": 0.236,
+      "count": 6,
+      "pairs": 8,
+      "variants": {
+       "record": 8
+      }
+     },
+     {
+      "form": "vanaf",
+      "support": 0.625,
+      "base_rate": 0.011,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "vanaf": 5
+      }
+     },
+     {
+      "form": "hash",
+      "support": 0.625,
+      "base_rate": 0.064,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "hash": 10
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "エントリのハッ",
+      "support": 0.5,
+      "base_rate": 0.004,
+      "count": 4,
+      "pairs": 8
+     },
+     {
+      "form": "ントリのハッシ",
+      "support": 0.5,
+      "base_rate": 0.004,
+      "count": 4,
+      "pairs": 8
+     },
+     {
+      "form": "トリのハッシュ",
+      "support": 0.5,
+      "base_rate": 0.004,
+      "count": 4,
+      "pairs": 8
+     },
+     {
+      "form": "ジェネシスリン",
+      "support": 0.5,
+      "base_rate": 0.0,
+      "count": 4,
+      "pairs": 8
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:genesis",
+    "es:cada",
+    "fr:enregistrement",
+    "it:genesis",
+    "nl:genesis",
+    "ja:エントリのハッ"
+   ]
+  },
+  {
+   "term_id": "TERM-LANE",
+   "canonical_label": "lane",
+   "status": "ADMITTED",
+   "occurrences": 57,
+   "sources": {
+    "api-key-bridge": 1,
+    "eos-app": 1,
+    "external-pinning": 1,
+    "kv-assistant-capability": 1,
+    "labels": 2,
+    "lane-engine": 2,
+    "local-lane": 11,
+    "ratings": 8,
+    "reviewer": 7,
+    "stegarchitecture": 3,
+    "stegneuro-attribution": 7,
+    "stegneuro-derivation": 1,
+    "stegneuro-localization": 1,
+    "stegneuro-observation": 1,
+    "stegneuro": 5,
+    "structural-proofs": 5
+   },
+   "variants": {
+    "lane": 40,
+    "lanes": 12,
+    "Lane": 5
+   },
+   "aliases_proposed": [
+    "Lane",
+    "lanes"
+   ],
+   "definition_evidence": "StegVerse LLC's own keys follow the same form at the ecosystem's tier: the keys' property sits in KVs in every case, and lane pricing is provider API pricing for token use, carried in the bridge as rate data, not subscri",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "lane",
+      "support": 0.879,
+      "base_rate": 0.0,
+      "count": 29,
+      "pairs": 33,
+      "variants": {
+       "lane": 51
+      }
+     },
+     {
+      "form": "kelelya",
+      "support": 0.455,
+      "base_rate": 0.099,
+      "count": 15,
+      "pairs": 33,
+      "variants": {
+       "kelela": 4,
+       "kelele": 6,
+       "kelelya": 8,
+       "keleli": 3
+      }
+     },
+     {
+      "form": "asalelya",
+      "support": 0.333,
+      "base_rate": 0.056,
+      "count": 11,
+      "pairs": 33,
+      "variants": {
+       "asalelya": 8,
+       "asaleli": 1,
+       "asalela": 3
+      }
+     },
+     {
+      "form": "grade",
+      "support": 0.333,
+      "base_rate": 0.036,
+      "count": 11,
+      "pairs": 33,
+      "variants": {
+       "grades": 3,
+       "grade": 17
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "calificaciones",
+      "support": 0.485,
+      "base_rate": 0.034,
+      "count": 16,
+      "pairs": 33,
+      "variants": {
+       "calificación": 4,
+       "calificado": 3,
+       "calificaciones": 11,
+       "calificar": 1,
+       "califica": 7,
+       "calificados": 2
+      }
+     },
+     {
+      "form": "recibido",
+      "support": 0.424,
+      "base_rate": 0.134,
+      "count": 14,
+      "pairs": 33,
+      "variants": {
+       "recibos": 3,
+       "recibados": 1,
+       "recibada": 1,
+       "reciba": 1,
+       "recibado": 1,
+       "reciben": 1,
+       "recibe": 2,
+       "recibido": 4,
+       "recibo": 4
+      }
+     },
+     {
+      "form": "trabajo",
+      "support": 0.424,
+      "base_rate": 0.046,
+      "count": 14,
+      "pairs": 33,
+      "variants": {
+       "trabajen": 1,
+       "trabajo": 16,
+       "trabaja": 2,
+       "trabajan": 1
+      }
+     },
+     {
+      "form": "línea",
+      "support": 0.394,
+      "base_rate": 0.027,
+      "count": 13,
+      "pairs": 33,
+      "variants": {
+       "líneas": 10,
+       "línea": 14
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "voie",
+      "support": 0.515,
+      "base_rate": 0.001,
+      "count": 17,
+      "pairs": 33,
+      "variants": {
+       "voie": 31
+      }
+     },
+     {
+      "form": "voies",
+      "support": 0.485,
+      "base_rate": 0.0,
+      "count": 16,
+      "pairs": 33,
+      "variants": {
+       "voies": 16
+      }
+     },
+     {
+      "form": "travail",
+      "support": 0.424,
+      "base_rate": 0.048,
+      "count": 14,
+      "pairs": 33,
+      "variants": {
+       "travaillent": 2,
+       "travail": 16,
+       "travaillée": 1,
+       "travaille": 1
+      }
+     },
+     {
+      "form": "peut",
+      "support": 0.333,
+      "base_rate": 0.094,
+      "count": 11,
+      "pairs": 33,
+      "variants": {
+       "peut": 12
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "corsia",
+      "support": 0.818,
+      "base_rate": 0.0,
+      "count": 27,
+      "pairs": 33,
+      "variants": {
+       "corsie": 16,
+       "corsia": 31
+      }
+     },
+     {
+      "form": "valutazioni",
+      "support": 0.455,
+      "base_rate": 0.045,
+      "count": 15,
+      "pairs": 33,
+      "variants": {
+       "valutazione": 3,
+       "valutato": 4,
+       "valutazioni": 10,
+       "valutata": 2,
+       "valuta": 2,
+       "valutate": 2
+      }
+     },
+     {
+      "form": "ricevuta",
+      "support": 0.424,
+      "base_rate": 0.134,
+      "count": 14,
+      "pairs": 33,
+      "variants": {
+       "ricevimenti": 1,
+       "ricevutati": 1,
+       "ricevutata": 1,
+       "ricevutato": 2,
+       "ricevute": 3,
+       "riceve": 1,
+       "ricevuto": 1,
+       "ricevuta": 8
+      }
+     },
+     {
+      "form": "lavoro",
+      "support": 0.424,
+      "base_rate": 0.045,
+      "count": 14,
+      "pairs": 33,
+      "variants": {
+       "lavorino": 1,
+       "lavoro": 16,
+       "lavorata": 1,
+       "lavora": 1,
+       "lavorano": 1
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "beoordeeld",
+      "support": 0.515,
+      "base_rate": 0.038,
+      "count": 17,
+      "pairs": 33,
+      "variants": {
+       "beoordeling": 2,
+       "beoordeeld": 9,
+       "beoordelingen": 7,
+       "beoordelaar": 2,
+       "beoordelingsles": 2,
+       "beoordelingsweergave": 1,
+       "beoordeelt": 2,
+       "beoordelingsvouw": 1,
+       "beoordeelde": 1
+      }
+     },
+     {
+      "form": "ontvangen",
+      "support": 0.424,
+      "base_rate": 0.124,
+      "count": 14,
+      "pairs": 33,
+      "variants": {
+       "ontvangstbewijzen": 3,
+       "ontvangen": 10,
+       "ontvangt": 1,
+       "ontvangstbewijs": 4
+      }
+     },
+     {
+      "form": "haar",
+      "support": 0.394,
+      "base_rate": 0.11,
+      "count": 13,
+      "pairs": 33,
+      "variants": {
+       "haar": 21
+      }
+     },
+     {
+      "form": "lane",
+      "support": 0.394,
+      "base_rate": 0.0,
+      "count": 13,
+      "pairs": 33,
+      "variants": {
+       "lane": 23
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "レーン",
+      "support": 0.939,
+      "base_rate": 0.003,
+      "count": 31,
+      "pairs": 33
+     },
+     {
+      "form": "レー",
+      "support": 0.939,
+      "base_rate": 0.057,
+      "count": 31,
+      "pairs": 33
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:lane",
+    "es:calificaciones",
+    "fr:voie",
+    "it:corsia",
+    "nl:beoordeeld",
+    "ja:レーン"
+   ]
+  },
+  {
+   "term_id": "TERM-CHAMBER",
+   "canonical_label": "chamber",
+   "status": "ADMITTED",
+   "occurrences": 22,
+   "sources": {
+    "chamber": 4,
+    "eos-app": 1,
+    "labels": 1,
+    "local-lane": 3,
+    "ratings": 2,
+    "reviewer": 1,
+    "stegarchitecture": 1,
+    "stegneuro-attribution": 1,
+    "stegneuro-derivation": 1,
+    "stegneuro": 1,
+    "structural-proofs": 6
+   },
+   "variants": {
+    "Chamber": 4,
+    "chamber": 18
+   },
+   "aliases_proposed": [
+    "Chamber"
+   ],
+   "definition_evidence": "The chamber is where matters are determined.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "chamber",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 19,
+      "pairs": 19,
+      "variants": {
+       "chamber": 21
+      }
+     },
+     {
+      "form": "ratings",
+      "support": 0.421,
+      "base_rate": 0.009,
+      "count": 8,
+      "pairs": 19,
+      "variants": {
+       "ratings": 11
+      }
+     },
+     {
+      "form": "asalelya",
+      "support": 0.368,
+      "base_rate": 0.058,
+      "count": 7,
+      "pairs": 19,
+      "variants": {
+       "asalelya": 6,
+       "asalela": 2
+      }
+     },
+     {
+      "form": "tyache",
+      "support": 0.368,
+      "base_rate": 0.102,
+      "count": 7,
+      "pairs": 19,
+      "variants": {
+       "tyacha": 2,
+       "tyache": 3,
+       "tyachi": 2,
+       "tyachyaparyant": 1
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "cámara",
+      "support": 0.895,
+      "base_rate": 0.001,
+      "count": 17,
+      "pairs": 19,
+      "variants": {
+       "cámara": 19
+      }
+     },
+     {
+      "form": "calificaciones",
+      "support": 0.526,
+      "base_rate": 0.038,
+      "count": 10,
+      "pairs": 19,
+      "variants": {
+       "calificaciones": 12,
+       "calificación": 1,
+       "califica": 2,
+       "calificado": 1,
+       "calificados": 1
+      }
+     },
+     {
+      "form": "recibido",
+      "support": 0.421,
+      "base_rate": 0.137,
+      "count": 8,
+      "pairs": 19,
+      "variants": {
+       "recibado": 1,
+       "reciba": 1,
+       "reciben": 1,
+       "recibido": 5,
+       "recibo": 3,
+       "recibos": 1,
+       "recibe": 1
+      }
+     },
+     {
+      "form": "trabajo",
+      "support": 0.421,
+      "base_rate": 0.05,
+      "count": 8,
+      "pairs": 19,
+      "variants": {
+       "trabaja": 2,
+       "trabajo": 10
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "chambre",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 19,
+      "pairs": 19,
+      "variants": {
+       "chambre": 19,
+       "chamber": 2
+      }
+     },
+     {
+      "form": "travail",
+      "support": 0.421,
+      "base_rate": 0.052,
+      "count": 8,
+      "pairs": 19,
+      "variants": {
+       "travaille": 2,
+       "travail": 10
+      }
+     },
+     {
+      "form": "voie",
+      "support": 0.368,
+      "base_rate": 0.008,
+      "count": 7,
+      "pairs": 19,
+      "variants": {
+       "voie": 12
+      }
+     },
+     {
+      "form": "détermination",
+      "support": 0.316,
+      "base_rate": 0.031,
+      "count": 6,
+      "pairs": 19,
+      "variants": {
+       "déterminées": 1,
+       "détermination": 4,
+       "déterministe": 1,
+       "déterminer": 1,
+       "déterminations": 2
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "camera",
+      "support": 0.895,
+      "base_rate": 0.001,
+      "count": 17,
+      "pairs": 19,
+      "variants": {
+       "camera": 19
+      }
+     },
+     {
+      "form": "valutazioni",
+      "support": 0.526,
+      "base_rate": 0.049,
+      "count": 10,
+      "pairs": 19,
+      "variants": {
+       "valutazioni": 11,
+       "valutazione": 1,
+       "valutato": 1,
+       "valutate": 1
+      }
+     },
+     {
+      "form": "ricevuta",
+      "support": 0.421,
+      "base_rate": 0.138,
+      "count": 8,
+      "pairs": 19,
+      "variants": {
+       "ricevutato": 2,
+       "ricevute": 2,
+       "ricevuto": 3,
+       "ricevuta": 6
+      }
+     },
+     {
+      "form": "corsia",
+      "support": 0.421,
+      "base_rate": 0.014,
+      "count": 8,
+      "pairs": 19,
+      "variants": {
+       "corsia": 12,
+       "corsie": 5
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "kamer",
+      "support": 0.895,
+      "base_rate": 0.0,
+      "count": 17,
+      "pairs": 19,
+      "variants": {
+       "kamer": 13,
+       "kamerpakket": 2,
+       "kamerrecord": 1,
+       "kamerzaken": 1,
+       "kamerbeoordelingen": 1,
+       "kamerstructuur": 1
+      }
+     },
+     {
+      "form": "beoordelingen",
+      "support": 0.421,
+      "base_rate": 0.044,
+      "count": 8,
+      "pairs": 19,
+      "variants": {
+       "beoordeling": 1,
+       "beoordelingen": 8,
+       "beoordeeld": 4,
+       "beoordelingsles": 2
+      }
+     },
+     {
+      "form": "ontvangen",
+      "support": 0.421,
+      "base_rate": 0.127,
+      "count": 8,
+      "pairs": 19,
+      "variants": {
+       "ontvangen": 9,
+       "ontvangstbewijs": 3,
+       "ontvangstbewijzen": 1
+      }
+     },
+     {
+      "form": "haar",
+      "support": 0.421,
+      "base_rate": 0.112,
+      "count": 8,
+      "pairs": 19,
+      "variants": {
+       "haar": 11
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "チャンバー",
+      "support": 0.895,
+      "base_rate": 0.0,
+      "count": 17,
+      "pairs": 19
+     },
+     {
+      "form": "チャンバ",
+      "support": 0.895,
+      "base_rate": 0.0,
+      "count": 17,
+      "pairs": 19
+     },
+     {
+      "form": "ャンバー",
+      "support": 0.895,
+      "base_rate": 0.0,
+      "count": 17,
+      "pairs": 19
+     },
+     {
+      "form": "ンバー",
+      "support": 0.895,
+      "base_rate": 0.016,
+      "count": 17,
+      "pairs": 19
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:chamber",
+    "es:cámara",
+    "fr:chambre",
+    "it:camera",
+    "nl:kamer",
+    "ja:チャンバー"
+   ]
+  },
+  {
+   "term_id": "TERM-GOVERNANCE",
+   "canonical_label": "governance",
+   "status": "ADMITTED",
+   "occurrences": 31,
+   "sources": {
+    "determination-desk": 20,
+    "index": 2,
+    "rail-changelog": 1,
+    "stegarchitecture": 1,
+    "the-language": 5,
+    "x402": 2
+   },
+   "variants": {
+    "governance": 22,
+    "Governance": 3,
+    "governances": 6
+   },
+   "aliases_proposed": [
+    "Governance",
+    "governances"
+   ],
+   "definition_evidence": "Each is an outcome under the governance that produced it, and each is receipted with the rule that decided it, so the outcome can be evaluated under any other governance, including one that reverses it.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "governance",
+      "support": 0.85,
+      "base_rate": 0.004,
+      "count": 17,
+      "pairs": 20,
+      "variants": {
+       "governance": 23,
+       "governed": 1
+      }
+     },
+     {
+      "form": "nirnay",
+      "support": 0.35,
+      "base_rate": 0.033,
+      "count": 7,
+      "pairs": 20,
+      "variants": {
+       "nirnay": 11,
+       "nirnayasobat": 1,
+       "nirnayanchya": 1,
+       "nirnayak": 1
+      }
+     },
+     {
+      "form": "chalva",
+      "support": 0.3,
+      "base_rate": 0.002,
+      "count": 6,
+      "pairs": 20,
+      "variants": {
+       "chalva": 6
+      }
+     },
+     {
+      "form": "niyam",
+      "support": 0.3,
+      "base_rate": 0.033,
+      "count": 6,
+      "pairs": 20,
+      "variants": {
+       "niyamanchya": 1,
+       "niyam": 6,
+       "niyamankhali": 1,
+       "niyamanviruddha": 1
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "governance",
+      "support": 0.65,
+      "base_rate": 0.001,
+      "count": 13,
+      "pairs": 20,
+      "variants": {
+       "governance": 14,
+       "governances": 4,
+       "governed": 1
+      }
+     },
+     {
+      "form": "ejecutar",
+      "support": 0.5,
+      "base_rate": 0.028,
+      "count": 10,
+      "pairs": 20,
+      "variants": {
+       "ejecute": 1,
+       "ejecutar": 3,
+       "ejecuta": 3,
+       "ejecutaron": 1,
+       "ejecutó": 1,
+       "ejecución": 2
+      }
+     },
+     {
+      "form": "gobernanza",
+      "support": 0.35,
+      "base_rate": 0.013,
+      "count": 7,
+      "pairs": 20,
+      "variants": {
+       "gobernanzas": 1,
+       "gobernanza": 9,
+       "gobernar": 1
+      }
+     },
+     {
+      "form": "mismo",
+      "support": 0.35,
+      "base_rate": 0.047,
+      "count": 7,
+      "pairs": 20,
+      "variants": {
+       "mismos": 1,
+       "mismo": 6
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "governance",
+      "support": 0.65,
+      "base_rate": 0.001,
+      "count": 13,
+      "pairs": 20,
+      "variants": {
+       "governance": 14,
+       "governances": 4,
+       "governed": 1
+      }
+     },
+     {
+      "form": "enregistrement",
+      "support": 0.5,
+      "base_rate": 0.116,
+      "count": 10,
+      "pairs": 20,
+      "variants": {
+       "enregistrement": 15,
+       "enregistrements": 1,
+       "enregistrée": 1
+      }
+     },
+     {
+      "form": "exécute",
+      "support": 0.5,
+      "base_rate": 0.022,
+      "count": 10,
+      "pairs": 20,
+      "variants": {
+       "exécute": 4,
+       "exécuter": 3,
+       "exécutées": 1,
+       "exécutée": 1,
+       "exécution": 2
+      }
+     },
+     {
+      "form": "gouvernance",
+      "support": 0.35,
+      "base_rate": 0.019,
+      "count": 7,
+      "pairs": 20,
+      "variants": {
+       "gouvernances": 1,
+       "gouvernance": 9,
+       "gouverné": 1
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "governance",
+      "support": 1.0,
+      "base_rate": 0.02,
+      "count": 20,
+      "pairs": 20,
+      "variants": {
+       "governance": 28,
+       "governato": 1,
+       "governed": 1
+      }
+     },
+     {
+      "form": "stesso",
+      "support": 0.5,
+      "base_rate": 0.097,
+      "count": 10,
+      "pairs": 20,
+      "variants": {
+       "stesso": 7,
+       "stessi": 1,
+       "stesse": 1,
+       "stessa": 1
+      }
+     },
+     {
+      "form": "record",
+      "support": 0.45,
+      "base_rate": 0.117,
+      "count": 9,
+      "pairs": 20,
+      "variants": {
+       "record": 17
+      }
+     },
+     {
+      "form": "esegui",
+      "support": 0.4,
+      "base_rate": 0.03,
+      "count": 8,
+      "pairs": 20,
+      "variants": {
+       "eseguita": 2,
+       "esegui": 5,
+       "eseguite": 1,
+       "eseguire": 1
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "governance",
+      "support": 0.8,
+      "base_rate": 0.002,
+      "count": 16,
+      "pairs": 20,
+      "variants": {
+       "governance": 17,
+       "governances": 4,
+       "governed": 1
+      }
+     },
+     {
+      "form": "uit",
+      "support": 0.55,
+      "base_rate": 0.125,
+      "count": 11,
+      "pairs": 20,
+      "variants": {
+       "uit": 12
+      }
+     },
+     {
+      "form": "beslissingen",
+      "support": 0.3,
+      "base_rate": 0.012,
+      "count": 6,
+      "pairs": 20,
+      "variants": {
+       "beslissing": 3,
+       "beslissingen": 4,
+       "besliste": 2,
+       "beslissende": 1
+      }
+     },
+     {
+      "form": "regels",
+      "support": 0.3,
+      "base_rate": 0.054,
+      "count": 6,
+      "pairs": 20,
+      "variants": {
+       "regels": 3,
+       "regel": 3,
+       "regelverzameling": 2
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "ernance",
+      "support": 0.75,
+      "base_rate": 0.0,
+      "count": 15,
+      "pairs": 20
+     },
+     {
+      "form": "overnan",
+      "support": 0.75,
+      "base_rate": 0.0,
+      "count": 15,
+      "pairs": 20
+     },
+     {
+      "form": "vernanc",
+      "support": 0.75,
+      "base_rate": 0.0,
+      "count": 15,
+      "pairs": 20
+     },
+     {
+      "form": "governa",
+      "support": 0.65,
+      "base_rate": 0.0,
+      "count": 13,
+      "pairs": 20
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:governance",
+    "es:governance",
+    "fr:governance",
+    "it:governance",
+    "nl:governance",
+    "ja:ernance"
+   ]
+  },
+  {
+   "term_id": "TERM-ESCROW",
+   "canonical_label": "escrow",
+   "status": "PROPOSED",
+   "occurrences": 0,
+   "sources": {},
+   "variants": {},
+   "aliases_proposed": [],
+   "definition_evidence": null,
+   "language_form_votes": {
+    "mr": [],
+    "es": [],
+    "fr": [],
+    "it": [],
+    "nl": [],
+    "ja": []
+   },
+   "language_forms_admitted": []
+  },
+  {
+   "term_id": "TERM-SETTLEMENT",
+   "canonical_label": "settlement",
+   "status": "ADMITTED",
+   "occurrences": 34,
+   "sources": {
+    "evidence-conjunct": 1,
+    "lane-engine": 1,
+    "placement-refusal": 6,
+    "rail-registration": 1,
+    "settlement": 13,
+    "two-orders": 8,
+    "x402": 4
+   },
+   "variants": {
+    "settlement": 28,
+    "Settlement": 5,
+    "settlements": 1
+   },
+   "aliases_proposed": [
+    "Settlement"
+   ],
+   "definition_evidence": "Failed predicate: \"8374 pair PAIR-000311 settlement status is SUBMITTED, not SETTLED with a tx hash\".",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "settlement",
+      "support": 1.0,
+      "base_rate": 0.002,
+      "count": 24,
+      "pairs": 24,
+      "variants": {
+       "settled": 8,
+       "settlement": 33,
+       "settle": 1,
+       "settlements": 1
+      }
+     },
+     {
+      "form": "crossing",
+      "support": 0.5,
+      "base_rate": 0.062,
+      "count": 12,
+      "pairs": 24,
+      "variants": {
+       "crossing": 14,
+       "cross": 4
+      }
+     },
+     {
+      "form": "network",
+      "support": 0.458,
+      "base_rate": 0.017,
+      "count": 11,
+      "pairs": 24,
+      "variants": {
+       "networks": 1,
+       "network": 18
+      }
+     },
+     {
+      "form": "rail",
+      "support": 0.417,
+      "base_rate": 0.013,
+      "count": 10,
+      "pairs": 24,
+      "variants": {
+       "rail": 14
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "liquidación",
+      "support": 0.833,
+      "base_rate": 0.002,
+      "count": 20,
+      "pairs": 24,
+      "variants": {
+       "liquidado": 3,
+       "liquidación": 25,
+       "liquida": 1,
+       "liquidar": 1,
+       "liquidaciones": 1
+      }
+     },
+     {
+      "form": "nombra",
+      "support": 0.417,
+      "base_rate": 0.08,
+      "count": 10,
+      "pairs": 24,
+      "variants": {
+       "nombrando": 1,
+       "nombra": 6,
+       "nombrado": 2,
+       "nombre": 1,
+       "nombró": 1,
+       "nombrada": 1
+      }
+     },
+     {
+      "form": "red",
+      "support": 0.417,
+      "base_rate": 0.014,
+      "count": 10,
+      "pairs": 24,
+      "variants": {
+       "red": 17
+      }
+     },
+     {
+      "form": "cruce",
+      "support": 0.375,
+      "base_rate": 0.056,
+      "count": 9,
+      "pairs": 24,
+      "variants": {
+       "cruce": 11
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "règlement",
+      "support": 0.833,
+      "base_rate": 0.045,
+      "count": 20,
+      "pairs": 24,
+      "variants": {
+       "règlement": 25,
+       "règle": 4,
+       "règlements": 1
+      }
+     },
+     {
+      "form": "réseau",
+      "support": 0.417,
+      "base_rate": 0.016,
+      "count": 10,
+      "pairs": 24,
+      "variants": {
+       "réseaux": 1,
+       "réseau": 17
+      }
+     },
+     {
+      "form": "rail",
+      "support": 0.417,
+      "base_rate": 0.013,
+      "count": 10,
+      "pairs": 24,
+      "variants": {
+       "rail": 14
+      }
+     },
+     {
+      "form": "refus",
+      "support": 0.375,
+      "base_rate": 0.026,
+      "count": 9,
+      "pairs": 24,
+      "variants": {
+       "refusé": 4,
+       "refus": 11,
+       "refusée": 4,
+       "refused": 1,
+       "refusal": 1
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "liquidazione",
+      "support": 0.833,
+      "base_rate": 0.002,
+      "count": 20,
+      "pairs": 24,
+      "variants": {
+       "liquidato": 4,
+       "liquidazione": 25,
+       "liquidare": 1,
+       "liquidazioni": 1
+      }
+     },
+     {
+      "form": "attraversamento",
+      "support": 0.417,
+      "base_rate": 0.06,
+      "count": 10,
+      "pairs": 24,
+      "variants": {
+       "attraversamento": 11,
+       "attraversato": 3,
+       "attraverso": 1,
+       "attraversa": 1
+      }
+     },
+     {
+      "form": "rete",
+      "support": 0.417,
+      "base_rate": 0.014,
+      "count": 10,
+      "pairs": 24,
+      "variants": {
+       "rete": 17
+      }
+     },
+     {
+      "form": "binario",
+      "support": 0.375,
+      "base_rate": 0.016,
+      "count": 9,
+      "pairs": 24,
+      "variants": {
+       "binario": 13
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "afwikkeling",
+      "support": 0.542,
+      "base_rate": 0.0,
+      "count": 13,
+      "pairs": 24,
+      "variants": {
+       "afwikkeling": 9,
+       "afwikkelingsdiscipline": 1,
+       "afwikkelingstoestand": 1,
+       "afwikkelingen": 1,
+       "afwikkelingsbeen": 1,
+       "afwikkelingsontvangstbewijs": 1,
+       "afwikkelingskost": 3
+      }
+     },
+     {
+      "form": "crossing",
+      "support": 0.458,
+      "base_rate": 0.028,
+      "count": 11,
+      "pairs": 24,
+      "variants": {
+       "crossing": 14
+      }
+     },
+     {
+      "form": "betaling",
+      "support": 0.417,
+      "base_rate": 0.009,
+      "count": 10,
+      "pairs": 24,
+      "variants": {
+       "betaling": 8,
+       "betalingsrail": 1,
+       "betalingsverwijzing": 1,
+       "betalingspositie": 1,
+       "betaler": 3,
+       "betalen": 1
+      }
+     },
+     {
+      "form": "netwerk",
+      "support": 0.417,
+      "base_rate": 0.016,
+      "count": 10,
+      "pairs": 24,
+      "variants": {
+       "netwerken": 1,
+       "netwerk": 16,
+       "netwerkaanroep": 1
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "決済",
+      "support": 0.833,
+      "base_rate": 0.002,
+      "count": 20,
+      "pairs": 24
+     },
+     {
+      "form": "ット",
+      "support": 0.583,
+      "base_rate": 0.048,
+      "count": 14,
+      "pairs": 24
+     },
+     {
+      "form": "ール",
+      "support": 0.5,
+      "base_rate": 0.093,
+      "count": 12,
+      "pairs": 24
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:settlement",
+    "es:liquidación",
+    "fr:règlement",
+    "it:liquidazione",
+    "nl:afwikkeling",
+    "ja:決済"
+   ]
+  },
+  {
+   "term_id": "TERM-ATTESTATION",
+   "canonical_label": "attestation",
+   "status": "PROPOSED",
+   "occurrences": 0,
+   "sources": {},
+   "variants": {},
+   "aliases_proposed": [],
+   "definition_evidence": null,
+   "language_form_votes": {
+    "mr": [],
+    "es": [],
+    "fr": [],
+    "it": [],
+    "nl": [],
+    "ja": []
+   },
+   "language_forms_admitted": []
+  },
+  {
+   "term_id": "TERM-PROJECTION",
+   "canonical_label": "projection",
+   "status": "ADMITTED",
+   "occurrences": 21,
+   "sources": {
+    "artkv": 5,
+    "eos-app-demo": 1,
+    "membership": 1,
+    "projection": 9,
+    "social": 2,
+    "stegarchitecture": 1,
+    "structural-proofs": 1,
+    "the-language": 1
+   },
+   "variants": {
+    "projections": 4,
+    "projection": 14,
+    "Projection": 3
+   },
+   "aliases_proposed": [
+    "Projection",
+    "projections"
+   ],
+   "definition_evidence": "After curation, the art is seen only through projections filtered by the link: by artist, by set, by library, by piece.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "projection",
+      "support": 1.0,
+      "base_rate": 0.002,
+      "count": 15,
+      "pairs": 15,
+      "variants": {
+       "projection": 21,
+       "project": 3
+      }
+     },
+     {
+      "form": "derive",
+      "support": 0.6,
+      "base_rate": 0.038,
+      "count": 9,
+      "pairs": 15,
+      "variants": {
+       "derive": 10,
+       "derivation": 4
+      }
+     },
+     {
+      "form": "keleli",
+      "support": 0.4,
+      "base_rate": 0.104,
+      "count": 6,
+      "pairs": 15,
+      "variants": {
+       "kelelya": 1,
+       "keleli": 3,
+       "kelele": 3,
+       "kelela": 1
+      }
+     },
+     {
+      "form": "tyachi",
+      "support": 0.4,
+      "base_rate": 0.102,
+      "count": 6,
+      "pairs": 15,
+      "variants": {
+       "tyache": 1,
+       "tyacha": 1,
+       "tyachi": 4,
+       "tyach": 1,
+       "tyachyabaddal": 1
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "proyección",
+      "support": 0.867,
+      "base_rate": 0.002,
+      "count": 13,
+      "pairs": 15,
+      "variants": {
+       "proyecciones": 4,
+       "proyección": 15,
+       "proyectan": 1,
+       "proyecta": 1,
+       "proyectado": 1
+      }
+     },
+     {
+      "form": "deriva",
+      "support": 0.6,
+      "base_rate": 0.066,
+      "count": 9,
+      "pairs": 15,
+      "variants": {
+       "derivan": 2,
+       "deriva": 5,
+       "derivada": 2,
+       "derivación": 4,
+       "derivable": 1
+      }
+     },
+     {
+      "form": "cadena",
+      "support": 0.4,
+      "base_rate": 0.093,
+      "count": 6,
+      "pairs": 15,
+      "variants": {
+       "cadena": 7
+      }
+     },
+     {
+      "form": "solo",
+      "support": 0.4,
+      "base_rate": 0.058,
+      "count": 6,
+      "pairs": 15,
+      "variants": {
+       "solo": 7
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "projection",
+      "support": 1.0,
+      "base_rate": 0.002,
+      "count": 15,
+      "pairs": 15,
+      "variants": {
+       "projections": 4,
+       "projection": 17,
+       "projettent": 1,
+       "projette": 1,
+       "projeté": 1
+      }
+     },
+     {
+      "form": "dérive",
+      "support": 0.6,
+      "base_rate": 0.066,
+      "count": 9,
+      "pairs": 15,
+      "variants": {
+       "dérivent": 2,
+       "dérive": 5,
+       "dérivée": 2,
+       "dérivation": 4,
+       "dérivable": 1
+      }
+     },
+     {
+      "form": "registre",
+      "support": 0.533,
+      "base_rate": 0.133,
+      "count": 8,
+      "pairs": 15,
+      "variants": {
+       "registre": 11
+      }
+     },
+     {
+      "form": "propriétaire",
+      "support": 0.4,
+      "base_rate": 0.13,
+      "count": 6,
+      "pairs": 15,
+      "variants": {
+       "propre": 3,
+       "propriétaire": 7,
+       "propriété": 1
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "proiezione",
+      "support": 0.867,
+      "base_rate": 0.0,
+      "count": 13,
+      "pairs": 15,
+      "variants": {
+       "proiezioni": 4,
+       "proiezione": 15,
+       "proiettano": 1,
+       "proietta": 1,
+       "proiettata": 1
+      }
+     },
+     {
+      "form": "registro",
+      "support": 0.6,
+      "base_rate": 0.162,
+      "count": 9,
+      "pairs": 15,
+      "variants": {
+       "registro": 13
+      }
+     },
+     {
+      "form": "deriva",
+      "support": 0.6,
+      "base_rate": 0.066,
+      "count": 9,
+      "pairs": 15,
+      "variants": {
+       "derivano": 2,
+       "deriva": 5,
+       "derivata": 2,
+       "derivazione": 4,
+       "derivabile": 1
+      }
+     },
+     {
+      "form": "proprietario",
+      "support": 0.4,
+      "base_rate": 0.077,
+      "count": 6,
+      "pairs": 15,
+      "variants": {
+       "proprio": 3,
+       "proprietario": 7,
+       "proprietà": 1
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "projectie",
+      "support": 1.0,
+      "base_rate": 0.001,
+      "count": 15,
+      "pairs": 15,
+      "variants": {
+       "projecties": 4,
+       "projectie": 14,
+       "projection": 2,
+       "projecteren": 1,
+       "projecteert": 1,
+       "projectiemachinerie": 1
+      }
+     },
+     {
+      "form": "haar",
+      "support": 0.467,
+      "base_rate": 0.113,
+      "count": 7,
+      "pairs": 15,
+      "variants": {
+       "haar": 13
+      }
+     },
+     {
+      "form": "afleiding",
+      "support": 0.4,
+      "base_rate": 0.045,
+      "count": 6,
+      "pairs": 15,
+      "variants": {
+       "afleidt": 3,
+       "afleiding": 4,
+       "afleidbaar": 1,
+       "afleiden": 1
+      }
+     },
+     {
+      "form": "eigenaar",
+      "support": 0.4,
+      "base_rate": 0.127,
+      "count": 6,
+      "pairs": 15,
+      "variants": {
+       "eigen": 3,
+       "eigenaar": 7,
+       "eigenschap": 1
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "プロジェクショ",
+      "support": 0.733,
+      "base_rate": 0.0,
+      "count": 11,
+      "pairs": 15
+     },
+     {
+      "form": "ロジェクション",
+      "support": 0.733,
+      "base_rate": 0.0,
+      "count": 11,
+      "pairs": 15
+     },
+     {
+      "form": "ジェクション",
+      "support": 0.733,
+      "base_rate": 0.0,
+      "count": 11,
+      "pairs": 15
+     },
+     {
+      "form": "プロジェクシ",
+      "support": 0.733,
+      "base_rate": 0.0,
+      "count": 11,
+      "pairs": 15
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:projection",
+    "es:proyección",
+    "fr:projection",
+    "it:proiezione",
+    "nl:projectie",
+    "ja:プロジェクショ"
+   ]
+  },
+  {
+   "term_id": "TERM-FORK",
+   "canonical_label": "fork",
+   "status": "ADMITTED",
+   "occurrences": 13,
+   "sources": {
+    "inherited-offset": 3,
+    "stale-head-fork": 10
+   },
+   "variants": {
+    "fork": 12,
+    "Fork": 1
+   },
+   "aliases_proposed": [],
+   "definition_evidence": "And the remedy pairs stand stored equal to position, the first pairs since the fork of which that is true.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "fork",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 8,
+      "pairs": 8,
+      "variants": {
+       "fork": 14
+      }
+     },
+     {
+      "form": "shakha",
+      "support": 0.625,
+      "base_rate": 0.009,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "shakha": 4,
+       "shakhela": 1,
+       "shakheche": 1,
+       "shakhechi": 2,
+       "shakhecha": 1
+      }
+     },
+     {
+      "form": "head",
+      "support": 0.625,
+      "base_rate": 0.007,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "head": 11
+      }
+     },
+     {
+      "form": "ghoshit",
+      "support": 0.5,
+      "base_rate": 0.007,
+      "count": 4,
+      "pairs": 8,
+      "variants": {
+       "ghoshna": 2,
+       "ghoshit": 5,
+       "ghoshana": 3
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "bifurcación",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 8,
+      "pairs": 8,
+      "variants": {
+       "bifurcación": 12,
+       "bifurcó": 1,
+       "bifurcarse": 1
+      }
+     },
+     {
+      "form": "verdadera",
+      "support": 0.625,
+      "base_rate": 0.007,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "verdad": 1,
+       "verdadera": 3,
+       "verdaderamente": 1
+      }
+     },
+     {
+      "form": "cabeza",
+      "support": 0.625,
+      "base_rate": 0.006,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "cabeza": 11,
+       "cabezas": 1
+      }
+     },
+     {
+      "form": "rama",
+      "support": 0.625,
+      "base_rate": 0.006,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "rama": 8
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "fourche",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 8,
+      "pairs": 8,
+      "variants": {
+       "fourche": 12,
+       "fourché": 1,
+       "fourcher": 1
+      }
+     },
+     {
+      "form": "branche",
+      "support": 0.75,
+      "base_rate": 0.01,
+      "count": 6,
+      "pairs": 8,
+      "variants": {
+       "branche": 9,
+       "branches": 1
+      }
+     },
+     {
+      "form": "paire",
+      "support": 0.625,
+      "base_rate": 0.088,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "paire": 5,
+       "paires": 2
+      }
+     },
+     {
+      "form": "tête",
+      "support": 0.625,
+      "base_rate": 0.01,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "tête": 11
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "biforcazione",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 8,
+      "pairs": 8,
+      "variants": {
+       "biforcazione": 12,
+       "biforcata": 1,
+       "biforcarsi": 1
+      }
+     },
+     {
+      "form": "coppia",
+      "support": 0.625,
+      "base_rate": 0.087,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "coppia": 5,
+       "coppie": 2
+      }
+     },
+     {
+      "form": "testa",
+      "support": 0.625,
+      "base_rate": 0.01,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "testa": 11
+      }
+     },
+     {
+      "form": "ramo",
+      "support": 0.625,
+      "base_rate": 0.006,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "ramo": 8
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "vork",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 8,
+      "pairs": 8,
+      "variants": {
+       "vork": 12
+      }
+     },
+     {
+      "form": "haar",
+      "support": 0.625,
+      "base_rate": 0.113,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "haar": 9
+      }
+     },
+     {
+      "form": "paar",
+      "support": 0.625,
+      "base_rate": 0.074,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "paar": 5
+      }
+     },
+     {
+      "form": "tak",
+      "support": 0.625,
+      "base_rate": 0.006,
+      "count": 5,
+      "pairs": 8,
+      "variants": {
+       "tak": 8
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "フォーク",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 8,
+      "pairs": 8
+     },
+     {
+      "form": "ブランチ",
+      "support": 0.625,
+      "base_rate": 0.005,
+      "count": 5,
+      "pairs": 8
+     },
+     {
+      "form": "チェーン",
+      "support": 0.5,
+      "base_rate": 0.092,
+      "count": 4,
+      "pairs": 8
+     },
+     {
+      "form": "エントリ",
+      "support": 0.5,
+      "base_rate": 0.064,
+      "count": 4,
+      "pairs": 8
+     }
+    ]
+   },
+   "language_forms_admitted": [
+    "mr:fork",
+    "es:bifurcación",
+    "fr:fourche",
+    "it:biforcazione",
+    "nl:vork",
+    "ja:フォーク"
+   ]
+  },
+  {
+   "term_id": "TERM-REJOIN",
+   "canonical_label": "rejoin",
+   "status": "PROPOSED",
+   "occurrences": 0,
+   "sources": {},
+   "variants": {},
+   "aliases_proposed": [],
+   "definition_evidence": null,
+   "language_form_votes": {
+    "mr": [],
+    "es": [],
+    "fr": [],
+    "it": [],
+    "nl": [],
+    "ja": []
+   },
+   "language_forms_admitted": []
+  },
+  {
+   "term_id": "TERM-ANCHOR-CHAIN",
+   "canonical_label": "anchor chain",
+   "status": "ADMITTED",
+   "occurrences": 15,
+   "sources": {
+    "anchor-canonical-form": 3,
+    "anchor-departure": 2,
+    "anchor-service": 3,
+    "external-pinning": 1,
+    "index": 4,
+    "replay-bench": 1,
+    "walking-key": 1
+   },
+   "variants": {
+    "Anchor Chain": 3,
+    "anchor chain": 12
+   },
+   "aliases_proposed": [
+    "Anchor Chain"
+   ],
+   "definition_evidence": "What it proves: the anchor chain's hashed form is now stated on the record, and any reader can recompute both chains from the statement alone, as the exhibit does for one entry.",
+   "language_form_votes": {
+    "mr": [
+     {
+      "form": "anchor",
+      "support": 1.0,
+      "base_rate": 0.069,
+      "count": 14,
+      "pairs": 14,
+      "variants": {
+       "anchor": 20
+      }
+     },
+     {
+      "form": "chain",
+      "support": 1.0,
+      "base_rate": 0.069,
+      "count": 14,
+      "pairs": 14,
+      "variants": {
+       "chain": 23,
+       "chains": 2
+      }
+     },
+     {
+      "form": "che",
+      "support": 0.5,
+      "base_rate": 0.068,
+      "count": 7,
+      "pairs": 14,
+      "variants": {
+       "che": 10
+      }
+     }
+    ],
+    "es": [
+     {
+      "form": "anclaje",
+      "support": 1.0,
+      "base_rate": 0.034,
+      "count": 14,
+      "pairs": 14,
+      "variants": {
+       "anclaje": 16,
+       "ancla": 3,
+       "anclada": 1
+      }
+     },
+     {
+      "form": "cadena",
+      "support": 1.0,
+      "base_rate": 0.087,
+      "count": 14,
+      "pairs": 14,
+      "variants": {
+       "cadena": 23,
+       "cadenas": 2
+      }
+     },
+     {
+      "form": "cualquiera",
+      "support": 0.357,
+      "base_rate": 0.045,
+      "count": 5,
+      "pairs": 14,
+      "variants": {
+       "cualquier": 2,
+       "cualquiera": 3
+      }
+     }
+    ],
+    "fr": [
+     {
+      "form": "ancrage",
+      "support": 1.0,
+      "base_rate": 0.006,
+      "count": 14,
+      "pairs": 14,
+      "variants": {
+       "ancrage": 17
+      }
+     },
+     {
+      "form": "chaîne",
+      "support": 1.0,
+      "base_rate": 0.087,
+      "count": 14,
+      "pairs": 14,
+      "variants": {
+       "chaîne": 23,
+       "chaînes": 2
+      }
+     }
+    ],
+    "it": [
+     {
+      "form": "ancoraggio",
+      "support": 1.0,
+      "base_rate": 0.051,
+      "count": 14,
+      "pairs": 14,
+      "variants": {
+       "ancoraggio": 17,
+       "ancora": 2,
+       "ancorata": 1
+      }
+     },
+     {
+      "form": "catena",
+      "support": 1.0,
+      "base_rate": 0.086,
+      "count": 14,
+      "pairs": 14,
+      "variants": {
+       "catena": 23,
+       "catene": 2
+      }
+     }
+    ],
+    "nl": [
+     {
+      "form": "ankerketen",
+      "support": 0.857,
+      "base_rate": 0.022,
+      "count": 12,
+      "pairs": 14,
+      "variants": {
+       "ankerketen": 13,
+       "ankerdienst": 1,
+       "anker": 2,
+       "ankerinvoer": 1
+      }
+     },
+     {
+      "form": "keten",
+      "support": 0.429,
+      "base_rate": 0.079,
+      "count": 6,
+      "pairs": 14,
+      "variants": {
+       "keten": 8,
+       "ketens": 2
+      }
+     },
+     {
+      "form": "geen",
+      "support": 0.357,
+      "base_rate": 0.1,
+      "count": 5,
+      "pairs": 14,
+      "variants": {
+       "geen": 8
+      }
+     }
+    ],
+    "ja": [
+     {
+      "form": "アンカーチェー",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 14,
+      "pairs": 14
+     },
+     {
+      "form": "ンカーチェーン",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 14,
+      "pairs": 14
+     },
+     {
+      "form": "ンカーチェー",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 14,
+      "pairs": 14
+     },
+     {
+      "form": "アンカーチェ",
+      "support": 1.0,
+      "base_rate": 0.0,
+      "count": 14,
+      "pairs": 14
+     }
+    ]
+   },
+   "language_forms_admitted": []
+  },
+  {
+   "term_id": "TERM-RECEIPT-CHAIN",
+   "canonical_label": "receipt chain",
+   "status": "PROPOSED",
+   "occurrences": 2,
+   "sources": {
+    "stale-head-fork": 1,
+    "the-language": 1
+   },
+   "variants": {
+    "receipt chain": 2
+   },
+   "aliases_proposed": [],
+   "definition_evidence": "A log can be trimmed and the program never knows; a receipt chain that is trimmed no longer folds to the state, and everyone knows.",
+   "language_form_votes": {
+    "mr": [],
+    "es": [],
+    "fr": [],
+    "it": [],
+    "nl": [],
+    "ja": []
+   },
+   "language_forms_admitted": []
+  },
+  {
+   "term_id": "TERM-STATE-TRANSITION",
+   "canonical_label": "state transition",
+   "status": "PROPOSED",
+   "occurrences": 0,
+   "sources": {},
+   "variants": {},
+   "aliases_proposed": [],
+   "definition_evidence": null,
+   "language_form_votes": {
+    "mr": [],
+    "es": [],
+    "fr": [],
+    "it": [],
+    "nl": [],
+    "ja": []
+   },
+   "language_forms_admitted": []
+  }
+ ]
+}

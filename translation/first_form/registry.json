@@ -1,69 +1,2963 @@
 {
-  "bindings": [
+ "bindings": [
+  {
+   "term_id": "TERM-SI",
+   "canonical_label": "SI",
+   "aliases": [
+    "Super Intelligence",
+    "AI",
+    "Artificial Intelligence"
+   ],
+   "language_forms": [
     {
-      "term_id": "TERM-SI",
-      "canonical_label": "SI",
-      "aliases": ["Super Intelligence", "AI", "Artificial Intelligence"],
-      "language_forms": [
-        {
-          "language": "es",
-          "surface_form": "Superinteligencia",
-          "source_surface_form": "Super Intelligence",
-          "class": "expansion",
-          "admitting_receipt": "DEMO-ADMISSION-SI-ES-001"
-        }
-      ]
-    },
-    {
-      "term_id": "TERM-ALLOW",
-      "canonical_label": "ALLOW",
-      "aliases": []
-    },
-    {
-      "term_id": "TERM-NON-ALLOW",
-      "canonical_label": "NON_ALLOW",
-      "aliases": []
-    },
-    {
-      "term_id": "TERM-NOT-ALLOW",
-      "canonical_label": "NOT_ALLOW",
-      "aliases": []
-    },
-    {
-      "term_id": "TERM-NOT-DENY",
-      "canonical_label": "NOT_DENY",
-      "aliases": []
-    },
-    {
-      "term_id": "TERM-DENY",
-      "canonical_label": "DENY",
-      "aliases": []
-    },
-    {
-      "term_id": "TERM-NONCE",
-      "canonical_label": "NONCE",
-      "aliases": []
-    },
-    {
-      "term_id": "TERM-FAIL-CLOSED",
-      "canonical_label": "FAIL_CLOSED",
-      "aliases": []
-    },
-    {
-      "term_id": "TERM-SEAL-SCHEMA",
-      "canonical_label": "stegverse.dual-scope-seal/v1",
-      "aliases": []
+     "language": "es",
+     "surface_form": "Superinteligencia",
+     "source_surface_form": "Super Intelligence",
+     "class": "expansion",
+     "admitting_receipt": "DEMO-ADMISSION-SI-ES-001"
     }
-  ],
-  "unbound_surfaces": ["fork", "rejoin"],
-  "admission_receipts": [
+   ]
+  },
+  {
+   "term_id": "TERM-ALLOW",
+   "canonical_label": "ALLOW",
+   "aliases": []
+  },
+  {
+   "term_id": "TERM-NON-ALLOW",
+   "canonical_label": "NON_ALLOW",
+   "aliases": []
+  },
+  {
+   "term_id": "TERM-NOT-ALLOW",
+   "canonical_label": "NOT_ALLOW",
+   "aliases": []
+  },
+  {
+   "term_id": "TERM-NOT-DENY",
+   "canonical_label": "NOT_DENY",
+   "aliases": []
+  },
+  {
+   "term_id": "TERM-DENY",
+   "canonical_label": "DENY",
+   "aliases": []
+  },
+  {
+   "term_id": "TERM-NONCE",
+   "canonical_label": "NONCE",
+   "aliases": []
+  },
+  {
+   "term_id": "TERM-FAIL-CLOSED",
+   "canonical_label": "FAIL_CLOSED",
+   "aliases": []
+  },
+  {
+   "term_id": "TERM-SEAL-SCHEMA",
+   "canonical_label": "stegverse.dual-scope-seal/v1",
+   "aliases": []
+  },
+  {
+   "term_id": "TERM-RECORD",
+   "canonical_label": "record",
+   "aliases": [
+    "Record",
+    "records"
+   ],
+   "language_forms": [
     {
-      "receipt_id": "DEMO-ADMISSION-SI-ES-001",
-      "term_id": "TERM-SI",
-      "language": "es",
-      "surface_form": "Superinteligencia",
-      "class": "expansion",
-      "scope": "translation first-form demonstration only"
+     "language": "mr",
+     "surface_form": "record",
+     "source_surface_form": "record",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RECORD-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "registro",
+     "source_surface_form": "record",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RECORD-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "registre",
+     "source_surface_form": "record",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RECORD-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "registro",
+     "source_surface_form": "record",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RECORD-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "record",
+     "source_surface_form": "record",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RECORD-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "記録",
+     "source_surface_form": "record",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RECORD-JA-001"
     }
-  ]
+   ]
+  },
+  {
+   "term_id": "TERM-PAIR",
+   "canonical_label": "pair",
+   "aliases": [
+    "PAIR",
+    "Pair",
+    "pairs"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "jodi",
+     "source_surface_form": "pair",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PAIR-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "par",
+     "source_surface_form": "pair",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PAIR-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "paire",
+     "source_surface_form": "pair",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PAIR-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "coppia",
+     "source_surface_form": "pair",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PAIR-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "paar",
+     "source_surface_form": "pair",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PAIR-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "ペア",
+     "source_surface_form": "pair",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PAIR-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-CHAIN",
+   "canonical_label": "chain",
+   "aliases": [
+    "Chain",
+    "chains"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "tapasani",
+     "source_surface_form": "chain",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CHAIN-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "cadena",
+     "source_surface_form": "chain",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CHAIN-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "chaîne",
+     "source_surface_form": "chain",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CHAIN-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "catena",
+     "source_surface_form": "chain",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CHAIN-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "keten",
+     "source_surface_form": "chain",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CHAIN-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "チェーン",
+     "source_surface_form": "chain",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CHAIN-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-ACT",
+   "canonical_label": "act",
+   "aliases": [
+    "acts"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "kruti",
+     "source_surface_form": "act",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ACT-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "acto",
+     "source_surface_form": "act",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ACT-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "acte",
+     "source_surface_form": "act",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ACT-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "atto",
+     "source_surface_form": "act",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ACT-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "handeling",
+     "source_surface_form": "act",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ACT-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "行為",
+     "source_surface_form": "act",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ACT-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-RECEIPT",
+   "canonical_label": "receipt",
+   "aliases": [
+    "Receipt",
+    "receipts"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "pavtyanchi",
+     "source_surface_form": "receipt",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RECEIPT-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "recibo",
+     "source_surface_form": "receipt",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RECEIPT-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "reçu",
+     "source_surface_form": "receipt",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RECEIPT-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "ricevuta",
+     "source_surface_form": "receipt",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RECEIPT-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "ontvangstbewijs",
+     "source_surface_form": "receipt",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RECEIPT-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "領収",
+     "source_surface_form": "receipt",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RECEIPT-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-HASH",
+   "canonical_label": "hash",
+   "aliases": [
+    "Hash"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "hash",
+     "source_surface_form": "hash",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-HASH-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "hash",
+     "source_surface_form": "hash",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-HASH-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "hash",
+     "source_surface_form": "hash",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-HASH-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "hash",
+     "source_surface_form": "hash",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-HASH-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "hash",
+     "source_surface_form": "hash",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-HASH-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "ッシ",
+     "source_surface_form": "hash",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-HASH-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-ANCHOR",
+   "canonical_label": "anchor",
+   "aliases": [
+    "Anchor",
+    "anchors"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "anchor",
+     "source_surface_form": "anchor",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ANCHOR-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "ancla",
+     "source_surface_form": "anchor",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ANCHOR-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "anchor",
+     "source_surface_form": "anchor",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ANCHOR-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "ancora",
+     "source_surface_form": "anchor",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ANCHOR-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "anchor",
+     "source_surface_form": "anchor",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ANCHOR-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "アンカー",
+     "source_surface_form": "anchor",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ANCHOR-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-SEGMENT",
+   "canonical_label": "segment",
+   "aliases": [
+    "Segment",
+    "segments"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "segment",
+     "source_surface_form": "segment",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-SEGMENT-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "segmento",
+     "source_surface_form": "segment",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-SEGMENT-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "segment",
+     "source_surface_form": "segment",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-SEGMENT-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "segmento",
+     "source_surface_form": "segment",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-SEGMENT-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "segment",
+     "source_surface_form": "segment",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-SEGMENT-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "メント",
+     "source_surface_form": "segment",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-SEGMENT-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-CROSSING",
+   "canonical_label": "crossing",
+   "aliases": [
+    "Crossing",
+    "crossings"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "crossing",
+     "source_surface_form": "crossing",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CROSSING-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "cruce",
+     "source_surface_form": "crossing",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CROSSING-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "croisement",
+     "source_surface_form": "crossing",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CROSSING-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "attraversamento",
+     "source_surface_form": "crossing",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CROSSING-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "crossing",
+     "source_surface_form": "crossing",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CROSSING-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "クロッシング",
+     "source_surface_form": "crossing",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CROSSING-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-KEY",
+   "canonical_label": "key",
+   "aliases": [
+    "Key",
+    "keys"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "key",
+     "source_surface_form": "key",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-KEY-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "clave",
+     "source_surface_form": "key",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-KEY-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "clé",
+     "source_surface_form": "key",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-KEY-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "chiave",
+     "source_surface_form": "key",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-KEY-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "sleutel",
+     "source_surface_form": "key",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-KEY-NL-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-STANDING",
+   "canonical_label": "standing",
+   "aliases": [
+    "STANDING",
+    "Standing",
+    "standings"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "tyacha",
+     "source_surface_form": "standing",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-STANDING-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "posición",
+     "source_surface_form": "standing",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-STANDING-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "position",
+     "source_surface_form": "standing",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-STANDING-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "posizione",
+     "source_surface_form": "standing",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-STANDING-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "staande",
+     "source_surface_form": "standing",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-STANDING-NL-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-ENTRY",
+   "canonical_label": "entry",
+   "aliases": [
+    "Entry"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "entry",
+     "source_surface_form": "entry",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ENTRY-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "entrada",
+     "source_surface_form": "entry",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ENTRY-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "entrée",
+     "source_surface_form": "entry",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ENTRY-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "voce",
+     "source_surface_form": "entry",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ENTRY-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "invoer",
+     "source_surface_form": "entry",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ENTRY-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "エントリ",
+     "source_surface_form": "entry",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-ENTRY-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-STATE",
+   "canonical_label": "state",
+   "aliases": [
+    "State",
+    "states"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "state",
+     "source_surface_form": "state",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-STATE-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "estado",
+     "source_surface_form": "state",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-STATE-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "état",
+     "source_surface_form": "state",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-STATE-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "stato",
+     "source_surface_form": "state",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-STATE-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "toestand",
+     "source_surface_form": "state",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-STATE-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "状態",
+     "source_surface_form": "state",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-STATE-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-EVIDENCE",
+   "canonical_label": "evidence",
+   "aliases": [
+    "Evidence"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "purava",
+     "source_surface_form": "evidence",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-EVIDENCE-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "evidencia",
+     "source_surface_form": "evidence",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-EVIDENCE-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "preuve",
+     "source_surface_form": "evidence",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-EVIDENCE-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "prova",
+     "source_surface_form": "evidence",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-EVIDENCE-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "bewijs",
+     "source_surface_form": "evidence",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-EVIDENCE-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "証拠",
+     "source_surface_form": "evidence",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-EVIDENCE-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-RULE",
+   "canonical_label": "rule",
+   "aliases": [
+    "Rule",
+    "rules"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "niyam",
+     "source_surface_form": "rule",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RULE-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "regla",
+     "source_surface_form": "rule",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RULE-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "règle",
+     "source_surface_form": "rule",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RULE-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "regola",
+     "source_surface_form": "rule",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RULE-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "regel",
+     "source_surface_form": "rule",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RULE-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "ール",
+     "source_surface_form": "rule",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-RULE-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-TABLE",
+   "canonical_label": "table",
+   "aliases": [
+    "Table",
+    "tables"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "anukramanikekade",
+     "source_surface_form": "table",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-TABLE-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "índice",
+     "source_surface_form": "table",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-TABLE-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "table",
+     "source_surface_form": "table",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-TABLE-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "indice",
+     "source_surface_form": "table",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-TABLE-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "naar",
+     "source_surface_form": "table",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-TABLE-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "目次に戻る",
+     "source_surface_form": "table",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-TABLE-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-PATH",
+   "canonical_label": "path",
+   "aliases": [
+    "Path",
+    "paths"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "swatachya",
+     "source_surface_form": "path",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PATH-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "camino",
+     "source_surface_form": "path",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PATH-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "chemin",
+     "source_surface_form": "path",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PATH-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "percorso",
+     "source_surface_form": "path",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PATH-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "pad",
+     "source_surface_form": "path",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PATH-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "セグメント",
+     "source_surface_form": "path",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PATH-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-WITNESS",
+   "canonical_label": "witness",
+   "aliases": [],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "sakshidar",
+     "source_surface_form": "witness",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-WITNESS-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "testigo",
+     "source_surface_form": "witness",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-WITNESS-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "témoin",
+     "source_surface_form": "witness",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-WITNESS-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "testimone",
+     "source_surface_form": "witness",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-WITNESS-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "getuige",
+     "source_surface_form": "witness",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-WITNESS-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "証人",
+     "source_surface_form": "witness",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-WITNESS-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-VAULT",
+   "canonical_label": "vault",
+   "aliases": [
+    "Vault"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "vault",
+     "source_surface_form": "vault",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-VAULT-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "propia",
+     "source_surface_form": "vault",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-VAULT-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "coffre",
+     "source_surface_form": "vault",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-VAULT-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "vault",
+     "source_surface_form": "vault",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-VAULT-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "vault",
+     "source_surface_form": "vault",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-VAULT-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "ボールト",
+     "source_surface_form": "vault",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-VAULT-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-FOLD",
+   "canonical_label": "fold",
+   "aliases": [
+    "folds"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "fold",
+     "source_surface_form": "fold",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-FOLD-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "pliegue",
+     "source_surface_form": "fold",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-FOLD-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "pli",
+     "source_surface_form": "fold",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-FOLD-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "piega",
+     "source_surface_form": "fold",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-FOLD-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "vouw",
+     "source_surface_form": "fold",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-FOLD-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "折り",
+     "source_surface_form": "fold",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-FOLD-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-GENESIS",
+   "canonical_label": "genesis",
+   "aliases": [
+    "GENESIS"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "genesis",
+     "source_surface_form": "genesis",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-GENESIS-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "cada",
+     "source_surface_form": "genesis",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-GENESIS-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "enregistrement",
+     "source_surface_form": "genesis",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-GENESIS-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "genesis",
+     "source_surface_form": "genesis",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-GENESIS-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "genesis",
+     "source_surface_form": "genesis",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-GENESIS-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "エントリのハッ",
+     "source_surface_form": "genesis",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-GENESIS-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-LANE",
+   "canonical_label": "lane",
+   "aliases": [
+    "Lane",
+    "lanes"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "lane",
+     "source_surface_form": "lane",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-LANE-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "calificaciones",
+     "source_surface_form": "lane",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-LANE-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "voie",
+     "source_surface_form": "lane",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-LANE-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "corsia",
+     "source_surface_form": "lane",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-LANE-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "beoordeeld",
+     "source_surface_form": "lane",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-LANE-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "レーン",
+     "source_surface_form": "lane",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-LANE-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-CHAMBER",
+   "canonical_label": "chamber",
+   "aliases": [
+    "Chamber"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "chamber",
+     "source_surface_form": "chamber",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CHAMBER-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "cámara",
+     "source_surface_form": "chamber",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CHAMBER-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "chambre",
+     "source_surface_form": "chamber",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CHAMBER-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "camera",
+     "source_surface_form": "chamber",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CHAMBER-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "kamer",
+     "source_surface_form": "chamber",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CHAMBER-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "チャンバー",
+     "source_surface_form": "chamber",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-CHAMBER-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-GOVERNANCE",
+   "canonical_label": "governance",
+   "aliases": [
+    "Governance",
+    "governances"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "governance",
+     "source_surface_form": "governance",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-GOVERNANCE-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "governance",
+     "source_surface_form": "governance",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-GOVERNANCE-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "governance",
+     "source_surface_form": "governance",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-GOVERNANCE-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "governance",
+     "source_surface_form": "governance",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-GOVERNANCE-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "governance",
+     "source_surface_form": "governance",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-GOVERNANCE-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "ernance",
+     "source_surface_form": "governance",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-GOVERNANCE-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-SETTLEMENT",
+   "canonical_label": "settlement",
+   "aliases": [
+    "Settlement"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "settlement",
+     "source_surface_form": "settlement",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-SETTLEMENT-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "liquidación",
+     "source_surface_form": "settlement",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-SETTLEMENT-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "règlement",
+     "source_surface_form": "settlement",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-SETTLEMENT-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "liquidazione",
+     "source_surface_form": "settlement",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-SETTLEMENT-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "afwikkeling",
+     "source_surface_form": "settlement",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-SETTLEMENT-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "決済",
+     "source_surface_form": "settlement",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-SETTLEMENT-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-PROJECTION",
+   "canonical_label": "projection",
+   "aliases": [
+    "Projection",
+    "projections"
+   ],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "projection",
+     "source_surface_form": "projection",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PROJECTION-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "proyección",
+     "source_surface_form": "projection",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PROJECTION-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "projection",
+     "source_surface_form": "projection",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PROJECTION-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "proiezione",
+     "source_surface_form": "projection",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PROJECTION-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "projectie",
+     "source_surface_form": "projection",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PROJECTION-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "プロジェクショ",
+     "source_surface_form": "projection",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-PROJECTION-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-FORK",
+   "canonical_label": "fork",
+   "aliases": [],
+   "language_forms": [
+    {
+     "language": "mr",
+     "surface_form": "fork",
+     "source_surface_form": "fork",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-FORK-MR-001"
+    },
+    {
+     "language": "es",
+     "surface_form": "bifurcación",
+     "source_surface_form": "fork",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-FORK-ES-001"
+    },
+    {
+     "language": "fr",
+     "surface_form": "fourche",
+     "source_surface_form": "fork",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-FORK-FR-001"
+    },
+    {
+     "language": "it",
+     "surface_form": "biforcazione",
+     "source_surface_form": "fork",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-FORK-IT-001"
+    },
+    {
+     "language": "nl",
+     "surface_form": "vork",
+     "source_surface_form": "fork",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-FORK-NL-001"
+    },
+    {
+     "language": "ja",
+     "surface_form": "フォーク",
+     "source_surface_form": "fork",
+     "class": "translation",
+     "admitting_receipt": "LEX01-ADMISSION-FORK-JA-001"
+    }
+   ]
+  },
+  {
+   "term_id": "TERM-ANCHOR-CHAIN",
+   "canonical_label": "anchor chain",
+   "aliases": [
+    "Anchor Chain"
+   ]
+  }
+ ],
+ "unbound_surfaces": [
+  "rejoin"
+ ],
+ "admission_receipts": [
+  {
+   "receipt_id": "DEMO-ADMISSION-SI-ES-001",
+   "term_id": "TERM-SI",
+   "language": "es",
+   "surface_form": "Superinteligencia",
+   "class": "expansion",
+   "scope": "translation first-form demonstration only"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RECORD-MR-001",
+   "term_id": "TERM-RECORD",
+   "language": "mr",
+   "surface_form": "record",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 337 of 340 aligned strings carrying the term (support 0.991), base rate 0.004; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RECORD-ES-001",
+   "term_id": "TERM-RECORD",
+   "language": "es",
+   "surface_form": "registro",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 326 of 340 aligned strings carrying the term (support 0.959), base rate 0.027; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RECORD-FR-001",
+   "term_id": "TERM-RECORD",
+   "language": "fr",
+   "surface_form": "registre",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 180 of 340 aligned strings carrying the term (support 0.529), base rate 0.006; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RECORD-IT-001",
+   "term_id": "TERM-RECORD",
+   "language": "it",
+   "surface_form": "registro",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 190 of 340 aligned strings carrying the term (support 0.559), base rate 0.035; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RECORD-NL-001",
+   "term_id": "TERM-RECORD",
+   "language": "nl",
+   "surface_form": "record",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 324 of 340 aligned strings carrying the term (support 0.953), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RECORD-JA-001",
+   "term_id": "TERM-RECORD",
+   "language": "ja",
+   "surface_form": "記録",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 262 of 340 aligned strings carrying the term (support 0.771), base rate 0.017; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RECORD-EN-001",
+   "term_id": "TERM-RECORD",
+   "language": "en",
+   "surface_form": "record",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 457 occurrences across 59 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PAIR-MR-001",
+   "term_id": "TERM-PAIR",
+   "language": "mr",
+   "surface_form": "jodi",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 96 of 136 aligned strings carrying the term (support 0.706), base rate 0.042; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PAIR-ES-001",
+   "term_id": "TERM-PAIR",
+   "language": "es",
+   "surface_form": "par",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 113 of 136 aligned strings carrying the term (support 0.831), base rate 0.003; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PAIR-FR-001",
+   "term_id": "TERM-PAIR",
+   "language": "fr",
+   "surface_form": "paire",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 122 of 136 aligned strings carrying the term (support 0.897), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PAIR-IT-001",
+   "term_id": "TERM-PAIR",
+   "language": "it",
+   "surface_form": "coppia",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 122 of 136 aligned strings carrying the term (support 0.897), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PAIR-NL-001",
+   "term_id": "TERM-PAIR",
+   "language": "nl",
+   "surface_form": "paar",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 105 of 136 aligned strings carrying the term (support 0.772), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PAIR-JA-001",
+   "term_id": "TERM-PAIR",
+   "language": "ja",
+   "surface_form": "ペア",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 122 of 136 aligned strings carrying the term (support 0.897), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PAIR-EN-001",
+   "term_id": "TERM-PAIR",
+   "language": "en",
+   "surface_form": "pair",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 228 occurrences across 55 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CHAIN-MR-001",
+   "term_id": "TERM-CHAIN",
+   "language": "mr",
+   "surface_form": "tapasani",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 41 of 131 aligned strings carrying the term (support 0.313), base rate 0.062; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CHAIN-ES-001",
+   "term_id": "TERM-CHAIN",
+   "language": "es",
+   "surface_form": "cadena",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 129 of 131 aligned strings carrying the term (support 0.985), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CHAIN-FR-001",
+   "term_id": "TERM-CHAIN",
+   "language": "fr",
+   "surface_form": "chaîne",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 129 of 131 aligned strings carrying the term (support 0.985), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CHAIN-IT-001",
+   "term_id": "TERM-CHAIN",
+   "language": "it",
+   "surface_form": "catena",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 129 of 131 aligned strings carrying the term (support 0.985), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CHAIN-NL-001",
+   "term_id": "TERM-CHAIN",
+   "language": "nl",
+   "surface_form": "keten",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 112 of 131 aligned strings carrying the term (support 0.855), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CHAIN-JA-001",
+   "term_id": "TERM-CHAIN",
+   "language": "ja",
+   "surface_form": "チェーン",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 128 of 131 aligned strings carrying the term (support 0.977), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CHAIN-EN-001",
+   "term_id": "TERM-CHAIN",
+   "language": "en",
+   "surface_form": "chain",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 211 occurrences across 41 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ACT-MR-001",
+   "term_id": "TERM-ACT",
+   "language": "mr",
+   "surface_form": "kruti",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 139 of 178 aligned strings carrying the term (support 0.781), base rate 0.005; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ACT-ES-001",
+   "term_id": "TERM-ACT",
+   "language": "es",
+   "surface_form": "acto",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 118 of 178 aligned strings carrying the term (support 0.663), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ACT-FR-001",
+   "term_id": "TERM-ACT",
+   "language": "fr",
+   "surface_form": "acte",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 118 of 178 aligned strings carrying the term (support 0.663), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ACT-IT-001",
+   "term_id": "TERM-ACT",
+   "language": "it",
+   "surface_form": "atto",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 118 of 178 aligned strings carrying the term (support 0.663), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ACT-NL-001",
+   "term_id": "TERM-ACT",
+   "language": "nl",
+   "surface_form": "handeling",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 145 of 178 aligned strings carrying the term (support 0.815), base rate 0.008; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ACT-JA-001",
+   "term_id": "TERM-ACT",
+   "language": "ja",
+   "surface_form": "行為",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 175 of 178 aligned strings carrying the term (support 0.983), base rate 0.004; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ACT-EN-001",
+   "term_id": "TERM-ACT",
+   "language": "en",
+   "surface_form": "act",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 230 occurrences across 56 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RECEIPT-MR-001",
+   "term_id": "TERM-RECEIPT",
+   "language": "mr",
+   "surface_form": "pavtyanchi",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 67 of 149 aligned strings carrying the term (support 0.45), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RECEIPT-ES-001",
+   "term_id": "TERM-RECEIPT",
+   "language": "es",
+   "surface_form": "recibo",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 144 of 149 aligned strings carrying the term (support 0.966), base rate 0.039; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RECEIPT-FR-001",
+   "term_id": "TERM-RECEIPT",
+   "language": "fr",
+   "surface_form": "reçu",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 111 of 149 aligned strings carrying the term (support 0.745), base rate 0.016; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RECEIPT-IT-001",
+   "term_id": "TERM-RECEIPT",
+   "language": "it",
+   "surface_form": "ricevuta",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 144 of 149 aligned strings carrying the term (support 0.966), base rate 0.04; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RECEIPT-NL-001",
+   "term_id": "TERM-RECEIPT",
+   "language": "nl",
+   "surface_form": "ontvangstbewijs",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 137 of 149 aligned strings carrying the term (support 0.919), base rate 0.034; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RECEIPT-JA-001",
+   "term_id": "TERM-RECEIPT",
+   "language": "ja",
+   "surface_form": "領収",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 132 of 149 aligned strings carrying the term (support 0.886), base rate 0.031; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RECEIPT-EN-001",
+   "term_id": "TERM-RECEIPT",
+   "language": "en",
+   "surface_form": "receipt",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 182 occurrences across 53 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-HASH-MR-001",
+   "term_id": "TERM-HASH",
+   "language": "mr",
+   "surface_form": "hash",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 103 of 103 aligned strings carrying the term (support 1.0), base rate 0.007; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-HASH-ES-001",
+   "term_id": "TERM-HASH",
+   "language": "es",
+   "surface_form": "hash",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 102 of 103 aligned strings carrying the term (support 0.99), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-HASH-FR-001",
+   "term_id": "TERM-HASH",
+   "language": "fr",
+   "surface_form": "hash",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 83 of 103 aligned strings carrying the term (support 0.806), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-HASH-IT-001",
+   "term_id": "TERM-HASH",
+   "language": "it",
+   "surface_form": "hash",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 102 of 103 aligned strings carrying the term (support 0.99), base rate 0.005; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-HASH-NL-001",
+   "term_id": "TERM-HASH",
+   "language": "nl",
+   "surface_form": "hash",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 92 of 103 aligned strings carrying the term (support 0.893), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-HASH-JA-001",
+   "term_id": "TERM-HASH",
+   "language": "ja",
+   "surface_form": "ッシ",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 92 of 103 aligned strings carrying the term (support 0.893), base rate 0.054; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-HASH-EN-001",
+   "term_id": "TERM-HASH",
+   "language": "en",
+   "surface_form": "hash",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 139 occurrences across 20 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ANCHOR-MR-001",
+   "term_id": "TERM-ANCHOR",
+   "language": "mr",
+   "surface_form": "anchor",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 96 of 96 aligned strings carrying the term (support 1.0), base rate 0.008; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ANCHOR-ES-001",
+   "term_id": "TERM-ANCHOR",
+   "language": "es",
+   "surface_form": "ancla",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 51 of 96 aligned strings carrying the term (support 0.531), base rate 0.006; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ANCHOR-FR-001",
+   "term_id": "TERM-ANCHOR",
+   "language": "fr",
+   "surface_form": "anchor",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 45 of 96 aligned strings carrying the term (support 0.469), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ANCHOR-IT-001",
+   "term_id": "TERM-ANCHOR",
+   "language": "it",
+   "surface_form": "ancora",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 51 of 96 aligned strings carrying the term (support 0.531), base rate 0.025; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ANCHOR-NL-001",
+   "term_id": "TERM-ANCHOR",
+   "language": "nl",
+   "surface_form": "anchor",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 47 of 96 aligned strings carrying the term (support 0.49), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ANCHOR-JA-001",
+   "term_id": "TERM-ANCHOR",
+   "language": "ja",
+   "surface_form": "アンカー",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 66 of 96 aligned strings carrying the term (support 0.688), base rate 0.004; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ANCHOR-EN-001",
+   "term_id": "TERM-ANCHOR",
+   "language": "en",
+   "surface_form": "anchor",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 126 occurrences across 22 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-SEGMENT-MR-001",
+   "term_id": "TERM-SEGMENT",
+   "language": "mr",
+   "surface_form": "segment",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 73 of 73 aligned strings carrying the term (support 1.0), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-SEGMENT-ES-001",
+   "term_id": "TERM-SEGMENT",
+   "language": "es",
+   "surface_form": "segmento",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 73 of 73 aligned strings carrying the term (support 1.0), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-SEGMENT-FR-001",
+   "term_id": "TERM-SEGMENT",
+   "language": "fr",
+   "surface_form": "segment",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 73 of 73 aligned strings carrying the term (support 1.0), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-SEGMENT-IT-001",
+   "term_id": "TERM-SEGMENT",
+   "language": "it",
+   "surface_form": "segmento",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 73 of 73 aligned strings carrying the term (support 1.0), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-SEGMENT-NL-001",
+   "term_id": "TERM-SEGMENT",
+   "language": "nl",
+   "surface_form": "segment",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 72 of 73 aligned strings carrying the term (support 0.986), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-SEGMENT-JA-001",
+   "term_id": "TERM-SEGMENT",
+   "language": "ja",
+   "surface_form": "メント",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 70 of 73 aligned strings carrying the term (support 0.959), base rate 0.006; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-SEGMENT-EN-001",
+   "term_id": "TERM-SEGMENT",
+   "language": "en",
+   "surface_form": "segment",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 138 occurrences across 17 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CROSSING-MR-001",
+   "term_id": "TERM-CROSSING",
+   "language": "mr",
+   "surface_form": "crossing",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 90 of 90 aligned strings carrying the term (support 1.0), base rate 0.003; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CROSSING-ES-001",
+   "term_id": "TERM-CROSSING",
+   "language": "es",
+   "surface_form": "cruce",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 84 of 90 aligned strings carrying the term (support 0.933), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CROSSING-FR-001",
+   "term_id": "TERM-CROSSING",
+   "language": "fr",
+   "surface_form": "croisement",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 63 of 90 aligned strings carrying the term (support 0.7), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CROSSING-IT-001",
+   "term_id": "TERM-CROSSING",
+   "language": "it",
+   "surface_form": "attraversamento",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 64 of 90 aligned strings carrying the term (support 0.711), base rate 0.021; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CROSSING-NL-001",
+   "term_id": "TERM-CROSSING",
+   "language": "nl",
+   "surface_form": "crossing",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 47 of 90 aligned strings carrying the term (support 0.522), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CROSSING-JA-001",
+   "term_id": "TERM-CROSSING",
+   "language": "ja",
+   "surface_form": "クロッシング",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 45 of 90 aligned strings carrying the term (support 0.5), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CROSSING-EN-001",
+   "term_id": "TERM-CROSSING",
+   "language": "en",
+   "surface_form": "crossing",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 126 occurrences across 21 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-KEY-MR-001",
+   "term_id": "TERM-KEY",
+   "language": "mr",
+   "surface_form": "key",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 59 of 63 aligned strings carrying the term (support 0.937), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-KEY-ES-001",
+   "term_id": "TERM-KEY",
+   "language": "es",
+   "surface_form": "clave",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 61 of 63 aligned strings carrying the term (support 0.968), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-KEY-FR-001",
+   "term_id": "TERM-KEY",
+   "language": "fr",
+   "surface_form": "clé",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 49 of 63 aligned strings carrying the term (support 0.778), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-KEY-IT-001",
+   "term_id": "TERM-KEY",
+   "language": "it",
+   "surface_form": "chiave",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 61 of 63 aligned strings carrying the term (support 0.968), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-KEY-NL-001",
+   "term_id": "TERM-KEY",
+   "language": "nl",
+   "surface_form": "sleutel",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 60 of 63 aligned strings carrying the term (support 0.952), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-KEY-EN-001",
+   "term_id": "TERM-KEY",
+   "language": "en",
+   "surface_form": "key",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 115 occurrences across 11 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-STANDING-MR-001",
+   "term_id": "TERM-STANDING",
+   "language": "mr",
+   "surface_form": "tyacha",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 41 of 105 aligned strings carrying the term (support 0.39), base rate 0.082; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-STANDING-ES-001",
+   "term_id": "TERM-STANDING",
+   "language": "es",
+   "surface_form": "posición",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 39 of 105 aligned strings carrying the term (support 0.371), base rate 0.018; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-STANDING-FR-001",
+   "term_id": "TERM-STANDING",
+   "language": "fr",
+   "surface_form": "position",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 40 of 105 aligned strings carrying the term (support 0.381), base rate 0.018; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-STANDING-IT-001",
+   "term_id": "TERM-STANDING",
+   "language": "it",
+   "surface_form": "posizione",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 43 of 105 aligned strings carrying the term (support 0.41), base rate 0.028; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-STANDING-NL-001",
+   "term_id": "TERM-STANDING",
+   "language": "nl",
+   "surface_form": "staande",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 45 of 105 aligned strings carrying the term (support 0.429), base rate 0.032; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-STANDING-EN-001",
+   "term_id": "TERM-STANDING",
+   "language": "en",
+   "surface_form": "standing",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 136 occurrences across 43 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ENTRY-MR-001",
+   "term_id": "TERM-ENTRY",
+   "language": "mr",
+   "surface_form": "entry",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 76 of 86 aligned strings carrying the term (support 0.884), base rate 0.004; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ENTRY-ES-001",
+   "term_id": "TERM-ENTRY",
+   "language": "es",
+   "surface_form": "entrada",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 81 of 86 aligned strings carrying the term (support 0.942), base rate 0.019; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ENTRY-FR-001",
+   "term_id": "TERM-ENTRY",
+   "language": "fr",
+   "surface_form": "entrée",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 81 of 86 aligned strings carrying the term (support 0.942), base rate 0.018; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ENTRY-IT-001",
+   "term_id": "TERM-ENTRY",
+   "language": "it",
+   "surface_form": "voce",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 73 of 86 aligned strings carrying the term (support 0.849), base rate 0.004; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ENTRY-NL-001",
+   "term_id": "TERM-ENTRY",
+   "language": "nl",
+   "surface_form": "invoer",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 35 of 86 aligned strings carrying the term (support 0.407), base rate 0.009; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ENTRY-JA-001",
+   "term_id": "TERM-ENTRY",
+   "language": "ja",
+   "surface_form": "エントリ",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 75 of 86 aligned strings carrying the term (support 0.872), base rate 0.012; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ENTRY-EN-001",
+   "term_id": "TERM-ENTRY",
+   "language": "en",
+   "surface_form": "entry",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 133 occurrences across 25 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-STATE-MR-001",
+   "term_id": "TERM-STATE",
+   "language": "mr",
+   "surface_form": "state",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 33 of 73 aligned strings carrying the term (support 0.452), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-STATE-ES-001",
+   "term_id": "TERM-STATE",
+   "language": "es",
+   "surface_form": "estado",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 55 of 73 aligned strings carrying the term (support 0.753), base rate 0.003; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-STATE-FR-001",
+   "term_id": "TERM-STATE",
+   "language": "fr",
+   "surface_form": "état",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 46 of 73 aligned strings carrying the term (support 0.63), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-STATE-IT-001",
+   "term_id": "TERM-STATE",
+   "language": "it",
+   "surface_form": "stato",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 48 of 73 aligned strings carrying the term (support 0.658), base rate 0.055; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-STATE-NL-001",
+   "term_id": "TERM-STATE",
+   "language": "nl",
+   "surface_form": "toestand",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 35 of 73 aligned strings carrying the term (support 0.479), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-STATE-JA-001",
+   "term_id": "TERM-STATE",
+   "language": "ja",
+   "surface_form": "状態",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 54 of 73 aligned strings carrying the term (support 0.74), base rate 0.005; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-STATE-EN-001",
+   "term_id": "TERM-STATE",
+   "language": "en",
+   "surface_form": "state",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 89 occurrences across 28 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-EVIDENCE-MR-001",
+   "term_id": "TERM-EVIDENCE",
+   "language": "mr",
+   "surface_form": "purava",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 49 of 50 aligned strings carrying the term (support 0.98), base rate 0.016; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-EVIDENCE-ES-001",
+   "term_id": "TERM-EVIDENCE",
+   "language": "es",
+   "surface_form": "evidencia",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 50 of 50 aligned strings carrying the term (support 1.0), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-EVIDENCE-FR-001",
+   "term_id": "TERM-EVIDENCE",
+   "language": "fr",
+   "surface_form": "preuve",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 49 of 50 aligned strings carrying the term (support 0.98), base rate 0.018; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-EVIDENCE-IT-001",
+   "term_id": "TERM-EVIDENCE",
+   "language": "it",
+   "surface_form": "prova",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 37 of 50 aligned strings carrying the term (support 0.74), base rate 0.112; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-EVIDENCE-NL-001",
+   "term_id": "TERM-EVIDENCE",
+   "language": "nl",
+   "surface_form": "bewijs",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 49 of 50 aligned strings carrying the term (support 0.98), base rate 0.12; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-EVIDENCE-JA-001",
+   "term_id": "TERM-EVIDENCE",
+   "language": "ja",
+   "surface_form": "証拠",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 49 of 50 aligned strings carrying the term (support 0.98), base rate 0.006; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-EVIDENCE-EN-001",
+   "term_id": "TERM-EVIDENCE",
+   "language": "en",
+   "surface_form": "evidence",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 67 occurrences across 23 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RULE-MR-001",
+   "term_id": "TERM-RULE",
+   "language": "mr",
+   "surface_form": "niyam",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 50 of 59 aligned strings carrying the term (support 0.847), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RULE-ES-001",
+   "term_id": "TERM-RULE",
+   "language": "es",
+   "surface_form": "regla",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 58 of 59 aligned strings carrying the term (support 0.983), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RULE-FR-001",
+   "term_id": "TERM-RULE",
+   "language": "fr",
+   "surface_form": "règle",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 58 of 59 aligned strings carrying the term (support 0.983), base rate 0.017; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RULE-IT-001",
+   "term_id": "TERM-RULE",
+   "language": "it",
+   "surface_form": "regola",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 58 of 59 aligned strings carrying the term (support 0.983), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RULE-NL-001",
+   "term_id": "TERM-RULE",
+   "language": "nl",
+   "surface_form": "regel",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 49 of 59 aligned strings carrying the term (support 0.831), base rate 0.022; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RULE-JA-001",
+   "term_id": "TERM-RULE",
+   "language": "ja",
+   "surface_form": "ール",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 33 of 59 aligned strings carrying the term (support 0.559), base rate 0.079; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-RULE-EN-001",
+   "term_id": "TERM-RULE",
+   "language": "en",
+   "surface_form": "rule",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 102 occurrences across 18 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-TABLE-MR-001",
+   "term_id": "TERM-TABLE",
+   "language": "mr",
+   "surface_form": "anukramanikekade",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 53 of 94 aligned strings carrying the term (support 0.564), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-TABLE-ES-001",
+   "term_id": "TERM-TABLE",
+   "language": "es",
+   "surface_form": "índice",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 54 of 94 aligned strings carrying the term (support 0.574), base rate 0.006; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-TABLE-FR-001",
+   "term_id": "TERM-TABLE",
+   "language": "fr",
+   "surface_form": "table",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 94 of 94 aligned strings carrying the term (support 1.0), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-TABLE-IT-001",
+   "term_id": "TERM-TABLE",
+   "language": "it",
+   "surface_form": "indice",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 54 of 94 aligned strings carrying the term (support 0.574), base rate 0.007; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-TABLE-NL-001",
+   "term_id": "TERM-TABLE",
+   "language": "nl",
+   "surface_form": "naar",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 54 of 94 aligned strings carrying the term (support 0.574), base rate 0.033; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-TABLE-JA-001",
+   "term_id": "TERM-TABLE",
+   "language": "ja",
+   "surface_form": "目次に戻る",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 53 of 94 aligned strings carrying the term (support 0.564), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-TABLE-EN-001",
+   "term_id": "TERM-TABLE",
+   "language": "en",
+   "surface_form": "table",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 100 occurrences across 55 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PATH-MR-001",
+   "term_id": "TERM-PATH",
+   "language": "mr",
+   "surface_form": "swatachya",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 27 of 52 aligned strings carrying the term (support 0.519), base rate 0.145; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PATH-ES-001",
+   "term_id": "TERM-PATH",
+   "language": "es",
+   "surface_form": "camino",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 33 of 52 aligned strings carrying the term (support 0.635), base rate 0.005; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PATH-FR-001",
+   "term_id": "TERM-PATH",
+   "language": "fr",
+   "surface_form": "chemin",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 50 of 52 aligned strings carrying the term (support 0.962), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PATH-IT-001",
+   "term_id": "TERM-PATH",
+   "language": "it",
+   "surface_form": "percorso",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 51 of 52 aligned strings carrying the term (support 0.981), base rate 0.005; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PATH-NL-001",
+   "term_id": "TERM-PATH",
+   "language": "nl",
+   "surface_form": "pad",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 41 of 52 aligned strings carrying the term (support 0.788), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PATH-JA-001",
+   "term_id": "TERM-PATH",
+   "language": "ja",
+   "surface_form": "セグメント",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 31 of 52 aligned strings carrying the term (support 0.596), base rate 0.029; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PATH-EN-001",
+   "term_id": "TERM-PATH",
+   "language": "en",
+   "surface_form": "path",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 94 occurrences across 14 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-WITNESS-MR-001",
+   "term_id": "TERM-WITNESS",
+   "language": "mr",
+   "surface_form": "sakshidar",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 14 of 18 aligned strings carrying the term (support 0.778), base rate 0.004; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-WITNESS-ES-001",
+   "term_id": "TERM-WITNESS",
+   "language": "es",
+   "surface_form": "testigo",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 15 of 18 aligned strings carrying the term (support 0.833), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-WITNESS-FR-001",
+   "term_id": "TERM-WITNESS",
+   "language": "fr",
+   "surface_form": "témoin",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 15 of 18 aligned strings carrying the term (support 0.833), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-WITNESS-IT-001",
+   "term_id": "TERM-WITNESS",
+   "language": "it",
+   "surface_form": "testimone",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 15 of 18 aligned strings carrying the term (support 0.833), base rate 0.007; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-WITNESS-NL-001",
+   "term_id": "TERM-WITNESS",
+   "language": "nl",
+   "surface_form": "getuige",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 15 of 18 aligned strings carrying the term (support 0.833), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-WITNESS-JA-001",
+   "term_id": "TERM-WITNESS",
+   "language": "ja",
+   "surface_form": "証人",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 15 of 18 aligned strings carrying the term (support 0.833), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-WITNESS-EN-001",
+   "term_id": "TERM-WITNESS",
+   "language": "en",
+   "surface_form": "witness",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 21 occurrences across 3 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-VAULT-MR-001",
+   "term_id": "TERM-VAULT",
+   "language": "mr",
+   "surface_form": "vault",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 12 of 12 aligned strings carrying the term (support 1.0), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-VAULT-ES-001",
+   "term_id": "TERM-VAULT",
+   "language": "es",
+   "surface_form": "propia",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 10 of 12 aligned strings carrying the term (support 0.833), base rate 0.129; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-VAULT-FR-001",
+   "term_id": "TERM-VAULT",
+   "language": "fr",
+   "surface_form": "coffre",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 10 of 12 aligned strings carrying the term (support 0.833), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-VAULT-IT-001",
+   "term_id": "TERM-VAULT",
+   "language": "it",
+   "surface_form": "vault",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 11 of 12 aligned strings carrying the term (support 0.917), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-VAULT-NL-001",
+   "term_id": "TERM-VAULT",
+   "language": "nl",
+   "surface_form": "vault",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 11 of 12 aligned strings carrying the term (support 0.917), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-VAULT-JA-001",
+   "term_id": "TERM-VAULT",
+   "language": "ja",
+   "surface_form": "ボールト",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 9 of 12 aligned strings carrying the term (support 0.75), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-VAULT-EN-001",
+   "term_id": "TERM-VAULT",
+   "language": "en",
+   "surface_form": "vault",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 18 occurrences across 6 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-FOLD-MR-001",
+   "term_id": "TERM-FOLD",
+   "language": "mr",
+   "surface_form": "fold",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 24 of 26 aligned strings carrying the term (support 0.923), base rate 0.004; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-FOLD-ES-001",
+   "term_id": "TERM-FOLD",
+   "language": "es",
+   "surface_form": "pliegue",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 26 of 26 aligned strings carrying the term (support 1.0), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-FOLD-FR-001",
+   "term_id": "TERM-FOLD",
+   "language": "fr",
+   "surface_form": "pli",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 20 of 26 aligned strings carrying the term (support 0.769), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-FOLD-IT-001",
+   "term_id": "TERM-FOLD",
+   "language": "it",
+   "surface_form": "piega",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 23 of 26 aligned strings carrying the term (support 0.885), base rate 0.003; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-FOLD-NL-001",
+   "term_id": "TERM-FOLD",
+   "language": "nl",
+   "surface_form": "vouw",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 18 of 26 aligned strings carrying the term (support 0.692), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-FOLD-JA-001",
+   "term_id": "TERM-FOLD",
+   "language": "ja",
+   "surface_form": "折り",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 22 of 26 aligned strings carrying the term (support 0.846), base rate 0.004; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-FOLD-EN-001",
+   "term_id": "TERM-FOLD",
+   "language": "en",
+   "surface_form": "fold",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 40 occurrences across 13 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-GENESIS-MR-001",
+   "term_id": "TERM-GENESIS",
+   "language": "mr",
+   "surface_form": "genesis",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 8 of 8 aligned strings carrying the term (support 1.0), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-GENESIS-ES-001",
+   "term_id": "TERM-GENESIS",
+   "language": "es",
+   "surface_form": "cada",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 6 of 8 aligned strings carrying the term (support 0.75), base rate 0.102; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-GENESIS-FR-001",
+   "term_id": "TERM-GENESIS",
+   "language": "fr",
+   "surface_form": "enregistrement",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 6 of 8 aligned strings carrying the term (support 0.75), base rate 0.118; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-GENESIS-IT-001",
+   "term_id": "TERM-GENESIS",
+   "language": "it",
+   "surface_form": "genesis",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 8 of 8 aligned strings carrying the term (support 1.0), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-GENESIS-NL-001",
+   "term_id": "TERM-GENESIS",
+   "language": "nl",
+   "surface_form": "genesis",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 8 of 8 aligned strings carrying the term (support 1.0), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-GENESIS-JA-001",
+   "term_id": "TERM-GENESIS",
+   "language": "ja",
+   "surface_form": "エントリのハッ",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 4 of 8 aligned strings carrying the term (support 0.5), base rate 0.004; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-GENESIS-EN-001",
+   "term_id": "TERM-GENESIS",
+   "language": "en",
+   "surface_form": "genesis",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 9 occurrences across 5 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-LANE-MR-001",
+   "term_id": "TERM-LANE",
+   "language": "mr",
+   "surface_form": "lane",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 29 of 33 aligned strings carrying the term (support 0.879), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-LANE-ES-001",
+   "term_id": "TERM-LANE",
+   "language": "es",
+   "surface_form": "calificaciones",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 16 of 33 aligned strings carrying the term (support 0.485), base rate 0.034; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-LANE-FR-001",
+   "term_id": "TERM-LANE",
+   "language": "fr",
+   "surface_form": "voie",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 17 of 33 aligned strings carrying the term (support 0.515), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-LANE-IT-001",
+   "term_id": "TERM-LANE",
+   "language": "it",
+   "surface_form": "corsia",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 27 of 33 aligned strings carrying the term (support 0.818), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-LANE-NL-001",
+   "term_id": "TERM-LANE",
+   "language": "nl",
+   "surface_form": "beoordeeld",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 17 of 33 aligned strings carrying the term (support 0.515), base rate 0.038; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-LANE-JA-001",
+   "term_id": "TERM-LANE",
+   "language": "ja",
+   "surface_form": "レーン",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 31 of 33 aligned strings carrying the term (support 0.939), base rate 0.003; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-LANE-EN-001",
+   "term_id": "TERM-LANE",
+   "language": "en",
+   "surface_form": "lane",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 57 occurrences across 16 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CHAMBER-MR-001",
+   "term_id": "TERM-CHAMBER",
+   "language": "mr",
+   "surface_form": "chamber",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 19 of 19 aligned strings carrying the term (support 1.0), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CHAMBER-ES-001",
+   "term_id": "TERM-CHAMBER",
+   "language": "es",
+   "surface_form": "cámara",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 17 of 19 aligned strings carrying the term (support 0.895), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CHAMBER-FR-001",
+   "term_id": "TERM-CHAMBER",
+   "language": "fr",
+   "surface_form": "chambre",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 19 of 19 aligned strings carrying the term (support 1.0), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CHAMBER-IT-001",
+   "term_id": "TERM-CHAMBER",
+   "language": "it",
+   "surface_form": "camera",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 17 of 19 aligned strings carrying the term (support 0.895), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CHAMBER-NL-001",
+   "term_id": "TERM-CHAMBER",
+   "language": "nl",
+   "surface_form": "kamer",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 17 of 19 aligned strings carrying the term (support 0.895), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CHAMBER-JA-001",
+   "term_id": "TERM-CHAMBER",
+   "language": "ja",
+   "surface_form": "チャンバー",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 17 of 19 aligned strings carrying the term (support 0.895), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-CHAMBER-EN-001",
+   "term_id": "TERM-CHAMBER",
+   "language": "en",
+   "surface_form": "chamber",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 22 occurrences across 11 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-GOVERNANCE-MR-001",
+   "term_id": "TERM-GOVERNANCE",
+   "language": "mr",
+   "surface_form": "governance",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 17 of 20 aligned strings carrying the term (support 0.85), base rate 0.004; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-GOVERNANCE-ES-001",
+   "term_id": "TERM-GOVERNANCE",
+   "language": "es",
+   "surface_form": "governance",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 13 of 20 aligned strings carrying the term (support 0.65), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-GOVERNANCE-FR-001",
+   "term_id": "TERM-GOVERNANCE",
+   "language": "fr",
+   "surface_form": "governance",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 13 of 20 aligned strings carrying the term (support 0.65), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-GOVERNANCE-IT-001",
+   "term_id": "TERM-GOVERNANCE",
+   "language": "it",
+   "surface_form": "governance",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 20 of 20 aligned strings carrying the term (support 1.0), base rate 0.02; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-GOVERNANCE-NL-001",
+   "term_id": "TERM-GOVERNANCE",
+   "language": "nl",
+   "surface_form": "governance",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 16 of 20 aligned strings carrying the term (support 0.8), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-GOVERNANCE-JA-001",
+   "term_id": "TERM-GOVERNANCE",
+   "language": "ja",
+   "surface_form": "ernance",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 15 of 20 aligned strings carrying the term (support 0.75), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-GOVERNANCE-EN-001",
+   "term_id": "TERM-GOVERNANCE",
+   "language": "en",
+   "surface_form": "governance",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 31 occurrences across 6 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-SETTLEMENT-MR-001",
+   "term_id": "TERM-SETTLEMENT",
+   "language": "mr",
+   "surface_form": "settlement",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 24 of 24 aligned strings carrying the term (support 1.0), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-SETTLEMENT-ES-001",
+   "term_id": "TERM-SETTLEMENT",
+   "language": "es",
+   "surface_form": "liquidación",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 20 of 24 aligned strings carrying the term (support 0.833), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-SETTLEMENT-FR-001",
+   "term_id": "TERM-SETTLEMENT",
+   "language": "fr",
+   "surface_form": "règlement",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 20 of 24 aligned strings carrying the term (support 0.833), base rate 0.045; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-SETTLEMENT-IT-001",
+   "term_id": "TERM-SETTLEMENT",
+   "language": "it",
+   "surface_form": "liquidazione",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 20 of 24 aligned strings carrying the term (support 0.833), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-SETTLEMENT-NL-001",
+   "term_id": "TERM-SETTLEMENT",
+   "language": "nl",
+   "surface_form": "afwikkeling",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 13 of 24 aligned strings carrying the term (support 0.542), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-SETTLEMENT-JA-001",
+   "term_id": "TERM-SETTLEMENT",
+   "language": "ja",
+   "surface_form": "決済",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 20 of 24 aligned strings carrying the term (support 0.833), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-SETTLEMENT-EN-001",
+   "term_id": "TERM-SETTLEMENT",
+   "language": "en",
+   "surface_form": "settlement",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 34 occurrences across 7 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PROJECTION-MR-001",
+   "term_id": "TERM-PROJECTION",
+   "language": "mr",
+   "surface_form": "projection",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 15 of 15 aligned strings carrying the term (support 1.0), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PROJECTION-ES-001",
+   "term_id": "TERM-PROJECTION",
+   "language": "es",
+   "surface_form": "proyección",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 13 of 15 aligned strings carrying the term (support 0.867), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PROJECTION-FR-001",
+   "term_id": "TERM-PROJECTION",
+   "language": "fr",
+   "surface_form": "projection",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 15 of 15 aligned strings carrying the term (support 1.0), base rate 0.002; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PROJECTION-IT-001",
+   "term_id": "TERM-PROJECTION",
+   "language": "it",
+   "surface_form": "proiezione",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 13 of 15 aligned strings carrying the term (support 0.867), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PROJECTION-NL-001",
+   "term_id": "TERM-PROJECTION",
+   "language": "nl",
+   "surface_form": "projectie",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 15 of 15 aligned strings carrying the term (support 1.0), base rate 0.001; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PROJECTION-JA-001",
+   "term_id": "TERM-PROJECTION",
+   "language": "ja",
+   "surface_form": "プロジェクショ",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 11 of 15 aligned strings carrying the term (support 0.733), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-PROJECTION-EN-001",
+   "term_id": "TERM-PROJECTION",
+   "language": "en",
+   "surface_form": "projection",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 21 occurrences across 8 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-FORK-MR-001",
+   "term_id": "TERM-FORK",
+   "language": "mr",
+   "surface_form": "fork",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 8 of 8 aligned strings carrying the term (support 1.0), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-FORK-ES-001",
+   "term_id": "TERM-FORK",
+   "language": "es",
+   "surface_form": "bifurcación",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 8 of 8 aligned strings carrying the term (support 1.0), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-FORK-FR-001",
+   "term_id": "TERM-FORK",
+   "language": "fr",
+   "surface_form": "fourche",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 8 of 8 aligned strings carrying the term (support 1.0), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-FORK-IT-001",
+   "term_id": "TERM-FORK",
+   "language": "it",
+   "surface_form": "biforcazione",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 8 of 8 aligned strings carrying the term (support 1.0), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-FORK-NL-001",
+   "term_id": "TERM-FORK",
+   "language": "nl",
+   "surface_form": "vork",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 8 of 8 aligned strings carrying the term (support 1.0), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-FORK-JA-001",
+   "term_id": "TERM-FORK",
+   "language": "ja",
+   "surface_form": "フォーク",
+   "class": "translation",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, form in 8 of 8 aligned strings carrying the term (support 1.0), base rate 0.0; voter v2 (stopwords, stem groups, collision rule); method fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-FORK-EN-001",
+   "term_id": "TERM-FORK",
+   "language": "en",
+   "surface_form": "fork",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 13 occurrences across 2 lessons; harvest fold@20b928da"
+  },
+  {
+   "receipt_id": "LEX01-ADMISSION-ANCHOR-CHAIN-EN-001",
+   "term_id": "TERM-ANCHOR-CHAIN",
+   "language": "en",
+   "surface_form": "anchor chain",
+   "class": "canonical",
+   "scope": "LEXICON-BUILD-01; evidence: aligned corpus@5a11de2e, 15 occurrences across 7 lessons; harvest fold@20b928da"
+  }
+ ]
 }

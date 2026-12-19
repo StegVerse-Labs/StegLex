@@ -1,0 +1,12 @@
+{
+ "build": "LEXICON-BUILD-01",
+ "corpus_commit": "5a11de2e",
+ "corpus_manifest_sha256": "cc18f1c5b36f480e823175ee953a6b4ae17313139643f91188bbc48d71522eb4",
+ "registry_head_before": "7cc2a84a52a08840f3512a074769ec01d069e9f4501dac69fa95e0c38e832b55",
+ "registry_head_after": "e8353c2085dfcbef1df5bd940657b7bda0e50d0555874885d1386956c1dd08b9",
+ "candidates_proposed": 34,
+ "admitted_native": 28,
+ "left_proposed": 6,
+ "language_forms_admitted": 160,
+ "admission_receipts_issued": 188
+}

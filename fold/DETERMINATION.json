@@ -1,0 +1,5060 @@
+{
+ "lessons": {
+  "anchor-canonical-form": {
+   "en": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 1,
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 1,
+     "form_gap:TERM-GENESIS": 1,
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "es": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 1,
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 3,
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-GENESIS": 1,
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "fr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 1,
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 3,
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-GENESIS": 1,
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "it": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 1,
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 3,
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-GENESIS": 1,
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "nl": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 1,
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 3,
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-GENESIS": 1,
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "ja": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 7,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 1,
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 3,
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-GENESIS": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1
+    }
+   }
+  },
+  "anchor-departure": {
+   "en": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-ANCHOR": 1
+    }
+   },
+   "es": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 1
+    }
+   },
+   "fr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 1
+    }
+   },
+   "it": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 1
+    }
+   },
+   "nl": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 1
+    }
+   },
+   "ja": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 1,
+     "form_gap:TERM-STANDING": 2
+    }
+   }
+  },
+  "anchor-desk": {
+   "en": {
+    "strings": 50,
+    "fully_bound": 50,
+    "translatable": 50,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 50,
+    "fully_bound": 50,
+    "translatable": 48,
+    "gaps": {
+     "form_gap:TERM-GENESIS": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "es": {
+    "strings": 50,
+    "fully_bound": 50,
+    "translatable": 47,
+    "gaps": {
+     "form_gap:TERM-GENESIS": 1,
+     "form_gap:TERM-RECORD": 2
+    }
+   },
+   "fr": {
+    "strings": 50,
+    "fully_bound": 50,
+    "translatable": 47,
+    "gaps": {
+     "form_gap:TERM-GENESIS": 1,
+     "form_gap:TERM-RECORD": 2
+    }
+   },
+   "it": {
+    "strings": 50,
+    "fully_bound": 50,
+    "translatable": 49,
+    "gaps": {
+     "form_gap:TERM-GENESIS": 1
+    }
+   },
+   "nl": {
+    "strings": 50,
+    "fully_bound": 50,
+    "translatable": 48,
+    "gaps": {
+     "form_gap:TERM-GENESIS": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "ja": {
+    "strings": 50,
+    "fully_bound": 50,
+    "translatable": 47,
+    "gaps": {
+     "form_gap:TERM-GENESIS": 1,
+     "form_gap:TERM-RECORD": 2
+    }
+   }
+  },
+  "anchor-service": {
+   "en": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "es": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 3,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "fr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 3,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "it": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 3,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "nl": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 3,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "ja": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-STANDING": 2,
+     "form_gap:TERM-ANCHOR-CHAIN": 3,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   }
+  },
+  "api-key-bridge": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-VAULT": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-KEY": 2,
+     "form_gap:TERM-VAULT": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-KEY": 2,
+     "form_gap:TERM-VAULT": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-KEY": 2,
+     "form_gap:TERM-VAULT": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-KEY": 2,
+     "form_gap:TERM-VAULT": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 5,
+    "gaps": {
+     "form_gap:TERM-KEY": 5,
+     "form_gap:TERM-VAULT": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   }
+  },
+  "artkv": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-PROJECTION": 2,
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-PROJECTION": 2,
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-PROJECTION": 2,
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 7,
+    "gaps": {
+     "form_gap:TERM-STANDING": 3,
+     "form_gap:TERM-PROJECTION": 2,
+     "form_gap:TERM-STATE": 1
+    }
+   }
+  },
+  "assistant-at-work": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 7,
+    "gaps": {
+     "form_gap:TERM-STANDING": 4,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-ACT": 1
+    }
+   }
+  },
+  "chain-builder": {
+   "en": {
+    "strings": 27,
+    "fully_bound": 27,
+    "translatable": 27,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 27,
+    "fully_bound": 27,
+    "translatable": 26,
+    "gaps": {
+     "form_gap:TERM-ENTRY": 1
+    }
+   },
+   "es": {
+    "strings": 27,
+    "fully_bound": 27,
+    "translatable": 26,
+    "gaps": {
+     "form_gap:TERM-ENTRY": 1
+    }
+   },
+   "fr": {
+    "strings": 27,
+    "fully_bound": 27,
+    "translatable": 26,
+    "gaps": {
+     "form_gap:TERM-ENTRY": 1
+    }
+   },
+   "it": {
+    "strings": 27,
+    "fully_bound": 27,
+    "translatable": 26,
+    "gaps": {
+     "form_gap:TERM-ENTRY": 1
+    }
+   },
+   "nl": {
+    "strings": 27,
+    "fully_bound": 27,
+    "translatable": 26,
+    "gaps": {
+     "form_gap:TERM-ENTRY": 1
+    }
+   },
+   "ja": {
+    "strings": 27,
+    "fully_bound": 27,
+    "translatable": 26,
+    "gaps": {
+     "form_gap:TERM-ENTRY": 1
+    }
+   }
+  },
+  "chamber": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-CHAMBER": 1,
+     "form_gap:TERM-ACT": 2
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CHAMBER": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CHAMBER": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-CHAMBER": 1,
+     "form_gap:TERM-ACT": 2
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-CHAMBER": 1,
+     "form_gap:TERM-ACT": 2
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-CHAMBER": 1,
+     "form_gap:TERM-ACT": 2,
+     "form_gap:TERM-STANDING": 1
+    }
+   }
+  },
+  "content": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   }
+  },
+  "crossing-anatomy": {
+   "en": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "es": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-RECEIPT": 2
+    }
+   },
+   "fr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-RECEIPT": 2
+    }
+   },
+   "it": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-RECEIPT": 2
+    }
+   },
+   "nl": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-RECEIPT": 2
+    }
+   },
+   "ja": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-STANDING": 1
+    }
+   }
+  },
+  "crossing-bench": {
+   "en": {
+    "strings": 73,
+    "fully_bound": 73,
+    "translatable": 73,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 73,
+    "fully_bound": 73,
+    "translatable": 65,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 4,
+     "form_gap:TERM-WITNESS": 1,
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-HASH": 1,
+     "form_gap:TERM-ANCHOR": 1
+    }
+   },
+   "es": {
+    "strings": 73,
+    "fully_bound": 73,
+    "translatable": 64,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 4,
+     "form_gap:TERM-WITNESS": 1,
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-KEY": 2,
+     "form_gap:TERM-ANCHOR": 1
+    }
+   },
+   "fr": {
+    "strings": 73,
+    "fully_bound": 73,
+    "translatable": 64,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 4,
+     "form_gap:TERM-WITNESS": 1,
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-KEY": 2,
+     "form_gap:TERM-ANCHOR": 1
+    }
+   },
+   "it": {
+    "strings": 73,
+    "fully_bound": 73,
+    "translatable": 64,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 4,
+     "form_gap:TERM-WITNESS": 1,
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-KEY": 2,
+     "form_gap:TERM-ANCHOR": 1
+    }
+   },
+   "nl": {
+    "strings": 73,
+    "fully_bound": 73,
+    "translatable": 63,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 4,
+     "form_gap:TERM-WITNESS": 1,
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-KEY": 2,
+     "form_gap:TERM-HASH": 1,
+     "form_gap:TERM-ANCHOR": 1
+    }
+   },
+   "ja": {
+    "strings": 73,
+    "fully_bound": 73,
+    "translatable": 53,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 4,
+     "form_gap:TERM-KEY": 12,
+     "form_gap:TERM-WITNESS": 1,
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-HASH": 1,
+     "form_gap:TERM-ANCHOR": 1
+    }
+   }
+  },
+  "determination-desk": {
+   "en": {
+    "strings": 74,
+    "fully_bound": 73,
+    "translatable": 73,
+    "gaps": {
+     "unbound:seal": 1
+    }
+   },
+   "mr": {
+    "strings": 74,
+    "fully_bound": 73,
+    "translatable": 59,
+    "gaps": {
+     "form_gap:TERM-RECORD": 6,
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-GOVERNANCE": 2,
+     "unbound:seal": 1,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-STATE": 2
+    }
+   },
+   "es": {
+    "strings": 74,
+    "fully_bound": 73,
+    "translatable": 59,
+    "gaps": {
+     "form_gap:TERM-RECORD": 6,
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-GOVERNANCE": 2,
+     "unbound:seal": 1,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-STATE": 2
+    }
+   },
+   "fr": {
+    "strings": 74,
+    "fully_bound": 73,
+    "translatable": 59,
+    "gaps": {
+     "form_gap:TERM-RECORD": 6,
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-GOVERNANCE": 2,
+     "unbound:seal": 1,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-STATE": 2
+    }
+   },
+   "it": {
+    "strings": 74,
+    "fully_bound": 73,
+    "translatable": 59,
+    "gaps": {
+     "form_gap:TERM-RECORD": 6,
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-GOVERNANCE": 2,
+     "unbound:seal": 1,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-STATE": 2
+    }
+   },
+   "nl": {
+    "strings": 74,
+    "fully_bound": 73,
+    "translatable": 59,
+    "gaps": {
+     "form_gap:TERM-RECORD": 6,
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-GOVERNANCE": 2,
+     "unbound:seal": 1,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-STATE": 2
+    }
+   },
+   "ja": {
+    "strings": 74,
+    "fully_bound": 73,
+    "translatable": 55,
+    "gaps": {
+     "form_gap:TERM-STANDING": 4,
+     "form_gap:TERM-RECORD": 6,
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-GOVERNANCE": 2,
+     "unbound:seal": 1,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-STATE": 2
+    }
+   }
+  },
+  "development-structure": {
+   "en": {
+    "strings": 12,
+    "fully_bound": 12,
+    "translatable": 12,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 12,
+    "fully_bound": 12,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "es": {
+    "strings": 12,
+    "fully_bound": 12,
+    "translatable": 12,
+    "gaps": {}
+   },
+   "fr": {
+    "strings": 12,
+    "fully_bound": 12,
+    "translatable": 12,
+    "gaps": {}
+   },
+   "it": {
+    "strings": 12,
+    "fully_bound": 12,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "nl": {
+    "strings": 12,
+    "fully_bound": 12,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "ja": {
+    "strings": 12,
+    "fully_bound": 12,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-STANDING": 2
+    }
+   }
+  },
+  "device": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-STANDING": 2,
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-ACT": 1
+    }
+   }
+  },
+  "divergence-finder": {
+   "en": {
+    "strings": 39,
+    "fully_bound": 39,
+    "translatable": 39,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 39,
+    "fully_bound": 39,
+    "translatable": 34,
+    "gaps": {
+     "form_gap:TERM-PAIR": 4,
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "es": {
+    "strings": 39,
+    "fully_bound": 39,
+    "translatable": 30,
+    "gaps": {
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-PAIR": 4,
+     "form_gap:TERM-RECORD": 4
+    }
+   },
+   "fr": {
+    "strings": 39,
+    "fully_bound": 39,
+    "translatable": 30,
+    "gaps": {
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-PAIR": 4,
+     "form_gap:TERM-RECORD": 4
+    }
+   },
+   "it": {
+    "strings": 39,
+    "fully_bound": 39,
+    "translatable": 32,
+    "gaps": {
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-PAIR": 4,
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "nl": {
+    "strings": 39,
+    "fully_bound": 39,
+    "translatable": 33,
+    "gaps": {
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-PAIR": 4,
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "ja": {
+    "strings": 39,
+    "fully_bound": 39,
+    "translatable": 29,
+    "gaps": {
+     "form_gap:TERM-ANCHOR": 1,
+     "form_gap:TERM-PAIR": 4,
+     "form_gap:TERM-RECORD": 4,
+     "form_gap:TERM-ACT": 1
+    }
+   }
+  },
+  "eos-app-connect": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 2,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 2,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 2,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 2,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 2,
+     "form_gap:TERM-STANDING": 3,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   }
+  },
+  "eos-app-demo": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-PROJECTION": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-PROJECTION": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-PROJECTION": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-PROJECTION": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-PROJECTION": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-STANDING": 2,
+     "form_gap:TERM-PROJECTION": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   }
+  },
+  "eos-app": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-VAULT": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-VAULT": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-VAULT": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-VAULT": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-VAULT": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 6,
+    "gaps": {
+     "form_gap:TERM-STANDING": 4,
+     "form_gap:TERM-VAULT": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   }
+  },
+  "evidence-conjunct": {
+   "en": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "es": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "fr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "it": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "nl": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "ja": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   }
+  },
+  "external-pinning": {
+   "en": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "es": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-ANCHOR-CHAIN": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "fr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-ANCHOR-CHAIN": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "it": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-ANCHOR-CHAIN": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "nl": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-ANCHOR-CHAIN": 1
+    }
+   },
+   "ja": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-ANCHOR-CHAIN": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   }
+  },
+  "first-installation": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   }
+  },
+  "hash-check": {
+   "en": {
+    "strings": 27,
+    "fully_bound": 27,
+    "translatable": 27,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 27,
+    "fully_bound": 27,
+    "translatable": 27,
+    "gaps": {}
+   },
+   "es": {
+    "strings": 27,
+    "fully_bound": 27,
+    "translatable": 27,
+    "gaps": {}
+   },
+   "fr": {
+    "strings": 27,
+    "fully_bound": 27,
+    "translatable": 27,
+    "gaps": {}
+   },
+   "it": {
+    "strings": 27,
+    "fully_bound": 27,
+    "translatable": 27,
+    "gaps": {}
+   },
+   "nl": {
+    "strings": 27,
+    "fully_bound": 27,
+    "translatable": 27,
+    "gaps": {}
+   },
+   "ja": {
+    "strings": 27,
+    "fully_bound": 27,
+    "translatable": 27,
+    "gaps": {}
+   }
+  },
+  "index": {
+   "en": {
+    "strings": 213,
+    "fully_bound": 213,
+    "translatable": 213,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 213,
+    "fully_bound": 213,
+    "translatable": 187,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 4,
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-ANCHOR": 2,
+     "form_gap:TERM-ANCHOR-CHAIN": 2,
+     "form_gap:TERM-RECORD": 2,
+     "form_gap:TERM-ACT": 3,
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-PATH": 3,
+     "form_gap:TERM-EVIDENCE": 1,
+     "form_gap:TERM-STATE": 5,
+     "form_gap:TERM-SEGMENT": 1,
+     "form_gap:TERM-RULE": 1,
+     "form_gap:TERM-TABLE": 3
+    }
+   },
+   "es": {
+    "strings": 213,
+    "fully_bound": 213,
+    "translatable": 181,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 4,
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-GOVERNANCE": 1,
+     "form_gap:TERM-ANCHOR": 2,
+     "form_gap:TERM-ANCHOR-CHAIN": 4,
+     "form_gap:TERM-RECORD": 3,
+     "form_gap:TERM-CROSSING": 4,
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-PATH": 3,
+     "form_gap:TERM-SEGMENT": 1,
+     "form_gap:TERM-EVIDENCE": 1,
+     "form_gap:TERM-STATE": 6,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-RULE": 2,
+     "form_gap:TERM-TABLE": 3
+    }
+   },
+   "fr": {
+    "strings": 213,
+    "fully_bound": 213,
+    "translatable": 186,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 4,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-GOVERNANCE": 1,
+     "form_gap:TERM-ANCHOR": 2,
+     "form_gap:TERM-ANCHOR-CHAIN": 4,
+     "form_gap:TERM-RECORD": 3,
+     "form_gap:TERM-CROSSING": 4,
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-PATH": 3,
+     "form_gap:TERM-EVIDENCE": 1,
+     "form_gap:TERM-STATE": 6,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-RULE": 2
+    }
+   },
+   "it": {
+    "strings": 213,
+    "fully_bound": 213,
+    "translatable": 153,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 4,
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-ANCHOR": 2,
+     "form_gap:TERM-ANCHOR-CHAIN": 4,
+     "form_gap:TERM-RECORD": 3,
+     "form_gap:TERM-ACT": 35,
+     "form_gap:TERM-CROSSING": 4,
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-PATH": 3,
+     "form_gap:TERM-SEGMENT": 1,
+     "form_gap:TERM-EVIDENCE": 1,
+     "form_gap:TERM-STATE": 6,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-RULE": 2,
+     "form_gap:TERM-TABLE": 3
+    }
+   },
+   "nl": {
+    "strings": 213,
+    "fully_bound": 213,
+    "translatable": 156,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 4,
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-ANCHOR": 2,
+     "form_gap:TERM-ANCHOR-CHAIN": 3,
+     "form_gap:TERM-ACT": 33,
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-CROSSING": 3,
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-PATH": 3,
+     "form_gap:TERM-EVIDENCE": 1,
+     "form_gap:TERM-STATE": 6,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-SEGMENT": 1,
+     "form_gap:TERM-RULE": 2,
+     "form_gap:TERM-TABLE": 3
+    }
+   },
+   "ja": {
+    "strings": 213,
+    "fully_bound": 213,
+    "translatable": 151,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 4,
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-KEY": 3,
+     "form_gap:TERM-ANCHOR": 2,
+     "form_gap:TERM-ANCHOR-CHAIN": 4,
+     "form_gap:TERM-RECORD": 3,
+     "form_gap:TERM-ACT": 35,
+     "form_gap:TERM-CROSSING": 3,
+     "form_gap:TERM-PATH": 3,
+     "form_gap:TERM-SEGMENT": 2,
+     "form_gap:TERM-EVIDENCE": 1,
+     "form_gap:TERM-STATE": 6,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-RULE": 2,
+     "form_gap:TERM-TABLE": 3,
+     "form_gap:TERM-STANDING": 1
+    }
+   }
+  },
+  "inherited-offset": {
+   "en": {
+    "strings": 14,
+    "fully_bound": 14,
+    "translatable": 14,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 14,
+    "fully_bound": 14,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-PAIR": 2,
+     "form_gap:TERM-STANDING": 1
+    }
+   },
+   "es": {
+    "strings": 14,
+    "fully_bound": 14,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-PAIR": 2,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "fr": {
+    "strings": 14,
+    "fully_bound": 14,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "it": {
+    "strings": 14,
+    "fully_bound": 14,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-PAIR": 2,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "nl": {
+    "strings": 14,
+    "fully_bound": 14,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-PAIR": 2,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "ja": {
+    "strings": 14,
+    "fully_bound": 14,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-STANDING": 3,
+     "form_gap:TERM-PAIR": 2,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   }
+  },
+  "integration": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-STANDING": 1
+    }
+   }
+  },
+  "kv-assistant-capability": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 1,
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 1,
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 1,
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 1,
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-STANDING": 2,
+     "form_gap:TERM-CHAIN": 1,
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   }
+  },
+  "kv-interface": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   }
+  },
+  "labels": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-ACT": 3
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-LANE": 1,
+     "form_gap:TERM-FOLD": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-LANE": 1,
+     "form_gap:TERM-FOLD": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-ACT": 3,
+     "form_gap:TERM-LANE": 1,
+     "form_gap:TERM-FOLD": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-ACT": 3,
+     "form_gap:TERM-LANE": 1,
+     "form_gap:TERM-FOLD": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-ACT": 3,
+     "form_gap:TERM-LANE": 1,
+     "form_gap:TERM-FOLD": 1
+    }
+   }
+  },
+  "lane-engine": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-LANE": 1,
+     "form_gap:TERM-KEY": 1
+    }
+   }
+  },
+  "languages": {
+   "en": {
+    "strings": 0,
+    "fully_bound": 0,
+    "translatable": 0,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 0,
+    "fully_bound": 0,
+    "translatable": 0,
+    "gaps": {}
+   },
+   "es": {
+    "strings": 0,
+    "fully_bound": 0,
+    "translatable": 0,
+    "gaps": {}
+   },
+   "fr": {
+    "strings": 0,
+    "fully_bound": 0,
+    "translatable": 0,
+    "gaps": {}
+   },
+   "it": {
+    "strings": 0,
+    "fully_bound": 0,
+    "translatable": 0,
+    "gaps": {}
+   },
+   "nl": {
+    "strings": 0,
+    "fully_bound": 0,
+    "translatable": 0,
+    "gaps": {}
+   },
+   "ja": {
+    "strings": 0,
+    "fully_bound": 0,
+    "translatable": 0,
+    "gaps": {}
+   }
+  },
+  "local-lane": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-LANE": 1,
+     "form_gap:TERM-KEY": 2
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-LANE": 1,
+     "form_gap:TERM-KEY": 2
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-LANE": 1,
+     "form_gap:TERM-KEY": 2
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-LANE": 1,
+     "form_gap:TERM-KEY": 2
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 7,
+    "gaps": {
+     "form_gap:TERM-LANE": 1,
+     "form_gap:TERM-KEY": 2,
+     "form_gap:TERM-STANDING": 1
+    }
+   }
+  },
+  "membership": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-PROJECTION": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-PROJECTION": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-PROJECTION": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 6,
+    "gaps": {
+     "form_gap:TERM-STANDING": 4,
+     "form_gap:TERM-PROJECTION": 1
+    }
+   }
+  },
+  "placement-refusal": {
+   "en": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "es": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-RECORD": 2,
+     "form_gap:TERM-STATE": 2
+    }
+   },
+   "fr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-RECORD": 2,
+     "form_gap:TERM-STATE": 2
+    }
+   },
+   "it": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-RECORD": 2,
+     "form_gap:TERM-STATE": 2
+    }
+   },
+   "nl": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-STATE": 2,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "ja": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-RECORD": 2,
+     "form_gap:TERM-STATE": 2,
+     "form_gap:TERM-STANDING": 3
+    }
+   }
+  },
+  "projection": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-PROJECTION": 1,
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-PROJECTION": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-PROJECTION": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-PROJECTION": 1,
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-PROJECTION": 1,
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 7,
+    "gaps": {
+     "form_gap:TERM-PROJECTION": 1,
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-STANDING": 1
+    }
+   }
+  },
+  "proof-surfaces": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 10,
+    "translatable": 10,
+    "gaps": {
+     "unbound:seal": 1
+    }
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 10,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-VAULT": 1,
+     "unbound:seal": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 10,
+    "translatable": 7,
+    "gaps": {
+     "form_gap:TERM-VAULT": 1,
+     "unbound:seal": 1,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 10,
+    "translatable": 7,
+    "gaps": {
+     "form_gap:TERM-VAULT": 1,
+     "unbound:seal": 1,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 10,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-VAULT": 1,
+     "unbound:seal": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 10,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-VAULT": 1,
+     "unbound:seal": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 10,
+    "translatable": 7,
+    "gaps": {
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-VAULT": 1,
+     "unbound:seal": 1,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   }
+  },
+  "rail-changelog": {
+   "en": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-RULE": 1
+    }
+   },
+   "es": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-RULE": 1
+    }
+   },
+   "fr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-RULE": 1
+    }
+   },
+   "it": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-RULE": 1
+    }
+   },
+   "nl": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-RULE": 1
+    }
+   },
+   "ja": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-RULE": 1
+    }
+   }
+  },
+  "rail-registration": {
+   "en": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 1
+    }
+   },
+   "es": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 3
+    }
+   },
+   "fr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 3
+    }
+   },
+   "it": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 3
+    }
+   },
+   "nl": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 1
+    }
+   },
+   "ja": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 3
+    }
+   }
+  },
+  "ratings": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-CHAMBER": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-CHAMBER": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-CHAMBER": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-CHAMBER": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-CHAMBER": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-CHAMBER": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   }
+  },
+  "replay-bench": {
+   "en": {
+    "strings": 44,
+    "fully_bound": 44,
+    "translatable": 44,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 44,
+    "fully_bound": 44,
+    "translatable": 40,
+    "gaps": {
+     "form_gap:TERM-RECORD": 4
+    }
+   },
+   "es": {
+    "strings": 44,
+    "fully_bound": 44,
+    "translatable": 38,
+    "gaps": {
+     "form_gap:TERM-ANCHOR-CHAIN": 1,
+     "form_gap:TERM-RECORD": 5
+    }
+   },
+   "fr": {
+    "strings": 44,
+    "fully_bound": 44,
+    "translatable": 38,
+    "gaps": {
+     "form_gap:TERM-ANCHOR-CHAIN": 1,
+     "form_gap:TERM-RECORD": 5
+    }
+   },
+   "it": {
+    "strings": 44,
+    "fully_bound": 44,
+    "translatable": 41,
+    "gaps": {
+     "form_gap:TERM-ANCHOR-CHAIN": 1,
+     "form_gap:TERM-RECORD": 2
+    }
+   },
+   "nl": {
+    "strings": 44,
+    "fully_bound": 44,
+    "translatable": 41,
+    "gaps": {
+     "form_gap:TERM-ANCHOR-CHAIN": 1,
+     "form_gap:TERM-RECORD": 2
+    }
+   },
+   "ja": {
+    "strings": 44,
+    "fully_bound": 44,
+    "translatable": 38,
+    "gaps": {
+     "form_gap:TERM-ANCHOR-CHAIN": 1,
+     "form_gap:TERM-RECORD": 5
+    }
+   }
+  },
+  "reviewer": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-LANE": 1
+    }
+   }
+  },
+  "settlement": {
+   "en": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-SETTLEMENT": 3,
+     "form_gap:TERM-CROSSING": 1
+    }
+   },
+   "es": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-SETTLEMENT": 3,
+     "form_gap:TERM-CROSSING": 1
+    }
+   },
+   "fr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-SETTLEMENT": 3,
+     "form_gap:TERM-CROSSING": 1
+    }
+   },
+   "it": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-SETTLEMENT": 3,
+     "form_gap:TERM-CROSSING": 1
+    }
+   },
+   "nl": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-SETTLEMENT": 3,
+     "form_gap:TERM-CROSSING": 1
+    }
+   },
+   "ja": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-SETTLEMENT": 3,
+     "form_gap:TERM-CROSSING": 1
+    }
+   }
+  },
+  "signing-bench": {
+   "en": {
+    "strings": 52,
+    "fully_bound": 52,
+    "translatable": 52,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 52,
+    "fully_bound": 52,
+    "translatable": 52,
+    "gaps": {}
+   },
+   "es": {
+    "strings": 52,
+    "fully_bound": 52,
+    "translatable": 51,
+    "gaps": {
+     "form_gap:TERM-KEY": 1
+    }
+   },
+   "fr": {
+    "strings": 52,
+    "fully_bound": 52,
+    "translatable": 51,
+    "gaps": {
+     "form_gap:TERM-KEY": 1
+    }
+   },
+   "it": {
+    "strings": 52,
+    "fully_bound": 52,
+    "translatable": 51,
+    "gaps": {
+     "form_gap:TERM-KEY": 1
+    }
+   },
+   "nl": {
+    "strings": 52,
+    "fully_bound": 52,
+    "translatable": 51,
+    "gaps": {
+     "form_gap:TERM-KEY": 1
+    }
+   },
+   "ja": {
+    "strings": 52,
+    "fully_bound": 52,
+    "translatable": 24,
+    "gaps": {
+     "form_gap:TERM-KEY": 28
+    }
+   }
+  },
+  "social": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-ACT": 2
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-ACT": 2,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-ACT": 2,
+     "form_gap:TERM-RECORD": 1
+    }
+   }
+  },
+  "stale-head-fork": {
+   "en": {
+    "strings": 13,
+    "fully_bound": 12,
+    "translatable": 12,
+    "gaps": {
+     "unbound:receipt chain": 1
+    }
+   },
+   "mr": {
+    "strings": 13,
+    "fully_bound": 12,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-FORK": 1,
+     "unbound:receipt chain": 1,
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "es": {
+    "strings": 13,
+    "fully_bound": 12,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-FORK": 1,
+     "unbound:receipt chain": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "fr": {
+    "strings": 13,
+    "fully_bound": 12,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-FORK": 1,
+     "unbound:receipt chain": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "it": {
+    "strings": 13,
+    "fully_bound": 12,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-FORK": 1,
+     "unbound:receipt chain": 1,
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "nl": {
+    "strings": 13,
+    "fully_bound": 12,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-FORK": 1,
+     "unbound:receipt chain": 1,
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "ja": {
+    "strings": 13,
+    "fully_bound": 12,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-FORK": 1,
+     "unbound:receipt chain": 1,
+     "form_gap:TERM-PAIR": 1,
+     "form_gap:TERM-ACT": 1
+    }
+   }
+  },
+  "stegarchitecture": {
+   "en": {
+    "strings": 28,
+    "fully_bound": 28,
+    "translatable": 28,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 28,
+    "fully_bound": 28,
+    "translatable": 25,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-GOVERNANCE": 1,
+     "form_gap:TERM-CHAIN": 1
+    }
+   },
+   "es": {
+    "strings": 28,
+    "fully_bound": 28,
+    "translatable": 24,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 3,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-GOVERNANCE": 1,
+     "form_gap:TERM-CHAIN": 1
+    }
+   },
+   "fr": {
+    "strings": 28,
+    "fully_bound": 28,
+    "translatable": 24,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 3,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-GOVERNANCE": 1,
+     "form_gap:TERM-CHAIN": 1
+    }
+   },
+   "it": {
+    "strings": 28,
+    "fully_bound": 28,
+    "translatable": 24,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 3,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-GOVERNANCE": 1,
+     "form_gap:TERM-CHAIN": 1
+    }
+   },
+   "nl": {
+    "strings": 28,
+    "fully_bound": 28,
+    "translatable": 26,
+    "gaps": {
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-GOVERNANCE": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "ja": {
+    "strings": 28,
+    "fully_bound": 28,
+    "translatable": 21,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 3,
+     "form_gap:TERM-STANDING": 4,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-CHAIN": 1
+    }
+   }
+  },
+  "stegneuro-attribution": {
+   "en": {
+    "strings": 21,
+    "fully_bound": 21,
+    "translatable": 21,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 21,
+    "fully_bound": 21,
+    "translatable": 19,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-RULE": 1
+    }
+   },
+   "es": {
+    "strings": 21,
+    "fully_bound": 21,
+    "translatable": 19,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-RULE": 1
+    }
+   },
+   "fr": {
+    "strings": 21,
+    "fully_bound": 21,
+    "translatable": 19,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-RULE": 1
+    }
+   },
+   "it": {
+    "strings": 21,
+    "fully_bound": 21,
+    "translatable": 19,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-RULE": 1
+    }
+   },
+   "nl": {
+    "strings": 21,
+    "fully_bound": 21,
+    "translatable": 19,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-RULE": 1
+    }
+   },
+   "ja": {
+    "strings": 21,
+    "fully_bound": 21,
+    "translatable": 17,
+    "gaps": {
+     "form_gap:TERM-STANDING": 2,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-RULE": 1
+    }
+   }
+  },
+  "stegneuro-bench": {
+   "en": {
+    "strings": 16,
+    "fully_bound": 16,
+    "translatable": 16,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 16,
+    "fully_bound": 16,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-PATH": 1,
+     "form_gap:TERM-EVIDENCE": 1,
+     "form_gap:TERM-STANDING": 1
+    }
+   },
+   "es": {
+    "strings": 16,
+    "fully_bound": 16,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-PATH": 1,
+     "form_gap:TERM-EVIDENCE": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "fr": {
+    "strings": 16,
+    "fully_bound": 16,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-PATH": 1,
+     "form_gap:TERM-EVIDENCE": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "it": {
+    "strings": 16,
+    "fully_bound": 16,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-PATH": 1,
+     "form_gap:TERM-EVIDENCE": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "nl": {
+    "strings": 16,
+    "fully_bound": 16,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-PATH": 1,
+     "form_gap:TERM-EVIDENCE": 1,
+     "form_gap:TERM-STANDING": 1
+    }
+   },
+   "ja": {
+    "strings": 16,
+    "fully_bound": 16,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-PATH": 1,
+     "form_gap:TERM-EVIDENCE": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1
+    }
+   }
+  },
+  "stegneuro-classification": {
+   "en": {
+    "strings": 17,
+    "fully_bound": 17,
+    "translatable": 17,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 17,
+    "fully_bound": 17,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-STANDING": 2,
+     "form_gap:TERM-PATH": 1
+    }
+   },
+   "es": {
+    "strings": 17,
+    "fully_bound": 17,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-STANDING": 2,
+     "form_gap:TERM-PATH": 1
+    }
+   },
+   "fr": {
+    "strings": 17,
+    "fully_bound": 17,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-STANDING": 2,
+     "form_gap:TERM-PATH": 1
+    }
+   },
+   "it": {
+    "strings": 17,
+    "fully_bound": 17,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-STANDING": 2,
+     "form_gap:TERM-PATH": 1
+    }
+   },
+   "nl": {
+    "strings": 17,
+    "fully_bound": 17,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-STANDING": 2,
+     "form_gap:TERM-PATH": 1
+    }
+   },
+   "ja": {
+    "strings": 17,
+    "fully_bound": 17,
+    "translatable": 13,
+    "gaps": {
+     "form_gap:TERM-STANDING": 4,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-PATH": 1
+    }
+   }
+  },
+  "stegneuro-derivation": {
+   "en": {
+    "strings": 18,
+    "fully_bound": 18,
+    "translatable": 18,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 18,
+    "fully_bound": 18,
+    "translatable": 13,
+    "gaps": {
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-STANDING": 1
+    }
+   },
+   "es": {
+    "strings": 18,
+    "fully_bound": 18,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-STANDING": 1
+    }
+   },
+   "fr": {
+    "strings": 18,
+    "fully_bound": 18,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-STANDING": 1
+    }
+   },
+   "it": {
+    "strings": 18,
+    "fully_bound": 18,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-STANDING": 1
+    }
+   },
+   "nl": {
+    "strings": 18,
+    "fully_bound": 18,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-STANDING": 1
+    }
+   },
+   "ja": {
+    "strings": 18,
+    "fully_bound": 18,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-STANDING": 3,
+     "form_gap:TERM-RULE": 3,
+     "form_gap:TERM-FOLD": 1
+    }
+   }
+  },
+  "stegneuro-localization": {
+   "en": {
+    "strings": 19,
+    "fully_bound": 19,
+    "translatable": 19,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 19,
+    "fully_bound": 19,
+    "translatable": 18,
+    "gaps": {
+     "form_gap:TERM-STANDING": 1
+    }
+   },
+   "es": {
+    "strings": 19,
+    "fully_bound": 19,
+    "translatable": 17,
+    "gaps": {
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "fr": {
+    "strings": 19,
+    "fully_bound": 19,
+    "translatable": 17,
+    "gaps": {
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "it": {
+    "strings": 19,
+    "fully_bound": 19,
+    "translatable": 17,
+    "gaps": {
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "nl": {
+    "strings": 19,
+    "fully_bound": 19,
+    "translatable": 18,
+    "gaps": {
+     "form_gap:TERM-STANDING": 1
+    }
+   },
+   "ja": {
+    "strings": 19,
+    "fully_bound": 19,
+    "translatable": 16,
+    "gaps": {
+     "form_gap:TERM-SEGMENT": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-RECORD": 1
+    }
+   }
+  },
+  "stegneuro-noise-floor": {
+   "en": {
+    "strings": 17,
+    "fully_bound": 17,
+    "translatable": 17,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 17,
+    "fully_bound": 17,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-STANDING": 2
+    }
+   },
+   "es": {
+    "strings": 17,
+    "fully_bound": 17,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-STANDING": 2
+    }
+   },
+   "fr": {
+    "strings": 17,
+    "fully_bound": 17,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-STANDING": 2
+    }
+   },
+   "it": {
+    "strings": 17,
+    "fully_bound": 17,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-STANDING": 2
+    }
+   },
+   "nl": {
+    "strings": 17,
+    "fully_bound": 17,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-STANDING": 2
+    }
+   },
+   "ja": {
+    "strings": 17,
+    "fully_bound": 17,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-STANDING": 2
+    }
+   }
+  },
+  "stegneuro-observation": {
+   "en": {
+    "strings": 20,
+    "fully_bound": 20,
+    "translatable": 20,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 20,
+    "fully_bound": 20,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-EVIDENCE": 2,
+     "form_gap:TERM-STANDING": 3
+    }
+   },
+   "es": {
+    "strings": 20,
+    "fully_bound": 20,
+    "translatable": 14,
+    "gaps": {
+     "form_gap:TERM-EVIDENCE": 2,
+     "form_gap:TERM-STANDING": 3,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "fr": {
+    "strings": 20,
+    "fully_bound": 20,
+    "translatable": 14,
+    "gaps": {
+     "form_gap:TERM-EVIDENCE": 2,
+     "form_gap:TERM-STANDING": 3,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "it": {
+    "strings": 20,
+    "fully_bound": 20,
+    "translatable": 14,
+    "gaps": {
+     "form_gap:TERM-EVIDENCE": 2,
+     "form_gap:TERM-STANDING": 3,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "nl": {
+    "strings": 20,
+    "fully_bound": 20,
+    "translatable": 14,
+    "gaps": {
+     "form_gap:TERM-EVIDENCE": 2,
+     "form_gap:TERM-STANDING": 3,
+     "form_gap:TERM-RECORD": 1
+    }
+   },
+   "ja": {
+    "strings": 20,
+    "fully_bound": 20,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-EVIDENCE": 2,
+     "form_gap:TERM-STANDING": 6,
+     "form_gap:TERM-RECORD": 1
+    }
+   }
+  },
+  "stegneuro-overlay": {
+   "en": {
+    "strings": 22,
+    "fully_bound": 22,
+    "translatable": 22,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 22,
+    "fully_bound": 22,
+    "translatable": 18,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "es": {
+    "strings": 22,
+    "fully_bound": 22,
+    "translatable": 16,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 3,
+     "form_gap:TERM-PAIR": 2,
+     "form_gap:TERM-STANDING": 1
+    }
+   },
+   "fr": {
+    "strings": 22,
+    "fully_bound": 22,
+    "translatable": 18,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 3,
+     "form_gap:TERM-STANDING": 1
+    }
+   },
+   "it": {
+    "strings": 22,
+    "fully_bound": 22,
+    "translatable": 16,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 3,
+     "form_gap:TERM-PAIR": 2,
+     "form_gap:TERM-STANDING": 1
+    }
+   },
+   "nl": {
+    "strings": 22,
+    "fully_bound": 22,
+    "translatable": 17,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-PAIR": 2,
+     "form_gap:TERM-STANDING": 1
+    }
+   },
+   "ja": {
+    "strings": 22,
+    "fully_bound": 22,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 3,
+     "form_gap:TERM-STANDING": 5,
+     "form_gap:TERM-PAIR": 2,
+     "form_gap:TERM-SEGMENT": 1
+    }
+   }
+  },
+  "stegneuro-path": {
+   "en": {
+    "strings": 16,
+    "fully_bound": 16,
+    "translatable": 16,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 16,
+    "fully_bound": 16,
+    "translatable": 13,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 2,
+     "form_gap:TERM-PATH": 3,
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "es": {
+    "strings": 16,
+    "fully_bound": 16,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 3,
+     "form_gap:TERM-PATH": 3,
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "fr": {
+    "strings": 16,
+    "fully_bound": 16,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 3,
+     "form_gap:TERM-PATH": 3,
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "it": {
+    "strings": 16,
+    "fully_bound": 16,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 3,
+     "form_gap:TERM-PATH": 3
+    }
+   },
+   "nl": {
+    "strings": 16,
+    "fully_bound": 16,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 3,
+     "form_gap:TERM-PATH": 3,
+     "form_gap:TERM-STATE": 1
+    }
+   },
+   "ja": {
+    "strings": 16,
+    "fully_bound": 16,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 3,
+     "form_gap:TERM-PATH": 3,
+     "form_gap:TERM-SEGMENT": 2,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1
+    }
+   }
+  },
+  "stegneuro": {
+   "en": {
+    "strings": 26,
+    "fully_bound": 26,
+    "translatable": 26,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 26,
+    "fully_bound": 26,
+    "translatable": 19,
+    "gaps": {
+     "form_gap:TERM-PATH": 2,
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-RULE": 2
+    }
+   },
+   "es": {
+    "strings": 26,
+    "fully_bound": 26,
+    "translatable": 18,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 3,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-PATH": 2,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-RULE": 2
+    }
+   },
+   "fr": {
+    "strings": 26,
+    "fully_bound": 26,
+    "translatable": 18,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 3,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-PATH": 2,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-RULE": 2
+    }
+   },
+   "it": {
+    "strings": 26,
+    "fully_bound": 26,
+    "translatable": 18,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 3,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-PATH": 2,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-RULE": 2
+    }
+   },
+   "nl": {
+    "strings": 26,
+    "fully_bound": 26,
+    "translatable": 18,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 3,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-PATH": 2,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-RULE": 2
+    }
+   },
+   "ja": {
+    "strings": 26,
+    "fully_bound": 26,
+    "translatable": 18,
+    "gaps": {
+     "form_gap:TERM-CROSSING": 3,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-SEGMENT": 1,
+     "form_gap:TERM-STANDING": 3,
+     "form_gap:TERM-PATH": 2,
+     "form_gap:TERM-LANE": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-RULE": 2
+    }
+   }
+  },
+  "structural-proofs": {
+   "en": {
+    "strings": 60,
+    "fully_bound": 60,
+    "translatable": 60,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 60,
+    "fully_bound": 60,
+    "translatable": 50,
+    "gaps": {
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-ENTRY": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-CHAMBER": 1,
+     "form_gap:TERM-LANE": 2,
+     "form_gap:TERM-PROJECTION": 1,
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "es": {
+    "strings": 60,
+    "fully_bound": 60,
+    "translatable": 47,
+    "gaps": {
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-ENTRY": 1,
+     "form_gap:TERM-CHAIN": 2,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-CHAMBER": 1,
+     "form_gap:TERM-LANE": 4,
+     "form_gap:TERM-PROJECTION": 1,
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "fr": {
+    "strings": 60,
+    "fully_bound": 60,
+    "translatable": 48,
+    "gaps": {
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-ENTRY": 1,
+     "form_gap:TERM-CHAIN": 2,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-CHAMBER": 1,
+     "form_gap:TERM-LANE": 4,
+     "form_gap:TERM-PROJECTION": 1,
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-ACT": 1
+    }
+   },
+   "it": {
+    "strings": 60,
+    "fully_bound": 60,
+    "translatable": 47,
+    "gaps": {
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-ENTRY": 1,
+     "form_gap:TERM-CHAIN": 2,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-CHAMBER": 1,
+     "form_gap:TERM-LANE": 4,
+     "form_gap:TERM-PROJECTION": 1,
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "nl": {
+    "strings": 60,
+    "fully_bound": 60,
+    "translatable": 48,
+    "gaps": {
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-ENTRY": 1,
+     "form_gap:TERM-CHAIN": 2,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-CHAMBER": 1,
+     "form_gap:TERM-LANE": 2,
+     "form_gap:TERM-PROJECTION": 1,
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "ja": {
+    "strings": 60,
+    "fully_bound": 60,
+    "translatable": 41,
+    "gaps": {
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-ENTRY": 1,
+     "form_gap:TERM-CHAIN": 2,
+     "form_gap:TERM-RECEIPT": 2,
+     "form_gap:TERM-STANDING": 9,
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-CHAMBER": 1,
+     "form_gap:TERM-LANE": 4,
+     "form_gap:TERM-PROJECTION": 1,
+     "form_gap:TERM-RECORD": 1,
+     "form_gap:TERM-ACT": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   }
+  },
+  "the-language": {
+   "en": {
+    "strings": 23,
+    "fully_bound": 21,
+    "translatable": 21,
+    "gaps": {
+     "unbound:receipt chain": 1,
+     "unbound:seal": 1
+    }
+   },
+   "mr": {
+    "strings": 23,
+    "fully_bound": 21,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-RULE": 5,
+     "form_gap:TERM-RECORD": 1,
+     "unbound:receipt chain": 1,
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-GENESIS": 1,
+     "unbound:seal": 1
+    }
+   },
+   "es": {
+    "strings": 23,
+    "fully_bound": 21,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-RULE": 5,
+     "form_gap:TERM-RECORD": 1,
+     "unbound:receipt chain": 1,
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-GENESIS": 1,
+     "unbound:seal": 1
+    }
+   },
+   "fr": {
+    "strings": 23,
+    "fully_bound": 21,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-RULE": 5,
+     "form_gap:TERM-RECORD": 1,
+     "unbound:receipt chain": 1,
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-GENESIS": 1,
+     "unbound:seal": 1
+    }
+   },
+   "it": {
+    "strings": 23,
+    "fully_bound": 21,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-RULE": 5,
+     "form_gap:TERM-RECORD": 1,
+     "unbound:receipt chain": 1,
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-GENESIS": 1,
+     "unbound:seal": 1
+    }
+   },
+   "nl": {
+    "strings": 23,
+    "fully_bound": 21,
+    "translatable": 15,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-RULE": 5,
+     "form_gap:TERM-RECORD": 1,
+     "unbound:receipt chain": 1,
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-GENESIS": 1,
+     "unbound:seal": 1
+    }
+   },
+   "ja": {
+    "strings": 23,
+    "fully_bound": 21,
+    "translatable": 14,
+    "gaps": {
+     "form_gap:TERM-STANDING": 2,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-RULE": 5,
+     "form_gap:TERM-RECORD": 1,
+     "unbound:receipt chain": 1,
+     "form_gap:TERM-CROSSING": 1,
+     "form_gap:TERM-STATE": 1,
+     "form_gap:TERM-GENESIS": 1,
+     "unbound:seal": 1
+    }
+   }
+  },
+  "torn-tail": {
+   "en": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "es": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "fr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "it": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "nl": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "ja": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 12,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1
+    }
+   }
+  },
+  "two-orders": {
+   "en": {
+    "strings": 12,
+    "fully_bound": 12,
+    "translatable": 12,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 12,
+    "fully_bound": 12,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-STANDING": 1,
+     "form_gap:TERM-ACT": 2
+    }
+   },
+   "es": {
+    "strings": 12,
+    "fully_bound": 12,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-STANDING": 2,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "fr": {
+    "strings": 12,
+    "fully_bound": 12,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-STANDING": 2,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "it": {
+    "strings": 12,
+    "fully_bound": 12,
+    "translatable": 7,
+    "gaps": {
+     "form_gap:TERM-ACT": 4,
+     "form_gap:TERM-STANDING": 2,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "nl": {
+    "strings": 12,
+    "fully_bound": 12,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-STANDING": 2,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-ACT": 3
+    }
+   },
+   "ja": {
+    "strings": 12,
+    "fully_bound": 12,
+    "translatable": 7,
+    "gaps": {
+     "form_gap:TERM-ACT": 4,
+     "form_gap:TERM-STANDING": 3,
+     "form_gap:TERM-FOLD": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   }
+  },
+  "walking-key": {
+   "en": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 11,
+    "gaps": {
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 1
+    }
+   },
+   "es": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "fr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "it": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "nl": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 10,
+    "gaps": {
+     "form_gap:TERM-KEY": 1,
+     "form_gap:TERM-ANCHOR-CHAIN": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "ja": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 5,
+    "gaps": {
+     "form_gap:TERM-KEY": 8,
+     "form_gap:TERM-ANCHOR-CHAIN": 1,
+     "form_gap:TERM-STANDING": 2,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   }
+  },
+  "workspace-capability": {
+   "en": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 11,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "es": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 1,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "fr": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 9,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 1,
+     "form_gap:TERM-RECEIPT": 1
+    }
+   },
+   "it": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 1,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "nl": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 1,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   },
+   "ja": {
+    "strings": 11,
+    "fully_bound": 11,
+    "translatable": 8,
+    "gaps": {
+     "form_gap:TERM-CHAIN": 1,
+     "form_gap:TERM-RECEIPT": 1,
+     "form_gap:TERM-PAIR": 1
+    }
+   }
+  },
+  "x402": {
+   "en": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "mr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "es": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "fr": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "it": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "nl": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   },
+   "ja": {
+    "strings": 13,
+    "fully_bound": 13,
+    "translatable": 13,
+    "gaps": {}
+   }
+  }
+ },
+ "rollup": {
+  "mr": {
+   "lessons": 63,
+   "strings": 1375,
+   "translatable": 1197,
+   "lessons_fully_translatable": 7
+  },
+  "es": {
+   "lessons": 63,
+   "strings": 1375,
+   "translatable": 1147,
+   "lessons_fully_translatable": 4
+  },
+  "fr": {
+   "lessons": 63,
+   "strings": 1375,
+   "translatable": 1160,
+   "lessons_fully_translatable": 5
+  },
+  "it": {
+   "lessons": 63,
+   "strings": 1375,
+   "translatable": 1116,
+   "lessons_fully_translatable": 4
+  },
+  "nl": {
+   "lessons": 63,
+   "strings": 1375,
+   "translatable": 1132,
+   "lessons_fully_translatable": 4
+  },
+  "ja": {
+   "lessons": 63,
+   "strings": 1375,
+   "translatable": 1001,
+   "lessons_fully_translatable": 3
+  }
+ },
+ "unbound_census": [
+  [
+   "seal",
+   3
+  ],
+  [
+   "receipt chain",
+   2
+  ]
+ ],
+ "form_gaps": [
+  {
+   "term": "TERM-STANDING",
+   "lang": "ja",
+   "count": 102
+  },
+  {
+   "term": "TERM-KEY",
+   "lang": "ja",
+   "count": 62
+  },
+  {
+   "term": "TERM-ACT",
+   "lang": "it",
+   "count": 56
+  },
+  {
+   "term": "TERM-ACT",
+   "lang": "ja",
+   "count": 56
+  },
+  {
+   "term": "TERM-ACT",
+   "lang": "nl",
+   "count": 52
+  },
+  {
+   "term": "TERM-RECEIPT",
+   "lang": "es",
+   "count": 37
+  },
+  {
+   "term": "TERM-RECEIPT",
+   "lang": "fr",
+   "count": 37
+  },
+  {
+   "term": "TERM-RECEIPT",
+   "lang": "it",
+   "count": 37
+  },
+  {
+   "term": "TERM-RECEIPT",
+   "lang": "ja",
+   "count": 37
+  },
+  {
+   "term": "TERM-RECORD",
+   "lang": "es",
+   "count": 35
+  },
+  {
+   "term": "TERM-RECORD",
+   "lang": "fr",
+   "count": 35
+  },
+  {
+   "term": "TERM-RECORD",
+   "lang": "ja",
+   "count": 35
+  },
+  {
+   "term": "TERM-RECEIPT",
+   "lang": "nl",
+   "count": 33
+  },
+  {
+   "term": "TERM-ACT",
+   "lang": "mr",
+   "count": 22
+  },
+  {
+   "term": "TERM-RECORD",
+   "lang": "it",
+   "count": 22
+  },
+  {
+   "term": "TERM-STATE",
+   "lang": "es",
+   "count": 21
+  },
+  {
+   "term": "TERM-STATE",
+   "lang": "fr",
+   "count": 21
+  },
+  {
+   "term": "TERM-STATE",
+   "lang": "ja",
+   "count": 21
+  },
+  {
+   "term": "TERM-STATE",
+   "lang": "it",
+   "count": 20
+  },
+  {
+   "term": "TERM-STATE",
+   "lang": "nl",
+   "count": 20
+  },
+  {
+   "term": "TERM-RULE",
+   "lang": "es",
+   "count": 20
+  },
+  {
+   "term": "TERM-RULE",
+   "lang": "fr",
+   "count": 20
+  },
+  {
+   "term": "TERM-RULE",
+   "lang": "it",
+   "count": 20
+  },
+  {
+   "term": "TERM-RULE",
+   "lang": "nl",
+   "count": 20
+  },
+  {
+   "term": "TERM-RULE",
+   "lang": "ja",
+   "count": 20
+  },
+  {
+   "term": "TERM-RECEIPT",
+   "lang": "mr",
+   "count": 19
+  },
+  {
+   "term": "TERM-RULE",
+   "lang": "mr",
+   "count": 19
+  },
+  {
+   "term": "TERM-CROSSING",
+   "lang": "es",
+   "count": 18
+  },
+  {
+   "term": "TERM-CROSSING",
+   "lang": "fr",
+   "count": 18
+  },
+  {
+   "term": "TERM-CROSSING",
+   "lang": "it",
+   "count": 18
+  },
+  {
+   "term": "TERM-STANDING",
+   "lang": "es",
+   "count": 18
+  },
+  {
+   "term": "TERM-STANDING",
+   "lang": "fr",
+   "count": 18
+  },
+  {
+   "term": "TERM-STANDING",
+   "lang": "it",
+   "count": 18
+  },
+  {
+   "term": "TERM-STANDING",
+   "lang": "nl",
+   "count": 18
+  },
+  {
+   "term": "TERM-STATE",
+   "lang": "mr",
+   "count": 17
+  },
+  {
+   "term": "TERM-CROSSING",
+   "lang": "ja",
+   "count": 17
+  },
+  {
+   "term": "TERM-STANDING",
+   "lang": "mr",
+   "count": 17
+  },
+  {
+   "term": "TERM-RECORD",
+   "lang": "mr",
+   "count": 16
+  },
+  {
+   "term": "TERM-PAIR",
+   "lang": "es",
+   "count": 16
+  },
+  {
+   "term": "TERM-PAIR",
+   "lang": "it",
+   "count": 16
+  },
+  {
+   "term": "TERM-PAIR",
+   "lang": "nl",
+   "count": 16
+  },
+  {
+   "term": "TERM-PAIR",
+   "lang": "ja",
+   "count": 16
+  },
+  {
+   "term": "TERM-PAIR",
+   "lang": "mr",
+   "count": 15
+  },
+  {
+   "term": "TERM-ANCHOR-CHAIN",
+   "lang": "es",
+   "count": 14
+  },
+  {
+   "term": "TERM-ANCHOR-CHAIN",
+   "lang": "fr",
+   "count": 14
+  },
+  {
+   "term": "TERM-ANCHOR-CHAIN",
+   "lang": "it",
+   "count": 14
+  },
+  {
+   "term": "TERM-ANCHOR-CHAIN",
+   "lang": "ja",
+   "count": 14
+  },
+  {
+   "term": "TERM-RECORD",
+   "lang": "nl",
+   "count": 14
+  },
+  {
+   "term": "TERM-CROSSING",
+   "lang": "nl",
+   "count": 14
+  },
+  {
+   "term": "TERM-ANCHOR-CHAIN",
+   "lang": "nl",
+   "count": 13
+  },
+  {
+   "term": "TERM-CHAIN",
+   "lang": "es",
+   "count": 12
+  },
+  {
+   "term": "TERM-CHAIN",
+   "lang": "fr",
+   "count": 12
+  },
+  {
+   "term": "TERM-CHAIN",
+   "lang": "it",
+   "count": 12
+  },
+  {
+   "term": "TERM-CHAIN",
+   "lang": "ja",
+   "count": 12
+  },
+  {
+   "term": "TERM-LANE",
+   "lang": "ja",
+   "count": 12
+  },
+  {
+   "term": "TERM-KEY",
+   "lang": "es",
+   "count": 11
+  },
+  {
+   "term": "TERM-KEY",
+   "lang": "fr",
+   "count": 11
+  },
+  {
+   "term": "TERM-KEY",
+   "lang": "it",
+   "count": 11
+  },
+  {
+   "term": "TERM-CHAIN",
+   "lang": "nl",
+   "count": 11
+  },
+  {
+   "term": "TERM-KEY",
+   "lang": "nl",
+   "count": 11
+  },
+  {
+   "term": "TERM-LANE",
+   "lang": "es",
+   "count": 11
+  },
+  {
+   "term": "TERM-LANE",
+   "lang": "fr",
+   "count": 11
+  },
+  {
+   "term": "TERM-LANE",
+   "lang": "it",
+   "count": 11
+  },
+  {
+   "term": "TERM-CROSSING",
+   "lang": "mr",
+   "count": 10
+  },
+  {
+   "term": "TERM-PATH",
+   "lang": "mr",
+   "count": 10
+  },
+  {
+   "term": "TERM-PATH",
+   "lang": "es",
+   "count": 10
+  },
+  {
+   "term": "TERM-PATH",
+   "lang": "fr",
+   "count": 10
+  },
+  {
+   "term": "TERM-PATH",
+   "lang": "it",
+   "count": 10
+  },
+  {
+   "term": "TERM-PATH",
+   "lang": "nl",
+   "count": 10
+  },
+  {
+   "term": "TERM-PATH",
+   "lang": "ja",
+   "count": 10
+  },
+  {
+   "term": "TERM-PAIR",
+   "lang": "fr",
+   "count": 9
+  },
+  {
+   "term": "TERM-LANE",
+   "lang": "nl",
+   "count": 8
+  },
+  {
+   "term": "TERM-ANCHOR",
+   "lang": "es",
+   "count": 7
+  },
+  {
+   "term": "TERM-ANCHOR",
+   "lang": "fr",
+   "count": 7
+  },
+  {
+   "term": "TERM-ANCHOR",
+   "lang": "it",
+   "count": 7
+  },
+  {
+   "term": "TERM-ANCHOR",
+   "lang": "nl",
+   "count": 7
+  },
+  {
+   "term": "TERM-ANCHOR",
+   "lang": "ja",
+   "count": 7
+  },
+  {
+   "term": "TERM-SEGMENT",
+   "lang": "ja",
+   "count": 7
+  },
+  {
+   "term": "TERM-CHAIN",
+   "lang": "mr",
+   "count": 6
+  },
+  {
+   "term": "TERM-ANCHOR",
+   "lang": "mr",
+   "count": 6
+  },
+  {
+   "term": "TERM-PROJECTION",
+   "lang": "es",
+   "count": 6
+  },
+  {
+   "term": "TERM-PROJECTION",
+   "lang": "it",
+   "count": 6
+  },
+  {
+   "term": "TERM-PROJECTION",
+   "lang": "nl",
+   "count": 6
+  },
+  {
+   "term": "TERM-PROJECTION",
+   "lang": "ja",
+   "count": 6
+  },
+  {
+   "term": "TERM-FOLD",
+   "lang": "es",
+   "count": 5
+  },
+  {
+   "term": "TERM-FOLD",
+   "lang": "fr",
+   "count": 5
+  },
+  {
+   "term": "TERM-FOLD",
+   "lang": "it",
+   "count": 5
+  },
+  {
+   "term": "TERM-FOLD",
+   "lang": "nl",
+   "count": 5
+  },
+  {
+   "term": "TERM-FOLD",
+   "lang": "ja",
+   "count": 5
+  },
+  {
+   "term": "TERM-ANCHOR-CHAIN",
+   "lang": "mr",
+   "count": 4
+  },
+  {
+   "term": "TERM-GOVERNANCE",
+   "lang": "es",
+   "count": 4
+  },
+  {
+   "term": "TERM-GOVERNANCE",
+   "lang": "fr",
+   "count": 4
+  },
+  {
+   "term": "TERM-EVIDENCE",
+   "lang": "mr",
+   "count": 4
+  },
+  {
+   "term": "TERM-EVIDENCE",
+   "lang": "es",
+   "count": 4
+  },
+  {
+   "term": "TERM-EVIDENCE",
+   "lang": "fr",
+   "count": 4
+  },
+  {
+   "term": "TERM-EVIDENCE",
+   "lang": "it",
+   "count": 4
+  },
+  {
+   "term": "TERM-EVIDENCE",
+   "lang": "nl",
+   "count": 4
+  },
+  {
+   "term": "TERM-EVIDENCE",
+   "lang": "ja",
+   "count": 4
+  },
+  {
+   "term": "TERM-LANE",
+   "lang": "mr",
+   "count": 4
+  },
+  {
+   "term": "TERM-GENESIS",
+   "lang": "mr",
+   "count": 3
+  },
+  {
+   "term": "TERM-GENESIS",
+   "lang": "es",
+   "count": 3
+  },
+  {
+   "term": "TERM-GENESIS",
+   "lang": "fr",
+   "count": 3
+  },
+  {
+   "term": "TERM-GENESIS",
+   "lang": "it",
+   "count": 3
+  },
+  {
+   "term": "TERM-GENESIS",
+   "lang": "nl",
+   "count": 3
+  },
+  {
+   "term": "TERM-GENESIS",
+   "lang": "ja",
+   "count": 3
+  },
+  {
+   "term": "TERM-KEY",
+   "lang": "mr",
+   "count": 3
+  },
+  {
+   "term": "TERM-VAULT",
+   "lang": "mr",
+   "count": 3
+  },
+  {
+   "term": "TERM-VAULT",
+   "lang": "es",
+   "count": 3
+  },
+  {
+   "term": "TERM-VAULT",
+   "lang": "fr",
+   "count": 3
+  },
+  {
+   "term": "TERM-VAULT",
+   "lang": "it",
+   "count": 3
+  },
+  {
+   "term": "TERM-VAULT",
+   "lang": "nl",
+   "count": 3
+  },
+  {
+   "term": "TERM-VAULT",
+   "lang": "ja",
+   "count": 3
+  },
+  {
+   "term": "TERM-CHAMBER",
+   "lang": "mr",
+   "count": 3
+  },
+  {
+   "term": "TERM-CHAMBER",
+   "lang": "es",
+   "count": 3
+  },
+  {
+   "term": "TERM-CHAMBER",
+   "lang": "fr",
+   "count": 3
+  },
+  {
+   "term": "TERM-CHAMBER",
+   "lang": "it",
+   "count": 3
+  },
+  {
+   "term": "TERM-CHAMBER",
+   "lang": "nl",
+   "count": 3
+  },
+  {
+   "term": "TERM-CHAMBER",
+   "lang": "ja",
+   "count": 3
+  },
+  {
+   "term": "TERM-GOVERNANCE",
+   "lang": "mr",
+   "count": 3
+  },
+  {
+   "term": "TERM-GOVERNANCE",
+   "lang": "it",
+   "count": 3
+  },
+  {
+   "term": "TERM-GOVERNANCE",
+   "lang": "nl",
+   "count": 3
+  },
+  {
+   "term": "TERM-PROJECTION",
+   "lang": "mr",
+   "count": 3
+  },
+  {
+   "term": "TERM-PROJECTION",
+   "lang": "fr",
+   "count": 3
+  },
+  {
+   "term": "TERM-TABLE",
+   "lang": "mr",
+   "count": 3
+  },
+  {
+   "term": "TERM-TABLE",
+   "lang": "es",
+   "count": 3
+  },
+  {
+   "term": "TERM-TABLE",
+   "lang": "it",
+   "count": 3
+  },
+  {
+   "term": "TERM-TABLE",
+   "lang": "nl",
+   "count": 3
+  },
+  {
+   "term": "TERM-TABLE",
+   "lang": "ja",
+   "count": 3
+  },
+  {
+   "term": "TERM-SETTLEMENT",
+   "lang": "mr",
+   "count": 3
+  },
+  {
+   "term": "TERM-SETTLEMENT",
+   "lang": "es",
+   "count": 3
+  },
+  {
+   "term": "TERM-SETTLEMENT",
+   "lang": "fr",
+   "count": 3
+  },
+  {
+   "term": "TERM-SETTLEMENT",
+   "lang": "it",
+   "count": 3
+  },
+  {
+   "term": "TERM-SETTLEMENT",
+   "lang": "nl",
+   "count": 3
+  },
+  {
+   "term": "TERM-SETTLEMENT",
+   "lang": "ja",
+   "count": 3
+  },
+  {
+   "term": "TERM-ENTRY",
+   "lang": "mr",
+   "count": 2
+  },
+  {
+   "term": "TERM-ENTRY",
+   "lang": "es",
+   "count": 2
+  },
+  {
+   "term": "TERM-ENTRY",
+   "lang": "fr",
+   "count": 2
+  },
+  {
+   "term": "TERM-ENTRY",
+   "lang": "it",
+   "count": 2
+  },
+  {
+   "term": "TERM-ENTRY",
+   "lang": "nl",
+   "count": 2
+  },
+  {
+   "term": "TERM-ENTRY",
+   "lang": "ja",
+   "count": 2
+  },
+  {
+   "term": "TERM-GOVERNANCE",
+   "lang": "ja",
+   "count": 2
+  },
+  {
+   "term": "TERM-ACT",
+   "lang": "fr",
+   "count": 2
+  },
+  {
+   "term": "TERM-WITNESS",
+   "lang": "mr",
+   "count": 1
+  },
+  {
+   "term": "TERM-HASH",
+   "lang": "mr",
+   "count": 1
+  },
+  {
+   "term": "TERM-WITNESS",
+   "lang": "es",
+   "count": 1
+  },
+  {
+   "term": "TERM-WITNESS",
+   "lang": "fr",
+   "count": 1
+  },
+  {
+   "term": "TERM-WITNESS",
+   "lang": "it",
+   "count": 1
+  },
+  {
+   "term": "TERM-WITNESS",
+   "lang": "nl",
+   "count": 1
+  },
+  {
+   "term": "TERM-HASH",
+   "lang": "nl",
+   "count": 1
+  },
+  {
+   "term": "TERM-WITNESS",
+   "lang": "ja",
+   "count": 1
+  },
+  {
+   "term": "TERM-HASH",
+   "lang": "ja",
+   "count": 1
+  },
+  {
+   "term": "TERM-SEGMENT",
+   "lang": "mr",
+   "count": 1
+  },
+  {
+   "term": "TERM-SEGMENT",
+   "lang": "es",
+   "count": 1
+  },
+  {
+   "term": "TERM-SEGMENT",
+   "lang": "it",
+   "count": 1
+  },
+  {
+   "term": "TERM-SEGMENT",
+   "lang": "nl",
+   "count": 1
+  },
+  {
+   "term": "TERM-FORK",
+   "lang": "mr",
+   "count": 1
+  },
+  {
+   "term": "TERM-FORK",
+   "lang": "es",
+   "count": 1
+  },
+  {
+   "term": "TERM-FORK",
+   "lang": "fr",
+   "count": 1
+  },
+  {
+   "term": "TERM-FORK",
+   "lang": "it",
+   "count": 1
+  },
+  {
+   "term": "TERM-FORK",
+   "lang": "nl",
+   "count": 1
+  },
+  {
+   "term": "TERM-FORK",
+   "lang": "ja",
+   "count": 1
+  },
+  {
+   "term": "TERM-FOLD",
+   "lang": "mr",
+   "count": 1
+  }
+ ]
+}
