@@ -1,5 +1,5 @@
 {
- "corpus": "StegLearn lesson sources (English) for StegLex lexicon development",
+ "corpus": "State Transitions book sources and StegLearn lesson sources (English) for StegLex lexicon development",
  "files": [
   {
    "path": "anchor-canonical-form.json",
@@ -365,7 +365,582 @@
    "path": "anchor-lessons/LESSON__A8__PACKAGE__COMPOSITION.md",
    "bytes": 13151,
    "sha256": "a77cd779cd9b58b4ad51f44caad778dc180ecbd55dcc5341a37dd1867f0318b6"
+  },
+  {
+   "path": "books/BOOK_I__AMENDMENT_GEN_01.md",
+   "bytes": 24746,
+   "sha256": "6c7d1a16bb9a524105dbe58232c426319990f197e32ce54168968eb2cfc3fd60"
+  },
+  {
+   "path": "books/BOOK_II__AMENDMENT_GEN_01.md",
+   "bytes": 31480,
+   "sha256": "1eea969accdee6af43b65120f595d4ca7e6bc38c60ac41c863b214d5b631058a"
+  },
+  {
+   "path": "books/BOOK_III__AMENDMENT_GEN_01.md",
+   "bytes": 24619,
+   "sha256": "bfe97f07440ff70707de2e753ac9e6f7f95b8768e023ac15adb167306cc07c18"
+  },
+  {
+   "path": "books/BOOK_IV__AMENDMENT_GEN_01.md",
+   "bytes": 26437,
+   "sha256": "3e7323e0164faa0b62f6c2814a591310d993370c364e03677046fb56df9f568d"
+  },
+  {
+   "path": "books/BOOK_V__AMENDMENT_GEN_01.md",
+   "bytes": 37161,
+   "sha256": "d140476cf4aa3cb08b885624be6ce99b5fc8aecb85de30d93014a6d5a92179d0"
+  },
+  {
+   "path": "books/COMPANION__CHAPTER_1__AMENDMENT_GEN_01.md",
+   "bytes": 44091,
+   "sha256": "875ffe968d46dad1e01c8d348a6de1323d563a14f4bacd0baf025a82faa8f5e3"
+  },
+  {
+   "path": "books/COMPANION__CHAPTER_2__AMENDMENT_GEN_01.md",
+   "bytes": 50427,
+   "sha256": "86c0202d01135ae7e6bd66dfc927e1be9caeaa196dbc585f018cc7bf41e75c04"
+  },
+  {
+   "path": "books/COMPANION__CHAPTER_3__AMENDMENT_GEN_01.md",
+   "bytes": 60304,
+   "sha256": "52339841d65d83f54fa542fcf5352633701a382d32704bb0f0d527815c07048f"
+  },
+  {
+   "path": "books/COMPANION__CHAPTER_4__AMENDMENT_GEN_01.md",
+   "bytes": 61699,
+   "sha256": "f24e3c20ea7ba79cf2bcc73ba7d61079302e966616a1565a8d5f62a23e2ca979"
+  },
+  {
+   "path": "books/COMPANION__CHAPTER_5__AMENDMENT_GEN_01.md",
+   "bytes": 63342,
+   "sha256": "5373cbaff1c412fb60919964f7c6ed73d812d01ccf88b386eaaaa67e4ca9c7e2"
+  },
+  {
+   "path": "books/TITLE__SHEET__AMENDMENT_GEN_01.md",
+   "bytes": 2036,
+   "sha256": "ab80f899a0544930571ab6cc9ceb91c3a44dcd70d78f4966dcfb15f8d8292a92"
+  },
+  {
+   "path": "what-a-receipt-is-not.html",
+   "bytes": 7083,
+   "sha256": "62631c291deb24a5d74855e54a8fb23a392b348368ddb0b5cc1258a124e9c5bd"
+  },
+  {
+   "path": "what-a-receipt-is-not.json",
+   "bytes": 6079,
+   "sha256": "2299f906ce626e513559cc6d66dd7d2851e28c1e01fa8bae7b33f4196d089b46"
+  },
+  {
+   "path": "standing-causal-not-temporal.html",
+   "bytes": 9269,
+   "sha256": "330410027d0bf798e2de35c4609188b5e148665106295eb5fc135b82b0a735bb"
+  },
+  {
+   "path": "standing-causal-not-temporal.json",
+   "bytes": 8276,
+   "sha256": "605bd35c6d92a0ed25573997239d30f038eb5fab61c6ee80a5bb4d9904f8647a"
+  },
+  {
+   "path": "stories-logs-promises.html",
+   "bytes": 7185,
+   "sha256": "84996fdf9749e73e5ddaf37fc56166d7823d7004f5f51e4fc754d1c0a43613db"
+  },
+  {
+   "path": "stories-logs-promises.json",
+   "bytes": 6163,
+   "sha256": "f4377b785872cdba3b227ec5860e7693bd5f9bdfa782ef26c93f558c04c6d628"
+  },
+  {
+   "path": "liability-follows-standing.html",
+   "bytes": 8078,
+   "sha256": "81dd6a4231cad28cb30c01d77a07ee7cf5a107c8c47b2c3575b7a35347b1e351"
+  },
+  {
+   "path": "liability-follows-standing.json",
+   "bytes": 7058,
+   "sha256": "4d8eed6594f56f5bd62a6e0701ab076c74f268c5e518bf25ae9a8ee955a8ae63"
+  },
+  {
+   "path": "destination-act.html",
+   "bytes": 7965,
+   "sha256": "025e111d48d6dad1333394875eeb41048d14b395ca74d35ddbf3d1e240597e9c"
+  },
+  {
+   "path": "destination-act.json",
+   "bytes": 6940,
+   "sha256": "e327d4306af9b555c703d1125826d563e9da2cadf8627af5fb60810ce9773b5a"
+  },
+  {
+   "path": "non-custodial-by-construction.html",
+   "bytes": 8212,
+   "sha256": "9424ef64f528617c1d78f894902771ca770ab32afa0402fe26bf903c791657bd"
+  },
+  {
+   "path": "non-custodial-by-construction.json",
+   "bytes": 7209,
+   "sha256": "5ec3087ff6b5ddfa105b8a6253f4c324a0e4c652c3d369032be43dea53aec4c5"
+  },
+  {
+   "path": "hive-shared-history.html",
+   "bytes": 8409,
+   "sha256": "83191508f2412348bd12e31e2eaca95ce82bd1571149df46628566a2458ccfda"
+  },
+  {
+   "path": "hive-shared-history.json",
+   "bytes": 7400,
+   "sha256": "52e8d974a1cfb8a7bd7d52ffe85cc6e260379d8be873527292ce0bdecd4192ba"
+  },
+  {
+   "path": "layer-will-exist.html",
+   "bytes": 9484,
+   "sha256": "f19986786bd0bfc2521902473818e6b6be805293f5df5314fe5ac0f634897469"
+  },
+  {
+   "path": "layer-will-exist.json",
+   "bytes": 8470,
+   "sha256": "c1ab280143eff610e6d07551c62d3a53fc15f5cf3a9caf76b4faae1f0a6c73a4"
+  },
+  {
+   "path": "general-form-of-endurance.html",
+   "bytes": 7983,
+   "sha256": "57c2363f863d79724d38c0cbd8e701ca4406193bc3c38fbfd72db424d5f71bd2"
+  },
+  {
+   "path": "general-form-of-endurance.json",
+   "bytes": 6978,
+   "sha256": "1e254a34d600438e8e34ec8bf899bd6b32962bdb3acd503a3f8b560f991621e9"
+  },
+  {
+   "path": "what-a-person-keeps.html",
+   "bytes": 9643,
+   "sha256": "a3aa67462cb114144689846fd27f53412b3d0929d0d6d49885eb22b248484ff4"
+  },
+  {
+   "path": "what-a-person-keeps.json",
+   "bytes": 8668,
+   "sha256": "bee1172015c9da9bc39023625437322d0d753563d45637153c4ca19b98253d82"
+  },
+  {
+   "path": "open-tail.html",
+   "bytes": 8431,
+   "sha256": "643fffbaa351b3340ba78eff3551734d236aef557a8cc2008cb292bcdde410f0"
+  },
+  {
+   "path": "open-tail.json",
+   "bytes": 7409,
+   "sha256": "cf2431e4596178a2532eff32a6ff99b271fd2252478ae4f6b1a7d23c3f49c9a0"
+  },
+  {
+   "path": "companion-1-0-canonical-form.html",
+   "bytes": 5988,
+   "sha256": "3a6d2bd4136dbf47f657e8e0796930500444ed21b4b110f4cc6a00349034c4bb"
+  },
+  {
+   "path": "companion-1-0-canonical-form.json",
+   "bytes": 5020,
+   "sha256": "f7bdc6b0a9f81aad397b809cccac53b2040859dc77f00756677070a5bfddc057"
+  },
+  {
+   "path": "companion-1-1-states-transitions-dispositions.html",
+   "bytes": 5780,
+   "sha256": "19fc7df51f02ad3888760c6bbbd4f586b7708a3a900f9e44e93bcc2be6e207c1"
+  },
+  {
+   "path": "companion-1-1-states-transitions-dispositions.json",
+   "bytes": 4834,
+   "sha256": "2475f1ec40bfc037a703b47a927115b252fb6c0645913a7ab409a6879d3b84b4"
+  },
+  {
+   "path": "companion-1-2-entries-and-the-chain.html",
+   "bytes": 6989,
+   "sha256": "ff1f78f319eea9de35c9c4ef299146da25f832ba929533bd4173d54c5ec23332"
+  },
+  {
+   "path": "companion-1-2-entries-and-the-chain.json",
+   "bytes": 6051,
+   "sha256": "1620c8a6cfadd6ac80ca9785a4659ef5388e1feae1a1026e812aa264e82a0c65"
+  },
+  {
+   "path": "companion-1-3-the-fold.html",
+   "bytes": 6570,
+   "sha256": "4f7754a3b9866151704254f8a5408ee1fe23b833a1422d656a61cdc1a7400e2e"
+  },
+  {
+   "path": "companion-1-3-the-fold.json",
+   "bytes": 5620,
+   "sha256": "a8d27fc9cba43eecd4debac1411d3131d40c3ccee27b7ad696ad6deb0a17acd3"
+  },
+  {
+   "path": "companion-1-4-seals-and-derived-identifiers.html",
+   "bytes": 6661,
+   "sha256": "2eadff2053d8acf3659eb5a6edcf645610523159ad01d4dac7517323c370e9a1"
+  },
+  {
+   "path": "companion-1-4-seals-and-derived-identifiers.json",
+   "bytes": 5684,
+   "sha256": "bb65adf2365a04a07fa67b38a37be134a93b411a4dc951cd5ddbead0bff0eeb0"
+  },
+  {
+   "path": "companion-1-5-the-pair.html",
+   "bytes": 6391,
+   "sha256": "be16be4cc27d6a0c681b55904e5fd7bc73139ccd058bc7ff9745a431310335fc"
+  },
+  {
+   "path": "companion-1-5-the-pair.json",
+   "bytes": 5480,
+   "sha256": "6559587ed01cc99dde8492b5d0cb2dcbd9a0dd1cf0843ee7f4ce8ccc3fc6d9f7"
+  },
+  {
+   "path": "companion-1-6-replay.html",
+   "bytes": 7358,
+   "sha256": "8f9fbaccc65bf310d5334cfef9c7b8f787704f9b50f6aceeb31693499f3a19b6"
+  },
+  {
+   "path": "companion-1-6-replay.json",
+   "bytes": 6406,
+   "sha256": "7dfb91b4b45f709c8cd10df3bd22f4ff354d752a00c75d358c55cf0afb3cf3a9"
+  },
+  {
+   "path": "companion-1-7-determinations-minimum-geometry.html",
+   "bytes": 6972,
+   "sha256": "3ed7442be2a217be30075e314f084553039421e2290d0d3b7ff3e26586d78654"
+  },
+  {
+   "path": "companion-1-7-determinations-minimum-geometry.json",
+   "bytes": 5998,
+   "sha256": "a429a0319f7f9df1fa9edefe0c61b374a23867d9081f40b353d6113757e2130c"
+  },
+  {
+   "path": "companion-1-8-alphabet-no-sinks.html",
+   "bytes": 7537,
+   "sha256": "95ab9c32f5c7fb2c2e404b33a9de1f7a92d62cf0458103fd0aed3690a7de921f"
+  },
+  {
+   "path": "companion-1-8-alphabet-no-sinks.json",
+   "bytes": 6636,
+   "sha256": "fe21a64166db23cf0865ebcc0aaa75f217b11460fa718c5255c03be4bc9cd3a4"
+  },
+  {
+   "path": "companion-1-9-what-chapter-one-does-not-derive.html",
+   "bytes": 7064,
+   "sha256": "bdfb2c686d2c9f3ddadb4b601afaa0691abb24464cb1006893077f533c361d8b"
+  },
+  {
+   "path": "companion-1-9-what-chapter-one-does-not-derive.json",
+   "bytes": 6066,
+   "sha256": "0afd5ea4cd6982ca90400786637dfc18e02397f4b8d3160d019efc011985a384"
+  },
+  {
+   "path": "companion-2-0-authority-record.html",
+   "bytes": 6550,
+   "sha256": "c721c828b35f3651bb2962e9ae87368e93af430ecdcefae94ac484f9a82aa8a6"
+  },
+  {
+   "path": "companion-2-0-authority-record.json",
+   "bytes": 5581,
+   "sha256": "bde20cdb4b5a2163751052a00d8d9a42b21f3d43e653f4a941ff28e988726b22"
+  },
+  {
+   "path": "companion-2-1-standing-as-a-derived-function.html",
+   "bytes": 6753,
+   "sha256": "4a609b4785a8f1709a85b3f61799cf980f337969493c1ec4b3c0a6b1f60b6bf4"
+  },
+  {
+   "path": "companion-2-1-standing-as-a-derived-function.json",
+   "bytes": 5758,
+   "sha256": "2440d0a4870cfd9bed155eb05d9b572c4f18351d934bcb2be0cfae81e462769e"
+  },
+  {
+   "path": "companion-2-2-revocation.html",
+   "bytes": 6325,
+   "sha256": "3d15be19af5cf41cf15d2ebefe38a95dd3e0998a894f75483e905ed1c0c313d7"
+  },
+  {
+   "path": "companion-2-2-revocation.json",
+   "bytes": 5308,
+   "sha256": "af17fc280a8216b706d2da905052bfe4fdd9198b38f859910d99a443b57c24b3"
+  },
+  {
+   "path": "companion-2-3-pending-act-three-answers.html",
+   "bytes": 6529,
+   "sha256": "6b8edee8399455620b99c1c12445259cc891718d1041ea578561b33883f22fc1"
+  },
+  {
+   "path": "companion-2-3-pending-act-three-answers.json",
+   "bytes": 5520,
+   "sha256": "62762e7f0a4c8074806fb1fc3cfc2376ade740321166d5bfd60551f4f4f6ed4d"
+  },
+  {
+   "path": "companion-2-4-the-examination.html",
+   "bytes": 6791,
+   "sha256": "f84d49de2a2a83a5cece01ad4ff7b22ac679de23b7df864bc3622a0494983f26"
+  },
+  {
+   "path": "companion-2-4-the-examination.json",
+   "bytes": 5776,
+   "sha256": "54f33344d0bbc3c1a7480ab572bf8d37322e46f4bf7b698a8d8106121e454b33"
+  },
+  {
+   "path": "companion-2-5-the-cure.html",
+   "bytes": 7353,
+   "sha256": "672738434b5100c1ec7cc084fe5ef5d397028cf2be8dd6d1324fc14cb97cb9d2"
+  },
+  {
+   "path": "companion-2-5-the-cure.json",
+   "bytes": 6329,
+   "sha256": "0933a8aea422385120cfebbd26a97dfd6f0cce50273e944a78ee907b3b9e7ae9"
+  },
+  {
+   "path": "companion-2-6-the-seam.html",
+   "bytes": 7051,
+   "sha256": "fcf00511179a5fbaae45d23b0b7244b42e7181dbfe67a0ee96d64ee5cc558e60"
+  },
+  {
+   "path": "companion-2-6-the-seam.json",
+   "bytes": 6025,
+   "sha256": "31aba1b17c404f3fbb3198391c9622fed8368413713c8650388f5a52d97cc8b0"
+  },
+  {
+   "path": "companion-2-7-liability-at-its-grade.html",
+   "bytes": 5913,
+   "sha256": "88679f342f9c24a6f686ba398993dd85f5d3bf8108ab0ababf706460883d309c"
+  },
+  {
+   "path": "companion-2-7-liability-at-its-grade.json",
+   "bytes": 4901,
+   "sha256": "6024bdcffbe4477f79ddd09e69e97f6a4c9d37218cf4a6db8a3eba5b9b4de599"
+  },
+  {
+   "path": "companion-2-8-what-chapter-two-does-not-derive.html",
+   "bytes": 7186,
+   "sha256": "62b69f50e42964b5ff0a551416223a670b2ef6c07acfb4435a4c3c05008971f9"
+  },
+  {
+   "path": "companion-2-8-what-chapter-two-does-not-derive.json",
+   "bytes": 6188,
+   "sha256": "0293bedfaa06b2c36c28bd5fa14e9480957d60b5e417d808c0722a3cdeb4c997"
+  },
+  {
+   "path": "companion-3-0-the-crossing.html",
+   "bytes": 6701,
+   "sha256": "7b3968426299c2d931efbd7856c1bd616b5f100a2c53fa60de269f9190144b0f"
+  },
+  {
+   "path": "companion-3-0-the-crossing.json",
+   "bytes": 5679,
+   "sha256": "972bb345c71bd515104bb91fa55de2b519f9d86d8922dd351e0f0b915a822d77"
+  },
+  {
+   "path": "companion-3-1-disposition-function.html",
+   "bytes": 8134,
+   "sha256": "efc486192542345932dc18e61c783c3c98efe601d06f361457d473c0fa373baa"
+  },
+  {
+   "path": "companion-3-1-disposition-function.json",
+   "bytes": 7131,
+   "sha256": "d97a3db1198a21b6be1348738109cef1bd3c11d6303945bca6cc5b7f3ea8eb07"
+  },
+  {
+   "path": "companion-3-2-segments-and-destination-act.html",
+   "bytes": 7082,
+   "sha256": "4aab280a9f16d473edbeb507efb97fb8cac8af9023fea5a1c3ec40c0e40ea7d9"
+  },
+  {
+   "path": "companion-3-2-segments-and-destination-act.json",
+   "bytes": 6076,
+   "sha256": "ef354f861e9e1bf5ce8636c28a4e20e4c0a92a6d16a2de09ecef83e1304f89d1"
+  },
+  {
+   "path": "companion-3-3-the-table.html",
+   "bytes": 7897,
+   "sha256": "439dbd1c939f124ac5addc3d8506328956e29e9cfdf63b1cc1c9e5b947b83776"
+  },
+  {
+   "path": "companion-3-3-the-table.json",
+   "bytes": 6879,
+   "sha256": "1033b7b61a23bc9c46be3280011ad71cf6044ff03b09dda8a4f2ff120f55bca1"
+  },
+  {
+   "path": "companion-3-4-exhaustion-by-subtraction.html",
+   "bytes": 8323,
+   "sha256": "68d9bb7e9c2789989d3be6a84cecff6b9dc622d1dec315923261fc13e21c6a82"
+  },
+  {
+   "path": "companion-3-4-exhaustion-by-subtraction.json",
+   "bytes": 7321,
+   "sha256": "7637d9c969a702c196c826e150043cbd0ddbb5d46e139f8ef0342ba5154bfb84"
+  },
+  {
+   "path": "companion-3-5-specimen-endpoint-8374.html",
+   "bytes": 6798,
+   "sha256": "11a5bc139c0fbeef243d4cb43c6bd463283751ba46390169fdc77bb7c9f719af"
+  },
+  {
+   "path": "companion-3-5-specimen-endpoint-8374.json",
+   "bytes": 5789,
+   "sha256": "7745f5adcc9826f68b2a61b335b62c02301a86269e960483659133a1c096995c"
+  },
+  {
+   "path": "companion-3-6-what-chapter-three-does-not-derive.html",
+   "bytes": 7999,
+   "sha256": "7e111e83d3b52566d0c9b4c337ec5f89b60b04da8c40840ee07df0b4c10821d0"
+  },
+  {
+   "path": "companion-3-6-what-chapter-three-does-not-derive.json",
+   "bytes": 7011,
+   "sha256": "e67fb7c720d687140a8215a1989c9d08454cfd80eddb641f70912a3e692055c8"
+  },
+  {
+   "path": "companion-4-0-the-matter.html",
+   "bytes": 7207,
+   "sha256": "d41522395a01035940df036dacbb9b58add65f5bf24f67a4962bc363473c6f05"
+  },
+  {
+   "path": "companion-4-0-the-matter.json",
+   "bytes": 6266,
+   "sha256": "f02b38c3bba5504a7513eaed53c105a2617b55ac08705a4429d683e52dd8793f"
+  },
+  {
+   "path": "companion-4-1-positions.html",
+   "bytes": 7204,
+   "sha256": "c86e2bf429e74378b892222872715ef6175c75293246fbd2fdcd1b21b7f30f3e"
+  },
+  {
+   "path": "companion-4-1-positions.json",
+   "bytes": 6215,
+   "sha256": "0836f7baccd160fb6fd036346c8bda45f5a88487b425f662b4603c1c4f1e467c"
+  },
+  {
+   "path": "companion-4-2-matter-state-is-a-fold.html",
+   "bytes": 7482,
+   "sha256": "a4a577998ff65ebc7df87080ec05d0115ffeba43f2ac66c7700697de095b1da9"
+  },
+  {
+   "path": "companion-4-2-matter-state-is-a-fold.json",
+   "bytes": 6474,
+   "sha256": "033bef25a47ec93a7376df058360692cf4e3706a51d1f2ba9d3270a8aacef580"
+  },
+  {
+   "path": "companion-4-3-determinations.html",
+   "bytes": 8949,
+   "sha256": "39f4f81402d53de53a184e25327565ae82fe134b5d2261386af1d8a94ef40bbe"
+  },
+  {
+   "path": "companion-4-3-determinations.json",
+   "bytes": 7933,
+   "sha256": "6ef59ab70bc709a90a4226e113504bbedcec85511a09c5aa42f5e70bd91a1b9d"
+  },
+  {
+   "path": "companion-4-4-docket-and-voice.html",
+   "bytes": 7048,
+   "sha256": "d442d7ffe68f49c3c8f8bbfd645deaa854c2204f54b2fbb87cb75a37ce14c845"
+  },
+  {
+   "path": "companion-4-4-docket-and-voice.json",
+   "bytes": 6047,
+   "sha256": "7a04de841e12c3a21b1036724005439cfa682b82f43f570c364c7c872c67ba55"
+  },
+  {
+   "path": "companion-4-5-lanes-and-ratings.html",
+   "bytes": 7772,
+   "sha256": "88508707ff9e983f21ca299c6dc3ee0d1962c6ab829944068130e37ec2ebc13d"
+  },
+  {
+   "path": "companion-4-5-lanes-and-ratings.json",
+   "bytes": 6803,
+   "sha256": "74a382b66395c58ec7547394dd8d0b26eea93637b9673763eb5ae3e58b0fb063"
+  },
+  {
+   "path": "companion-4-6-the-hive.html",
+   "bytes": 6629,
+   "sha256": "0e769a6daa20b6ecb8de93c7eddb04bb4ae9a9d28ed398dadac57dd7aa2ca338"
+  },
+  {
+   "path": "companion-4-6-the-hive.json",
+   "bytes": 5610,
+   "sha256": "4c3eb011ef7813e93d16de3def7434a56b58f7bd78ccf6ad33fa5a3b1359b661"
+  },
+  {
+   "path": "companion-4-7-what-chapter-four-does-not-derive.html",
+   "bytes": 8316,
+   "sha256": "3407af3bba886e4b12bcbe3b3670dfe507a77925c954fa55a1ed83fd4464c9fb"
+  },
+  {
+   "path": "companion-4-7-what-chapter-four-does-not-derive.json",
+   "bytes": 7327,
+   "sha256": "63c7467ca63d8a3b3209fe074b45766450fe914dea4d023fcf8dcdeea50043aa"
+  },
+  {
+   "path": "companion-5-0-bound-layer-one-object.html",
+   "bytes": 7048,
+   "sha256": "418a87fbde59c42e40e13d5be51d4c867749c52fc17d0a75eb0d85f8b41222d7"
+  },
+  {
+   "path": "companion-5-0-bound-layer-one-object.json",
+   "bytes": 6040,
+   "sha256": "e8823fa1dbb5672f059b591b0302b6ff4b2a2314ce5a60732be340d5706e7534"
+  },
+  {
+   "path": "companion-5-1-endurance.html",
+   "bytes": 7573,
+   "sha256": "a0b697ef0f41ae0c72afb2c85882538b7abc4db5bd79c68bc28dec10440dbdb5"
+  },
+  {
+   "path": "companion-5-1-endurance.json",
+   "bytes": 6657,
+   "sha256": "2fb30f54a41e456c02b6db22d8e0929350df907bd3d89a193f2c3c01f63ef9df"
+  },
+  {
+   "path": "companion-5-2-ingress-unconditional.html",
+   "bytes": 7316,
+   "sha256": "cb56ed44fd7c98aa16919113bc896256fb9bac71e8deb4ed5e2242e6883fd7eb"
+  },
+  {
+   "path": "companion-5-2-ingress-unconditional.json",
+   "bytes": 6305,
+   "sha256": "a3fbb953fe169f94d4d445461f95e172b58bffeea13d17da1b72bc3f9a54d66f"
+  },
+  {
+   "path": "companion-5-3-structure-principle-conformance.html",
+   "bytes": 7046,
+   "sha256": "9328a0e80c2538b262ae2f900a853529b8808a48b490c24ce61c34d6cc511fd4"
+  },
+  {
+   "path": "companion-5-3-structure-principle-conformance.json",
+   "bytes": 6043,
+   "sha256": "42bcda2cf8846a482cc2c84f0eed49feee856c7fe32a22aa588d1ecb29d01ab5"
+  },
+  {
+   "path": "companion-5-4-interlacing.html",
+   "bytes": 7248,
+   "sha256": "9757fcb489318f41d45e9825954cd3c10b7cc3f23e0a9d0660f46ff81dfc51a6"
+  },
+  {
+   "path": "companion-5-4-interlacing.json",
+   "bytes": 6225,
+   "sha256": "e075ff0094a561327b67f99d2ae6268c4635cf5f1a036203ce91f1ca23dc48e2"
+  },
+  {
+   "path": "companion-5-5-what-a-person-keeps-companion.html",
+   "bytes": 8159,
+   "sha256": "64f26763abab1bdf88f08925eeb96a5c1a5e6b3abbb10df1446b49b31439c433"
+  },
+  {
+   "path": "companion-5-5-what-a-person-keeps-companion.json",
+   "bytes": 7156,
+   "sha256": "3ef4d9a32b626d8cdb080411ecdcbc94b4396e8e402cf4cc7fdb497e211568f0"
+  },
+  {
+   "path": "companion-5-6-the-open-tail-companion.html",
+   "bytes": 7453,
+   "sha256": "d40c18218a5888dca7f4c91a97e75a6fa2a54e1432f94c465a9235cf97ef3b83"
+  },
+  {
+   "path": "companion-5-6-the-open-tail-companion.json",
+   "bytes": 6464,
+   "sha256": "38111fd4271a5367383fda5b3384501d1b10af9dfad8ee2502fb3cdffdb4bf5e"
   }
  ],
- "total_bytes": 1821766
+ "total_bytes": 2966277
 }
