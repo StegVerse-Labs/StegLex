@@ -16,8 +16,8 @@ after, counts).
 as native bindings, each on its own receipt: record, pair, chain, act,
 receipt, hash, anchor, segment, crossing, key, standing, entry, state,
 evidence, rule, table, path, witness, vault, fold, genesis, lane,
-chamber, governance, projection, fork, and the phrases anchor chain and
-state transition among them. 160 language forms admitted across the six
+chamber, governance, settlement, projection, fork, and the phrase
+anchor chain. 160 language forms admitted across the six
 carried languages, each voted from the aligned corpus and receipted with
 its support. fork leaves unbound_surfaces; it is bound now.
 
