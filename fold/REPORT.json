@@ -1,0 +1,562 @@
+{
+ "totals": {
+  "strings": 1375,
+  "no_governed": 1357,
+  "protected": 10,
+  "checks_mr": 14,
+  "carried_mr": 14,
+  "checks_es": 14,
+  "carried_es": 14,
+  "checks_fr": 14,
+  "carried_fr": 14,
+  "checks_it": 14,
+  "carried_it": 14,
+  "checks_nl": 14,
+  "carried_nl": 14,
+  "checks_ja": 14,
+  "carried_ja": 14,
+  "abort": 8
+ },
+ "abort_reasons": {
+  "UNKNOWN": 8
+ },
+ "exercised_terms": {
+  "TERM-ALLOW": 15,
+  "TERM-FAIL-CLOSED": 5,
+  "TERM-DENY": 1
+ },
+ "missing_rows": [],
+ "lessons": {
+  "anchor-canonical-form": {
+   "strings": 13,
+   "no_governed": 13
+  },
+  "anchor-departure": {
+   "strings": 13,
+   "no_governed": 13
+  },
+  "anchor-desk": {
+   "strings": 50,
+   "no_governed": 50
+  },
+  "anchor-service": {
+   "strings": 13,
+   "no_governed": 13
+  },
+  "api-key-bridge": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "artkv": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "assistant-at-work": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "chain-builder": {
+   "strings": 27,
+   "no_governed": 27
+  },
+  "chamber": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "content": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "crossing-anatomy": {
+   "strings": 13,
+   "no_governed": 12,
+   "protected": 1
+  },
+  "crossing-bench": {
+   "strings": 73,
+   "no_governed": 73
+  },
+  "determination-desk": {
+   "strings": 74,
+   "protected": 5,
+   "no_governed": 69
+  },
+  "development-structure": {
+   "strings": 12,
+   "no_governed": 12
+  },
+  "device": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "divergence-finder": {
+   "strings": 39,
+   "no_governed": 39
+  },
+  "eos-app-connect": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "eos-app-demo": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "eos-app": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "evidence-conjunct": {
+   "strings": 13,
+   "no_governed": 11,
+   "protected": 2
+  },
+  "external-pinning": {
+   "strings": 13,
+   "no_governed": 13
+  },
+  "first-installation": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "hash-check": {
+   "strings": 27,
+   "no_governed": 27
+  },
+  "index": {
+   "strings": 213,
+   "no_governed": 213
+  },
+  "inherited-offset": {
+   "strings": 14,
+   "no_governed": 12,
+   "abort": 2
+  },
+  "integration": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "kv-assistant-capability": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "kv-interface": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "labels": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "lane-engine": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "languages": {},
+  "local-lane": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "membership": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "placement-refusal": {
+   "strings": 13,
+   "no_governed": 13
+  },
+  "projection": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "proof-surfaces": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "rail-changelog": {
+   "strings": 13,
+   "no_governed": 13
+  },
+  "rail-registration": {
+   "strings": 13,
+   "no_governed": 13
+  },
+  "ratings": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "replay-bench": {
+   "strings": 44,
+   "no_governed": 44
+  },
+  "reviewer": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "settlement": {
+   "strings": 13,
+   "no_governed": 13
+  },
+  "signing-bench": {
+   "strings": 52,
+   "no_governed": 52
+  },
+  "social": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "stale-head-fork": {
+   "strings": 13,
+   "abort": 6,
+   "no_governed": 7
+  },
+  "stegarchitecture": {
+   "strings": 28,
+   "no_governed": 28
+  },
+  "stegneuro-attribution": {
+   "strings": 21,
+   "no_governed": 21
+  },
+  "stegneuro-bench": {
+   "strings": 16,
+   "no_governed": 16
+  },
+  "stegneuro-classification": {
+   "strings": 17,
+   "no_governed": 17
+  },
+  "stegneuro-derivation": {
+   "strings": 18,
+   "no_governed": 18
+  },
+  "stegneuro-localization": {
+   "strings": 19,
+   "no_governed": 19
+  },
+  "stegneuro-noise-floor": {
+   "strings": 17,
+   "no_governed": 17
+  },
+  "stegneuro-observation": {
+   "strings": 20,
+   "no_governed": 20
+  },
+  "stegneuro-overlay": {
+   "strings": 22,
+   "no_governed": 22
+  },
+  "stegneuro-path": {
+   "strings": 16,
+   "no_governed": 16
+  },
+  "stegneuro": {
+   "strings": 26,
+   "no_governed": 26
+  },
+  "structural-proofs": {
+   "strings": 60,
+   "no_governed": 60
+  },
+  "the-language": {
+   "strings": 23,
+   "no_governed": 21,
+   "protected": 2
+  },
+  "torn-tail": {
+   "strings": 13,
+   "no_governed": 13
+  },
+  "two-orders": {
+   "strings": 12,
+   "no_governed": 12
+  },
+  "walking-key": {
+   "strings": 13,
+   "no_governed": 13
+  },
+  "workspace-capability": {
+   "strings": 11,
+   "no_governed": 11
+  },
+  "x402": {
+   "strings": 13,
+   "no_governed": 13
+  }
+ },
+ "candidate_rows_top": [
+  [
+   "record",
+   394
+  ],
+  [
+   "what",
+   363
+  ],
+  [
+   "one",
+   225
+  ],
+  [
+   "pair",
+   203
+  ],
+  [
+   "chain",
+   166
+  ],
+  [
+   "act",
+   161
+  ],
+  [
+   "lesson",
+   154
+  ],
+  [
+   "two",
+   148
+  ],
+  [
+   "stands",
+   147
+  ],
+  [
+   "receipt",
+   138
+  ],
+  [
+   "hash",
+   136
+  ],
+  [
+   "prove",
+   133
+  ],
+  [
+   "standing",
+   127
+  ],
+  [
+   "proves",
+   126
+  ],
+  [
+   "anchor",
+   123
+  ],
+  [
+   "stegverse",
+   114
+  ],
+  [
+   "entry",
+   114
+  ],
+  [
+   "segment",
+   111
+  ],
+  [
+   "your",
+   107
+  ],
+  [
+   "first",
+   105
+  ],
+  [
+   "crossing",
+   105
+  ],
+  [
+   "against",
+   103
+  ],
+  [
+   "which",
+   100
+  ],
+  [
+   "table",
+   97
+  ],
+  [
+   "key",
+   96
+  ],
+  [
+   "nothing",
+   88
+  ],
+  [
+   "every",
+   84
+  ],
+  [
+   "where",
+   78
+  ],
+  [
+   "read",
+   76
+  ],
+  [
+   "path",
+   75
+  ],
+  [
+   "work",
+   73
+  ],
+  [
+   "rule",
+   71
+  ],
+  [
+   "evidence",
+   70
+  ],
+  [
+   "check",
+   69
+  ],
+  [
+   "holds",
+   69
+  ],
+  [
+   "receipted",
+   67
+  ],
+  [
+   "state",
+   66
+  ],
+  [
+   "never",
+   66
+  ],
+  [
+   "when",
+   66
+  ],
+  [
+   "acts",
+   65
+  ],
+  [
+   "signal",
+   65
+  ],
+  [
+   "form",
+   64
+  ],
+  [
+   "stand",
+   63
+  ],
+  [
+   "dual",
+   62
+  ],
+  [
+   "name",
+   60
+  ],
+  [
+   "itself",
+   58
+  ],
+  [
+   "both",
+   58
+  ],
+  [
+   "contents",
+   58
+  ],
+  [
+   "integration",
+   58
+  ],
+  [
+   "device",
+   58
+  ],
+  [
+   "exercise",
+   58
+  ],
+  [
+   "observation",
+   57
+  ],
+  [
+   "any",
+   56
+  ],
+  [
+   "return",
+   56
+  ],
+  [
+   "replay",
+   55
+  ],
+  [
+   "their",
+   54
+  ],
+  [
+   "cannot",
+   54
+  ],
+  [
+   "derivation",
+   54
+  ],
+  [
+   "carries",
+   50
+  ],
+  [
+   "names",
+   50
+  ]
+ ],
+ "examples": {
+  "abort": [
+   [
+    "inherited-offset",
+    "UNKNOWN: fork",
+    "The fork of the stale-head lesson left a residue: from its branch point, the chain's store"
+   ],
+   [
+    "inherited-offset",
+    "UNKNOWN: fork",
+    "The declarations cover the span exactly: twelve positions, twelve declarations, no positio"
+   ],
+   [
+    "stale-head-fork",
+    "UNKNOWN: Fork",
+    "The Stale-Head Fork"
+   ],
+   [
+    "stale-head-fork",
+    "UNKNOWN: fork",
+    "A receipt chain has one head: the last entry, from which the next entry's hash and index d"
+   ],
+   [
+    "stale-head-fork",
+    "UNKNOWN: fork",
+    "The fork was governed, not hidden. A later pair, PAIR-000127, declared the branch on the r"
+   ],
+   [
+    "stale-head-fork",
+    "UNKNOWN: fork",
+    "The exhibit is the fork in miniature, the shape the endpoint's own accounting battery buil"
+   ]
+  ]
+ }
+}
