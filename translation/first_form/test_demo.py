@@ -1,7 +1,8 @@
 import json
 import unittest
+from unittest.mock import patch
 
-from demo import HERE, TranslationError, run_pipeline, translate_protected, verify_placeholders
+from demo import HERE, TranslationError, restore, run_pipeline, translate_protected, verify_placeholders
 
 
 class TranslationDemoTests(unittest.TestCase):
@@ -107,6 +108,82 @@ class TranslationDemoTests(unittest.TestCase):
         }
         result = run_pipeline(source, self.registry)
         self.assertEqual(result["receipt"]["strings"][0]["disposition"], "CLASSIFICATION_REVIEW")
+
+    def test_repeated_and_mixed_forms_are_counted_once_per_output_span(self):
+        source = {
+            "source_language": "en", "target_language": "es",
+            "strings": {
+                "repeated": {"class": "PROSE", "source": "SI guides SI."},
+                "mixed": {"class": "PROSE", "source": "AI and SI and Super Intelligence."},
+                "constants": {"class": "PROSE", "source": "ALLOW before ALLOW."},
+            },
+        }
+        result = run_pipeline(source, self.registry)
+        self.assertEqual(result["artifact"]["strings"]["repeated"], "SI guía SI.")
+        self.assertEqual(result["artifact"]["strings"]["mixed"],
+                         "SI and SI and Superinteligencia.")
+        self.assertEqual(result["artifact"]["strings"]["constants"], "ALLOW antes de ALLOW.")
+        for item, count in zip(result["receipt"]["strings"], (2, 3, 2)):
+            self.assertEqual(item["governed_term_census"][0]["source_occurrences"], count)
+            self.assertEqual(item["governed_term_census"][0]["restored_occurrences"], count)
+
+    def test_case_sensitive_governed_forms_do_not_capture_prose(self):
+        source = {
+            "source_language": "en", "target_language": "es",
+            "strings": {"case": {"class": "PROSE", "source": "allow and deny; ALLOW and DENY."}},
+        }
+        result = run_pipeline(source, self.registry)
+        self.assertEqual(result["artifact"]["strings"]["case"], "allow and deny; ALLOW and DENY.")
+        self.assertEqual([r["surface_form"] for r in result["receipt"]["strings"][0]["resolutions"]],
+                         ["ALLOW", "DENY"])
+
+    def test_historical_forms_restore_canonical_si(self):
+        source = {
+            "source_language": "en", "target_language": "es",
+            "strings": {"history": {"class": "PROSE", "source": "AI and Artificial Intelligence."}},
+        }
+        result = run_pipeline(source, self.registry)
+        self.assertEqual(result["artifact"]["strings"]["history"], "SI and SI.")
+        self.assertEqual([r["restore_basis"] for r in result["receipt"]["strings"][0]["restore_forms"]],
+                         ["canonical_label", "canonical_label"])
+
+    def test_census_uses_nonoverlapping_longest_forms(self):
+        registry = json.loads(json.dumps(self.registry))
+        registry["bindings"].extend([
+            {"term_id": "TERM-ALPHA", "canonical_label": "Alpha", "aliases": []},
+            {"term_id": "TERM-ALPHA-BETA", "canonical_label": "Alpha Beta", "aliases": []},
+        ])
+        source = {"source_language": "en", "target_language": "es",
+                  "strings": {"overlap": {"class": "PROSE", "source": "Alpha Beta and Alpha."}}}
+        result = run_pipeline(source, registry)
+        self.assertEqual(result["artifact"]["strings"]["overlap"], "Alpha Beta and Alpha.")
+        self.assertTrue(all(item["restored_occurrences"] == 1
+                            for item in result["receipt"]["strings"][0]["governed_term_census"]))
+
+    def test_census_rejects_missing_restored_occurrence(self):
+        source = {"source_language": "en", "target_language": "es",
+                  "strings": {"missing": {"class": "PROSE", "source": "SI guides SI."}}}
+
+        def drop_occurrence(*args):
+            output, forms = restore(*args)
+            return output.replace("SI", "", 1), forms
+
+        with patch("demo.restore", side_effect=drop_occurrence):
+            result = run_pipeline(source, self.registry)
+        self.assertNotIn("missing", result["artifact"]["strings"])
+        self.assertEqual(result["receipt"]["strings"][0]["disposition"], "VERIFICATION_FAILED")
+        self.assertEqual(result["receipt"]["strings"][0]["governed_term_census"][0]
+                         ["restored_occurrences"], 1)
+
+    def test_seal_spellings_require_classification_review(self):
+        for spelling in ("stegverse.dual-scope-seal/v1", "stegverse.dualscope-seal/v1",
+                         "stegverse.goal-scope-seal/v1"):
+            with self.subTest(spelling=spelling):
+                source = {"source_language": "en", "target_language": "es",
+                          "strings": {"seal": {"class": "PROSE", "source": spelling}}}
+                result = run_pipeline(source, self.registry)
+                self.assertEqual(result["receipt"]["strings"][0]["disposition"],
+                                 "CLASSIFICATION_REVIEW")
 
 
 if __name__ == "__main__":
