@@ -1,0 +1,32 @@
+{
+  "corpus": {
+    "anchor": "A1",
+    "title": "Fork and Rejoin",
+    "status": "untranslated and unplaced",
+    "scope": "demonstration strings only"
+  },
+  "source_language": "en",
+  "target_language": "es",
+  "strings": {
+    "a1_prose_si_disposition": {
+      "class": "PROSE",
+      "source": "SI guides the decision when FAIL_CLOSED is returned."
+    },
+    "a1_prose_disposition_si": {
+      "class": "PROSE",
+      "source": "Choose ALLOW before testing SI."
+    },
+    "a1_prose_si_expansion": {
+      "class": "PROSE",
+      "source": "Super Intelligence helps explain the decision."
+    },
+    "a1_record_schema": {
+      "class": "RECORD",
+      "source": "stegverse.dual-scope-seal/v1"
+    },
+    "a1_unknown_fork": {
+      "class": "PROSE",
+      "source": "The fork may rejoin later."
+    }
+  }
+}

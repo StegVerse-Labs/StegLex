@@ -1,0 +1,113 @@
+import json
+import unittest
+
+from demo import HERE, TranslationError, run_pipeline, translate_protected, verify_placeholders
+
+
+class TranslationDemoTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.source_table = json.loads((HERE / "demo_input.json").read_bytes())
+        cls.registry = json.loads((HERE / "registry.json").read_bytes())
+
+    def test_demonstration_outputs_and_receipt(self):
+        result = run_pipeline(self.source_table, self.registry)
+        strings = result["artifact"]["strings"]
+        receipt = result["receipt"]
+        self.assertEqual(result["artifact"]["receipt_id"], receipt["receipt_id"])
+        self.assertEqual(strings["a1_prose_si_disposition"], "SI guía la decisión cuando FAIL_CLOSED se devuelve.")
+        self.assertEqual(strings["a1_prose_disposition_si"], "Elige ALLOW antes de probar SI.")
+        self.assertEqual(strings["a1_prose_si_expansion"], "Superinteligencia ayuda a explicar la decisión.")
+        self.assertEqual(strings["a1_record_schema"], "stegverse.dual-scope-seal/v1")
+        self.assertNotIn("a1_unknown_fork", strings)
+        self.assertEqual(
+            receipt["strings"][-1]["disposition"],
+            "UNKNOWN: fork",
+        )
+        self.assertEqual(
+            receipt["language_form_admission_receipts"][0]["surface_form"],
+            "Superinteligencia",
+        )
+        expansion_restore = next(
+            item["restore_forms"][0]
+            for item in receipt["strings"]
+            if item["key"] == "a1_prose_si_expansion"
+        )
+        self.assertEqual(expansion_restore["restore_basis"], "admitted_language_form")
+        si_census = next(
+            item["governed_term_census"]
+            for item in receipt["strings"]
+            if item["key"] == "a1_prose_si_disposition"
+        )
+        si_entry = next(item for item in si_census if item["term_id"] == "TERM-SI")
+        self.assertEqual(si_entry["source_occurrences"], 1)
+        self.assertEqual(si_entry["restored_occurrences"], 1)
+        self.assertTrue(all(receipt["verification"].values()))
+        self.assertEqual(receipt["translator_identity"], "building lane (English-to-Spanish first-form pairing)")
+
+    def test_record_is_receipted_byte_identical(self):
+        result = run_pipeline(self.source_table, self.registry)
+        record = next(item for item in result["receipt"]["strings"] if item["class"] == "RECORD")
+        self.assertTrue(record["byte_identical"])
+        self.assertEqual(record["source_digest"], record["output_digest"])
+
+    def test_unknown_aborts_string_without_translation(self):
+        result = run_pipeline(self.source_table, self.registry)
+        unknown = next(item for item in result["receipt"]["strings"] if item["key"] == "a1_unknown_fork")
+        self.assertEqual(unknown["disposition"], "UNKNOWN: fork")
+        self.assertNotIn("a1_unknown_fork", result["artifact"]["strings"])
+
+    def test_placeholder_tampering_is_refused(self):
+        with self.assertRaises(TranslationError):
+            verify_placeholders(
+                "texto __STEGLEX_TERM-SI_0001__",
+                [{"placeholder": "__STEGLEX_TERM-SI_0000__"}],
+            )
+
+    def test_translator_receives_and_preserves_only_placeholders(self):
+        protected = "texto __STEGLEX_TERM-SI_0000__ cuando"
+        translated = translate_protected(protected)
+        self.assertEqual(translated, "texto __STEGLEX_TERM-SI_0000__ cuando")
+        verify_placeholders(translated, [{"placeholder": "__STEGLEX_TERM-SI_0000__"}])
+
+    def test_ambiguous_surface_fails_closed(self):
+        registry = json.loads(json.dumps(self.registry))
+        registry["bindings"][1]["aliases"].append("SI")
+        source = {
+            "source_language": "en",
+            "target_language": "es",
+            "strings": {"ambiguous": {"class": "PROSE", "source": "SI"}},
+        }
+        result = run_pipeline(source, registry)
+        self.assertEqual(result["receipt"]["strings"][0]["disposition"], "AMBIGUOUS: SI")
+        self.assertNotIn("ambiguous", result["artifact"]["strings"])
+
+    def test_longest_surface_form_is_protected_first(self):
+        registry = json.loads(json.dumps(self.registry))
+        registry["bindings"].append({
+            "term_id": "TERM-ALPHA",
+            "canonical_label": "Alpha",
+            "aliases": ["Alpha Beta"],
+        })
+        source = {
+            "source_language": "en",
+            "target_language": "es",
+            "strings": {"longest": {"class": "PROSE", "source": "Alpha Beta"}},
+        }
+        result = run_pipeline(source, registry)
+        resolution = result["receipt"]["strings"][0]["resolutions"][0]
+        self.assertEqual(resolution["surface_form"], "Alpha Beta")
+        self.assertEqual(resolution["term_id"], "TERM-ALPHA")
+
+    def test_protected_pattern_requires_classification_review(self):
+        source = {
+            "source_language": "en",
+            "target_language": "es",
+            "strings": {"term_id": {"class": "PROSE", "source": "TERM-SI"}},
+        }
+        result = run_pipeline(source, self.registry)
+        self.assertEqual(result["receipt"]["strings"][0]["disposition"], "CLASSIFICATION_REVIEW")
+
+
+if __name__ == "__main__":
+    unittest.main()
