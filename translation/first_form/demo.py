@@ -15,7 +15,7 @@ from typing import Any
 HERE = Path(__file__).resolve().parent
 TRANSLATOR = "building lane (English-to-Spanish first-form pairing)"
 TOKEN_PATTERN = re.compile(r"\b(?:TERM[-_][A-Z0-9_-]+|[0-9a-fA-F]{64})\b")
-SEAL_PATTERN = re.compile(r"\bstegverse\.dual-?scope-seal/v1\b", re.IGNORECASE)
+SEAL_PATTERN = re.compile(r"\bstegverse\.(?:dual-?scope|goal-scope)-seal/v1\b", re.IGNORECASE)
 PLACEHOLDER_PATTERN = re.compile(r"__STEGLEX_TERM-[A-Z0-9_-]+_\d{4}__")
 WORD_TRANSLATIONS = {
     "the decision": "la decisión",
@@ -70,7 +70,7 @@ def protect(
 ) -> tuple[str, list[dict[str, Any]]]:
     matches: list[tuple[int, int, str, str | None]] = []
     for form in forms:
-        for match in re.finditer(rf"(?<!\w){re.escape(form['surface'])}(?!\w)", source, re.IGNORECASE):
+        for match in re.finditer(rf"(?<!\w){re.escape(form['surface'])}(?!\w)", source):
             matches.append((match.start(), match.end(), form["surface"], form["term_id"]))
     for surface in unbound_surfaces:
         for match in re.finditer(rf"(?<!\w){re.escape(surface)}(?!\w)", source, re.IGNORECASE):
@@ -150,7 +150,7 @@ def restore(
             (
                 form for form in binding.get("language_forms", [])
                 if form["language"] == target_language
-                and form["source_surface_form"].casefold() == item["surface_form"].casefold()
+                and form["source_surface_form"] == item["surface_form"]
             ),
             None,
         )
@@ -211,14 +211,20 @@ def run_pipeline(source_table: dict[str, Any], registry: dict[str, Any]) -> dict
                 item_receipt["restore_forms"] = restored_forms
                 source_counts: dict[str, int] = {}
                 output_counts: dict[str, int] = {}
-                for resolution, restored in zip(item_receipt["resolutions"], restored_forms):
+                for resolution in item_receipt["resolutions"]:
                     term_id = resolution["term_id"]
                     source_counts[term_id] = source_counts.get(term_id, 0) + 1
-                    output_counts[term_id] = output_counts.get(term_id, 0) + len(re.findall(
-                        rf"(?<!\w){re.escape(restored['surface_form'])}(?!\w)",
-                        output,
-                        re.IGNORECASE,
-                    ))
+                output_forms = [
+                    {"surface": surface, "term_id": term_id}
+                    for surface, term_id in {
+                        (item["surface_form"], item["term_id"]) for item in restored_forms
+                    }
+                ]
+                output_resolutions: list[dict[str, Any]] = []
+                protect(output, output_forms, [], output_resolutions)
+                for resolution in output_resolutions:
+                    term_id = resolution["term_id"]
+                    output_counts[term_id] = output_counts.get(term_id, 0) + 1
                 census_passed = all(
                     source_counts[term_id] == output_counts.get(term_id, 0)
                     for term_id in source_counts
