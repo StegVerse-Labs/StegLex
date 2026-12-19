@@ -1,0 +1,371 @@
+{
+ "corpus": "StegLearn lesson sources (English) for StegLex lexicon development",
+ "files": [
+  {
+   "path": "anchor-canonical-form.json",
+   "bytes": 26106,
+   "sha256": "ddd8637bc7de7995af0a216e8f3d00aef0ba57ba33d19664d9c5eae0c8c45e4e"
+  },
+  {
+   "path": "anchor-departure.json",
+   "bytes": 25132,
+   "sha256": "9c95aa0d70a5b457cf48e4f892a3d4e943cc0733a1fc9d1edb6b1943dcb7c03c"
+  },
+  {
+   "path": "anchor-desk.json",
+   "bytes": 43276,
+   "sha256": "90b0984881ccad0d55b42870d07a971ec0573860ebf3518fa893d513b2b8c0fd"
+  },
+  {
+   "path": "anchor-service.json",
+   "bytes": 21798,
+   "sha256": "765804f98587dfef3a038f28d838afd03734d077da3686c0a864fdd5a54a0a9a"
+  },
+  {
+   "path": "api-key-bridge.json",
+   "bytes": 18384,
+   "sha256": "f32e63ac8449441fdeb7651e367980a4353f15098b28a494089ff78bdad42ebc"
+  },
+  {
+   "path": "artkv.json",
+   "bytes": 16425,
+   "sha256": "67d073bd6ba186f2dea980f381618755d860e82fdbfc22393c015eb800af4851"
+  },
+  {
+   "path": "assistant-at-work.json",
+   "bytes": 15452,
+   "sha256": "b933e7c379ed1aa13b4e3418511636abdaaf7fba36865f2533801f900ea7677e"
+  },
+  {
+   "path": "chain-builder.json",
+   "bytes": 13502,
+   "sha256": "32a841ad8610ab2893191d92017be4f71610d813260f20f8b617a607a3bfd35e"
+  },
+  {
+   "path": "chamber.json",
+   "bytes": 14807,
+   "sha256": "5832bba23547d0e13d819a674804bd27478713dff6a5791ddd174aef536a7c07"
+  },
+  {
+   "path": "content.json",
+   "bytes": 14383,
+   "sha256": "41c43b2101b77e440ebb964b31de113cda4b9e65b267e7dfcb223a9dabe7b67b"
+  },
+  {
+   "path": "crossing-anatomy.json",
+   "bytes": 21765,
+   "sha256": "c9f387dfb6be0c2e0a9d42ece8297a5057fe0b30a4143d799ad487a7a6970932"
+  },
+  {
+   "path": "crossing-bench.json",
+   "bytes": 60324,
+   "sha256": "dfa4a6ff0c4e5fe6b3b7391237706010fd7e216308af941a36c65d63fec651b8"
+  },
+  {
+   "path": "determination-desk.json",
+   "bytes": 53268,
+   "sha256": "91a0c43dbdf6b13eb3a575fefacb40e5fb134962adca7e944ca15a338c3b5850"
+  },
+  {
+   "path": "development-structure.json",
+   "bytes": 26112,
+   "sha256": "eccb47457e46dac14bc7b792aff1c7399dff00427fd4737dfdeb30d0d6493433"
+  },
+  {
+   "path": "device.json",
+   "bytes": 16155,
+   "sha256": "2bba79d2f926838f2bc95068d56da72074c40603b4366f62759d2a97778659aa"
+  },
+  {
+   "path": "divergence-finder.json",
+   "bytes": 23407,
+   "sha256": "f7346347749b289b23cf865ffc01577f50b124201f11f9ac82ed8e784b6d5f1c"
+  },
+  {
+   "path": "eos-app-connect.json",
+   "bytes": 13953,
+   "sha256": "db468cf89e2b5706c417e158918d5609b125cba302ff1fd46d24c94b6ef44dac"
+  },
+  {
+   "path": "eos-app-demo.json",
+   "bytes": 14478,
+   "sha256": "16450f0d34c3e162f4561a9805086685086fa509f17ae9e84720fe06321ee48d"
+  },
+  {
+   "path": "eos-app.json",
+   "bytes": 15771,
+   "sha256": "63e1e91901464fbaeaf9a475ab51f722158c5ff040d63632ba6083ee977e47b1"
+  },
+  {
+   "path": "evidence-conjunct.json",
+   "bytes": 23723,
+   "sha256": "3534ef710a5895f8f71777017a00709574a9052489a76fb5b3583b53a2d1fbf7"
+  },
+  {
+   "path": "external-pinning.json",
+   "bytes": 21115,
+   "sha256": "4998a98f4c5f58bfdc5cfe3d36dfbdcd1a527879ee286a281292dcb1300e226c"
+  },
+  {
+   "path": "first-installation.json",
+   "bytes": 15169,
+   "sha256": "1a75b7cb7193d8f9d0a04c6f3d01b6812ca110db3856374dc461f0401cb55258"
+  },
+  {
+   "path": "hash-check.json",
+   "bytes": 9891,
+   "sha256": "358da65d03b37cd1edff2b025a99aea67239a052e5ee1389aaa197e95ee220a1"
+  },
+  {
+   "path": "index.json",
+   "bytes": 131463,
+   "sha256": "d0d459c0f01bbd766203677df8a9e49f63fbd925ba333ee5080d3c190cdaaa78"
+  },
+  {
+   "path": "inherited-offset.json",
+   "bytes": 30943,
+   "sha256": "17b14c94cc7af1bfd6bd2bc3e2ab85e24b1d3e2513da304890fc06c353d691d0"
+  },
+  {
+   "path": "integration.json",
+   "bytes": 15699,
+   "sha256": "bf83741416486375f892aa72e66f71d7688b44fc709a30940c46c25a5ed7eb11"
+  },
+  {
+   "path": "kv-assistant-capability.json",
+   "bytes": 14495,
+   "sha256": "d9af7a8bee0e0166728008a3f88abbdb8814911f518aca681a8b46ba8d515a27"
+  },
+  {
+   "path": "kv-interface.json",
+   "bytes": 14841,
+   "sha256": "f3cb1473ca743f8c6a616b226a897cc670a0d3c512520bf1b4458f9762fcf011"
+  },
+  {
+   "path": "labels.json",
+   "bytes": 14285,
+   "sha256": "ed69569bd2f9641835a2a6aae7d698874addd2852625b4890d9e4a4ec2ccb0f0"
+  },
+  {
+   "path": "lane-engine.json",
+   "bytes": 15033,
+   "sha256": "d136a68d4be87ed493a36d43bc5f0d5c560702e671ef47e65c3491a218341ed5"
+  },
+  {
+   "path": "languages.json",
+   "bytes": 2942,
+   "sha256": "a23bfa315d05319d2c0c695f5ec02ffd994ee0bafe7a4c8b79733b20fa5577cf"
+  },
+  {
+   "path": "local-lane.json",
+   "bytes": 14269,
+   "sha256": "4c75754a6118eb5e9c08c9932de3a5dd525d005fa79eaab90b5f7c53ede2095a"
+  },
+  {
+   "path": "membership.json",
+   "bytes": 15189,
+   "sha256": "c1873b1dcf058ae1d02bdaf639293111bef10c9917c461d86126b3e9ae9c60e1"
+  },
+  {
+   "path": "placement-refusal.json",
+   "bytes": 30658,
+   "sha256": "13b039dcb7a98b79a641ed0ef016869737ae0b0f26f5a2c8d9e8473954c598f3"
+  },
+  {
+   "path": "projection.json",
+   "bytes": 16586,
+   "sha256": "2958248bbc174af6a420190cac63d94003627fadc359a35d27a648a3df6df44b"
+  },
+  {
+   "path": "proof-surfaces.json",
+   "bytes": 19351,
+   "sha256": "563ed660c735c570b3e7a8e127aa2233ba12173c4027d3ae836493664b52bd55"
+  },
+  {
+   "path": "rail-changelog.json",
+   "bytes": 26099,
+   "sha256": "c12bd3a8c742df9befe22081ad1d1d83cc026cfaf3bb612c894a7505061ab2fe"
+  },
+  {
+   "path": "rail-registration.json",
+   "bytes": 21468,
+   "sha256": "3031ebb18d22e966c84e8424ee2d802a498fd1655634e88f2edd0812600848f8"
+  },
+  {
+   "path": "ratings.json",
+   "bytes": 15425,
+   "sha256": "4ac0e0fedc8839c7a7133d6b383a04ea17889601737d43042b24743b23486d7f"
+  },
+  {
+   "path": "replay-bench.json",
+   "bytes": 27890,
+   "sha256": "7b63a11e21aa19af97608838267f560c39619d532f79aaa91c56bc908c632d0f"
+  },
+  {
+   "path": "reviewer.json",
+   "bytes": 15823,
+   "sha256": "27e77a49f1503f1df195e770076507287e64e27090d635b53f68d1c812182bc4"
+  },
+  {
+   "path": "settlement.json",
+   "bytes": 23373,
+   "sha256": "508550edc58c3f5003863a45aae8ab7fd2fcfb2f20bed387ecbb27e171a25fb6"
+  },
+  {
+   "path": "signing-bench.json",
+   "bytes": 35787,
+   "sha256": "7bca77e785aa4f17e52f364876a62b4f73ea60c0b955268ff4bdfe42981a3bf7"
+  },
+  {
+   "path": "social.json",
+   "bytes": 16544,
+   "sha256": "35f3696f1d4ac8846a44da633acdc29e345672a128fbdb0d37ed79d777780255"
+  },
+  {
+   "path": "stale-head-fork.json",
+   "bytes": 25652,
+   "sha256": "d637a017567781d8e7b594903ca06721052be670f49bebf034bafa06605142ff"
+  },
+  {
+   "path": "stegarchitecture.json",
+   "bytes": 38788,
+   "sha256": "41dbfef5d2f16feb024fe6d042a142d857b2a86ae7e80ecc16ef8b24a2017f95"
+  },
+  {
+   "path": "stegneuro-attribution.json",
+   "bytes": 42415,
+   "sha256": "95b95bd98f70c0a4f0217d0f49ff66846b5dc0a3ace36fca77a8d5b0daac3c69"
+  },
+  {
+   "path": "stegneuro-bench.json",
+   "bytes": 24045,
+   "sha256": "868b57385941840642f3c8cac21e489bd71f8fdcb767a7bb69a9dd7d4443ade5"
+  },
+  {
+   "path": "stegneuro-classification.json",
+   "bytes": 36789,
+   "sha256": "13e859955a07d7286247d67d275b99b289c142d1c89e3998a329695bfd774065"
+  },
+  {
+   "path": "stegneuro-derivation.json",
+   "bytes": 33050,
+   "sha256": "9f385912872e3a5e824b3d3ee2d1e688f6e2b065957ad30db4ed6c30ad2e8fbb"
+  },
+  {
+   "path": "stegneuro-localization.json",
+   "bytes": 29416,
+   "sha256": "b291dafcb37f79a6af249d67926f64795de28b1c0bb02f7c6e2c9ec64dce4526"
+  },
+  {
+   "path": "stegneuro-noise-floor.json",
+   "bytes": 33764,
+   "sha256": "84f19e6f59aaae26b104640379b38042e1bf96f78030c86b47d5b5f1ca5e8ac4"
+  },
+  {
+   "path": "stegneuro-observation.json",
+   "bytes": 36672,
+   "sha256": "64e224ffa190c77c017f34b68d2d0f80e5868fd1948719ab813d01543d6f55c2"
+  },
+  {
+   "path": "stegneuro-overlay.json",
+   "bytes": 43283,
+   "sha256": "49a5ec5cd50f1c7d93079ba1ee6471c3f6097c36111db5017fcedbdde93ef92b"
+  },
+  {
+   "path": "stegneuro-path.json",
+   "bytes": 31817,
+   "sha256": "9e0e6e6e6a1841b7866e27f01a368aea980952a4347ec72c413ec6dc0abf1d9b"
+  },
+  {
+   "path": "stegneuro.json",
+   "bytes": 45850,
+   "sha256": "18d1ea4d7e413fc79846f374aa23cd37e0291910f53b0552630d7ca2c84990fd"
+  },
+  {
+   "path": "structural-proofs.json",
+   "bytes": 73437,
+   "sha256": "3f0c47a94a96fd0bcaad165714cb958ba99c165a8893c91af875795e07f05911"
+  },
+  {
+   "path": "the-language.json",
+   "bytes": 61228,
+   "sha256": "44a770731d82192822a993b5b11e92f0053ca0fe5be57425bfb77be97de2323c"
+  },
+  {
+   "path": "torn-tail.json",
+   "bytes": 23288,
+   "sha256": "2b4c92b75281b7386d8f689915a28b612e8b01d55a0d8a517cc103a08150e511"
+  },
+  {
+   "path": "two-orders.json",
+   "bytes": 33204,
+   "sha256": "10d7b3c45ec3b9120f34ecce684068305fdca33bb792187d2c216a434e231ea9"
+  },
+  {
+   "path": "walking-key.json",
+   "bytes": 21323,
+   "sha256": "fb16f552fb307573dd7df5ff035676f9b88540bcb1e6c891ab8faf3822d5db49"
+  },
+  {
+   "path": "workspace-capability.json",
+   "bytes": 15970,
+   "sha256": "76edddfb90a8ecb95121bdb7506d381f1b89407c9849bb6cc3d1e54832421e32"
+  },
+  {
+   "path": "x402.json",
+   "bytes": 22808,
+   "sha256": "98559eb2779c281da19021feb7dd9094ff4d2b62f0d6581a27b5d1e93dd9540d"
+  },
+  {
+   "path": "anchor-lessons/ANCHOR__LESSONS__BUNDLE__REPORT.md",
+   "bytes": 14549,
+   "sha256": "b4eabcd2a765451feee3efa04e748d09c1b4ca4122ad33c899f2d5a428c98c08"
+  },
+  {
+   "path": "anchor-lessons/ANCHOR__LESSON__A8__ADDENDUM__REPORT.md",
+   "bytes": 6386,
+   "sha256": "e092570333573af11836c87cc847c76a54523832cd467d1d3a4bdba645e9f312"
+  },
+  {
+   "path": "anchor-lessons/LESSON__A1__FORK__AND__REJOIN.md",
+   "bytes": 9678,
+   "sha256": "c63f2aeb9809d311e8dbdf329a8f82480fc62222fac558d2124d7d7a830b0a9a"
+  },
+  {
+   "path": "anchor-lessons/LESSON__A2__KEYED__SEGMENTS.md",
+   "bytes": 10150,
+   "sha256": "1462d0e16e95745580ad18167fb5cd67f34713f295c370ed52d2df9bce15207c"
+  },
+  {
+   "path": "anchor-lessons/LESSON__A3__GOVERNED__REJOIN.md",
+   "bytes": 10469,
+   "sha256": "9e780f1376561c3c90bd06c5883452a0b1c823985bd3900d34eebf4f6a6ae209"
+  },
+  {
+   "path": "anchor-lessons/LESSON__A4__DISTRIBUTED__SOLVING.md",
+   "bytes": 9994,
+   "sha256": "87838e8abf88e83f351057a696abed79750ecea1c64a1a1b31e9832e23229fd1"
+  },
+  {
+   "path": "anchor-lessons/LESSON__A5__CUSTODY__ISSUANCE.md",
+   "bytes": 10428,
+   "sha256": "11ff84842733d72ca204c3f2d60a8e66975bc904a7f6f91d0eeb7055b4e8d152"
+  },
+  {
+   "path": "anchor-lessons/LESSON__A6__NESTED__GOVERNED__FORKS.md",
+   "bytes": 10616,
+   "sha256": "68cd5a0094bdf8c7673432a24c321832544e5e939fe7e4ebdce43b6b193a64d1"
+  },
+  {
+   "path": "anchor-lessons/LESSON__A7__WHAT__A__REFUSAL__MAY__CARRY.md",
+   "bytes": 10987,
+   "sha256": "f55b2aff56f72d41d1632779a2537a9389834da0c38955e40c1aa65ebca08262"
+  },
+  {
+   "path": "anchor-lessons/LESSON__A8__PACKAGE__COMPOSITION.md",
+   "bytes": 13151,
+   "sha256": "a77cd779cd9b58b4ad51f44caad778dc180ecbd55dcc5341a37dd1867f0318b6"
+  }
+ ],
+ "total_bytes": 1821766
+}
