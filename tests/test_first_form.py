@@ -34,9 +34,10 @@ class FirstFormTest(unittest.TestCase):
                           for r in group}, {result["resolution"]["term_id"]})
 
     def test_canonical_mint_and_noncanonical_refusal(self):
-        canonical = "stegverse.dualscope-seal/v1"
-        variant = "stegverse.dual-scope-seal/v1"
+        canonical = "stegverse.dual-scope-seal/v1"
+        variant = "stegverse.dualscope-seal/v1"
         term_id = self.registry.resolve(canonical, "ecosystem")["term_id"]
+        self.assertEqual(self.registry.by_id(term_id)["kind"], "schema_constant")
         self.assertEqual(mint(self.registry, term_id, "ecosystem")["value"], canonical)
         refused = mint(self.registry, term_id, "ecosystem", variant)
         self.assertEqual(refused["disposition"], "NON_CANONICAL")
